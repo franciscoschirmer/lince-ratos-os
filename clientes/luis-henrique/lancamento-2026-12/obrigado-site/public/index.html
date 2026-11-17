@@ -63,6 +63,15 @@
   .film-wrap{position:relative;justify-self:center;width:min(100%,400px);min-width:0}
   .film-wrap:before{content:"";position:absolute;inset:-16px;border:1px solid #c9a84c2a;border-radius:34px}
 
+  .duo{display:flex;align-items:center;gap:18px;margin-top:26px;padding:16px 20px;border:1px solid var(--line-g);border-radius:16px;background:linear-gradient(120deg,#c9a84c12,transparent 70%)}
+  .duo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .duo b{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.2}
+  .duo .amp{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--gold)}
+  .ga{padding:110px 0 0}
+  .ga-row{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center;margin-top:22px;padding:44px 48px;border:1px solid var(--line-g);border-radius:24px;background:radial-gradient(80% 120% at 0% 0%,#2a145a66,transparent 60%),var(--panel)}
+  .ga-mark{font-size:clamp(90px,12vw,150px);line-height:.8;font-weight:600;letter-spacing:-.04em}
+  .ga h2{margin-top:0}
+  .ga p{color:var(--muted);font-weight:300;font-size:16.5px;margin-top:14px;max-width:36em}
   /* ---------- COUNTDOWN ---------- */
   .count{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
   .count .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
@@ -138,6 +147,10 @@
     .date div{padding:14px 18px 14px 0;margin-right:18px}
     .date b{font-size:23px}
     .cta-row .btn{flex:1 1 100%}
+    .duo{flex-direction:column;align-items:flex-start;gap:6px}
+    .duo .amp{font-size:24px;line-height:1}
+    .ga{padding-top:72px}
+    .ga-row{grid-template-columns:1fr;gap:18px;padding:30px 24px}
     .count .wrap{justify-content:center;text-align:center}
     .units{gap:16px}.units b{font-size:36px}
     section.block{padding:80px 0}
@@ -165,16 +178,21 @@ fbq('init','1290074326568386');fbq('track','PageView');
     <div class="hero-text">
       <span class="badge"><i>&#10003;</i>Ingresso confirmado</span>
       <h1>Seu lugar<br>está <em class="gold-text">garantido.</em></h1>
-      <p class="lead">Você está dentro do <strong>Workshop Potência Médica</strong>, ao vivo com o Dr. Luis Henrique Nunes. Falta só um passo: entrar em contato com a nossa equipe.</p>
+      <p class="lead">Você está dentro do <strong>Workshop Potência Médica</strong>, ao vivo com o Dr. Luis Henrique Nunes e participação especial de <strong>Gabriel Almeida (GA)</strong>. Falta só um passo: entrar na comunidade exclusiva dos participantes.</p>
       <div class="date">
         <div><small>Data</small><b>07 de dezembro</b></div>
         <div><small>Horário</small><b>20h</b></div>
         <div><small>Onde</small><b>Zoom</b></div>
       </div>
+      <div class="duo">
+        <div><small>Mentor</small><b>Dr. Luis Henrique Nunes</b></div>
+        <span class="amp">&amp;</span>
+        <div><small>Convidado especial · ao vivo</small><b>Gabriel Almeida <em class="gold-text">(GA)</em></b></div>
+      </div>
       <div class="cta-row">
-        <a class="btn btn-gold js-wa" href="#" target="_blank" rel="noopener">
+        <a class="btn btn-gold js-comu" href="#" target="_blank" rel="noopener">
           <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5 0-.2-.3-.3-.6-.4Z"/></svg>
-          Falar com a equipe no WhatsApp</a>
+          Entrar na comunidade</a>
         <a class="btn btn-ghost" href="#passos">Ver próximos passos</a>
       </div>
     </div>
@@ -204,18 +222,31 @@ fbq('init','1290074326568386');fbq('track','PageView');
 </div>
 
 <main>
+  <section class="ga">
+    <div class="wrap rv">
+      <span class="eyebrow">Convidado especial</span>
+      <div class="ga-row">
+        <div class="ga-mark serif gold-text">GA</div>
+        <div>
+          <h2 class="serif">Gabriel Almeida <span class="gold-text"><em>ao vivo</em></span> com o Dr. Luis.</h2>
+          <p>Na mesma noite, o Gabriel fala de como deixar de ser só médico prescritor e conduzir o consultório como empresa. Uma conversa que você só pega estando lá, ao vivo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="passos">
     <div class="wrap">
       <div class="head rv">
         <div><span class="eyebrow">Antes do dia 07</span><h2 class="serif">Dois passos e<br>você está pronto.</h2></div>
-        <p>Seus dados já estão com a gente. Agora é só garantir que os avisos e o link da sala cheguem até você.</p>
+        <p>Seus dados já estão com a gente. Agora é só entrar na comunidade e reservar a data.</p>
       </div>
       <div class="steps rv">
         <div class="step">
           <div class="n gold-text">01</div>
-          <h3>Fale com a nossa equipe</h3>
-          <p>É pelo WhatsApp que você recebe os lembretes e o link da sala no dia do evento.</p>
-          <div class="row"><a class="btn btn-gold js-wa" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a></div>
+          <h3>Entre na comunidade</h3>
+          <p>A comunidade exclusiva dos participantes. É lá que chegam os lembretes, os materiais e o link da sala no dia do evento.</p>
+          <div class="row"><a class="btn btn-gold js-comu" href="#" target="_blank" rel="noopener">Entrar na comunidade</a></div>
         </div>
         <div class="step">
           <div class="n gold-text">02</div>
@@ -239,7 +270,7 @@ fbq('init','1290074326568386');fbq('track','PageView');
           <h3>Uma noite ao vivo, pensada para o médico que quer conduzir o consultório como empresa.</h3>
           <ul>
             <li><span>Com</span>Dr. Luis Henrique Nunes</li>
-            <li><span>Convidado</span>Gabriel Almeida, ao vivo</li>
+            <li><span>Convidado</span>Gabriel Almeida (GA), ao vivo</li>
             <li><span>Duração</span>Cerca de 90 minutos</li>
             <li><span>Formato</span>Ao vivo pelo Zoom</li>
           </ul>
@@ -276,6 +307,7 @@ fbq('init','1290074326568386');fbq('track','PageView');
   /* ===== CONFIGURAR AQUI ===== */
   var WHATSAPP_NUMERO = "5587991129310";   // número dedicado da mentoria (17/11). Só dígitos, com 55 e DDD.
   var WHATSAPP_TEXTO  = "Oi! Comprei meu ingresso pro workshop Potência Médica do dia 07/12.";
+  var COMUNIDADE_URL = "";  // link de convite da comunidade dos participantes. Vazio = cai no WhatsApp da equipe.
   var EVENTO = Date.UTC(2026, 11, 7, 23, 0, 0); // 07/12/2026 20h de Brasília
   /* =========================== */
 
@@ -283,6 +315,11 @@ fbq('init','1290074326568386');fbq('track','PageView');
   document.querySelectorAll(".js-wa").forEach(function(a){
     a.href = waHref;
     a.addEventListener("click", function(){ if (window.fbq) fbq("track", "Contact"); });
+  });
+
+  document.querySelectorAll(".js-comu").forEach(function(a){
+    a.href = COMUNIDADE_URL || waHref;
+    a.addEventListener("click", function(){ if (window.fbq) fbq("track", "Lead"); });
   });
 
   // Dica do botão flutuante aparece sozinha uma vez
