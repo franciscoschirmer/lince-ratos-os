@@ -2,71 +2,154 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07060c">
 <title>Ingresso confirmado · Workshop Potência Médica</title>
 <meta name="description" content="Seu ingresso para o Workshop Potência Médica de 07/12 às 20h está confirmado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="core-poster.jpg">
 <style>
   :root{
-    --bg:#060b14; --bg2:#0a1120; --card:#0e1a2e; --line:#1c2a44;
-    --gold:#c9a84c; --gold-l:#e8d49a; --gold-dim:#c9a84c1f;
-    --text:#e8ecf0; --muted:#9aa6b8; --wa:#25d366;
-    --heading:"Playfair Display", Georgia, serif;
-    --body:"Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --bg:#07060c; --bg2:#0d0b16; --panel:#110e1c; --line:#ffffff14; --line-g:#c9a84c40;
+    --gold:#c9a84c; --gold-l:#ecd9a0; --gold-d:#8a7032;
+    --violet:#5b2bb5; --text:#efece6; --muted:#a29fae; --wa:#25d366;
+    --serif:"Cormorant Garamond", Georgia, serif;
+    --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --gold-grad:linear-gradient(135deg,#f3e2ac 0%,#c9a84c 45%,#9c7c34 100%);
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
-  header{padding:48px 0 32px;text-align:center;background:radial-gradient(ellipse at top,#0e1a2e 0%,var(--bg) 70%)}
-  .ok{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-dim);background:var(--gold-dim);padding:6px 14px;border-radius:999px}
-  h1{font-family:var(--heading);font-size:clamp(30px,6vw,44px);line-height:1.15;margin:20px 0 14px}
-  .when{font-size:18px;color:var(--gold-l);font-weight:500}
-  .when small{display:block;color:var(--muted);font-size:15px;font-weight:400;margin-top:4px}
-  section{padding:28px 0}
-  h2{font-family:var(--heading);font-size:26px;margin-bottom:6px}
-  .sub{color:var(--muted);margin-bottom:22px}
-  .video{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:16/9}
-  .video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .video .placeholder{position:absolute;inset:0;display:flex;align-items:center;gap:22px;padding:24px}
-  .video .placeholder img{height:100%;max-height:220px;aspect-ratio:929/1024;object-fit:cover;border-radius:12px;border:1px solid var(--gold-dim)}
-  .video .placeholder p{font-family:var(--heading);font-size:clamp(18px,3.4vw,24px);line-height:1.35}
-  .video .placeholder p span{display:block;font-family:var(--body);font-size:14px;color:var(--muted);margin-top:8px}
-  .steps{display:grid;gap:14px;counter-reset:s}
-  .step{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  .step:before{counter-increment:s;content:counter(s);flex:0 0 36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--bg);background:var(--gold)}
-  .step h3{font-size:17px;margin-bottom:4px}
-  .step p{color:var(--muted);font-size:15px;margin-bottom:12px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px var(--body);text-decoration:none;border:0;cursor:pointer;border-radius:10px;padding:12px 20px;min-height:46px}
-  .btn-wa{background:var(--wa);color:#04210f}
-  .btn-gold{background:var(--gold);color:var(--bg)}
-  .btn-line{background:transparent;color:var(--gold-l);border:1px solid var(--gold-dim)}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:400;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+  .serif{font-family:var(--serif);font-weight:500;letter-spacing:-.01em}
+  .gold-text{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:center;overflow:hidden;
+        background:radial-gradient(60% 70% at 78% 40%,#2a145a55 0%,transparent 70%),radial-gradient(50% 60% at 10% 100%,#c9a84c14 0%,transparent 70%),var(--bg)}
+  .hero .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center;padding-top:56px;padding-bottom:56px;width:100%}
+  .badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border:1px solid var(--line-g);border-radius:999px;background:#c9a84c0d;font-size:13px;color:var(--gold-l);letter-spacing:.02em}
+  .badge i{width:22px;height:22px;border-radius:50%;background:var(--gold-grad);display:grid;place-items:center;color:#1a1406;font-style:normal;font-size:12px;font-weight:700}
+  h1{font-family:var(--serif);font-weight:500;font-size:clamp(46px,7.2vw,92px);line-height:.98;letter-spacing:-.02em;margin:26px 0 22px}
+  h1 em{font-style:italic}
+  .lead{font-size:17px;color:var(--muted);max-width:30em;font-weight:300}
+  .lead strong{color:var(--text);font-weight:500}
+  .date{display:flex;gap:0;margin-top:36px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .date div{padding:18px 26px 18px 0;margin-right:26px;border-right:1px solid var(--line)}
+  .date div:last-child{border-right:0;margin-right:0}
+  .date small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .date b{font-family:var(--serif);font-weight:500;font-size:28px;color:var(--gold-l)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:500 15px var(--sans);letter-spacing:.01em;border-radius:999px;padding:15px 26px;min-height:52px;transition:transform .25s ease,box-shadow .25s ease,background .25s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold-grad);color:#17120a;box-shadow:0 10px 30px -10px #c9a84c80}
+  .btn-ghost{border:1px solid var(--line-g);color:var(--gold-l)}
+  .btn-ghost:hover{background:#c9a84c12}
+  .btn svg{width:18px;height:18px;flex:none}
+
+  .film{position:relative;width:100%;aspect-ratio:9/16;border-radius:22px;overflow:hidden;
+        box-shadow:0 40px 120px -30px #5b2bb5aa,0 0 0 1px #c9a84c55}
+  .film video,.film img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .film:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#07060ccc 100%);pointer-events:none}
+  .film figcaption{position:absolute;left:20px;right:20px;bottom:18px;z-index:2;display:flex;justify-content:space-between;align-items:end;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ffffffc0}
+  .film figcaption b{font-family:var(--serif);font-size:22px;letter-spacing:0;text-transform:none;color:#fff;font-weight:500;display:block}
+  .film .frame{position:absolute;inset:-14px;border:1px solid #c9a84c30;border-radius:30px;pointer-events:none}
+  .film-wrap{position:relative;justify-self:center;width:min(100%,400px);min-width:0}
+  .film-wrap:before{content:"";position:absolute;inset:-16px;border:1px solid #c9a84c2a;border-radius:34px}
+
+  /* ---------- COUNTDOWN ---------- */
+  .count{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+  .count .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+  .count p{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+  .units{display:flex;gap:28px}
+  .units div{text-align:center;min-width:56px}
+  .units b{display:block;font-family:var(--serif);font-weight:500;font-size:44px;line-height:1}
+  .units span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- SECTIONS ---------- */
+  section.block{padding:120px 0}
+  .head{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;margin-bottom:56px;align-items:end}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(36px,4.6vw,58px);line-height:1.04;letter-spacing:-.015em;margin-top:16px}
+  .head p{color:var(--muted);font-weight:300;font-size:16.5px;max-width:34em}
+
+  .steps{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+  .step{background:var(--bg);padding:44px 40px;position:relative;transition:background .3s}
+  .step:hover{background:var(--panel)}
+  .step .n{font-family:var(--serif);font-size:64px;line-height:1;font-style:italic}
+  .step h3{font-family:var(--serif);font-weight:500;font-size:30px;margin:18px 0 10px}
+  .step p{color:var(--muted);font-weight:300;margin-bottom:28px;max-width:28em}
   .row{display:flex;flex-wrap:wrap;gap:10px}
-  form{display:grid;gap:12px;margin-top:4px}
-  label{font-size:14px;color:var(--text);display:grid;gap:6px}
-  input,select,textarea{font:15px var(--body);color:var(--text);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
-  textarea{min-height:84px;resize:vertical}
-  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
-  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .msg{font-size:14px;margin-top:4px;min-height:20px}
-  .msg.ok-t{color:var(--wa)} .msg.err{color:#fca5a5}
-  .info{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-  .info ul{list-style:none;display:grid;gap:12px}
-  .info li{padding-left:22px;position:relative}
-  .info li:before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
-  .zoom{border-left:3px solid var(--gold);background:var(--gold-dim);padding:16px 18px;border-radius:0 12px 12px 0;margin-top:18px}
-  footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:20px}
-  footer .btn{margin-top:12px}
-  @media (max-width:560px){
-    .two{grid-template-columns:1fr}
-    .video{aspect-ratio:auto}
-    .video .placeholder{position:static;flex-direction:column;text-align:center;padding:24px 20px}
-    .video .placeholder img{height:auto;width:140px}
-    .step{padding:16px}
-    .btn{width:100%}
+
+  .night{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+  .hosts{position:sticky;top:40px;border:1px solid var(--line-g);border-radius:20px;padding:36px;background:linear-gradient(160deg,#1a1430 0%,var(--bg) 70%)}
+  .hosts h3{font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.15;margin:14px 0 18px}
+  .hosts ul{list-style:none;display:grid;gap:14px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+  .hosts li{display:flex;gap:14px;font-size:15px}
+  .hosts li span{color:var(--muted);min-width:96px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding-top:2px}
+  .agenda{list-style:none;counter-reset:a}
+  .agenda li{counter-increment:a;display:grid;grid-template-columns:64px 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--line)}
+  .agenda li:first-child{border-top:1px solid var(--line)}
+  .agenda li:before{content:counter(a,decimal-leading-zero);font-family:var(--serif);font-style:italic;font-size:26px;color:var(--gold)}
+  .agenda h4{font-weight:500;font-size:17px;margin-bottom:4px}
+  .agenda p{color:var(--muted);font-weight:300;font-size:15px}
+
+  .note{margin-top:72px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:34px 40px;border-radius:20px;border:1px solid var(--line-g);background:#c9a84c0a}
+  .note .ic{width:56px;height:56px;border-radius:50%;border:1px solid var(--line-g);display:grid;place-items:center;color:var(--gold)}
+  .note h4{font-family:var(--serif);font-weight:500;font-size:24px;margin-bottom:4px}
+  .note p{color:var(--muted);font-weight:300}
+
+  footer{border-top:1px solid var(--line);padding:56px 0 120px;text-align:center}
+  footer .mark{font-family:var(--serif);font-size:26px;letter-spacing:.02em}
+  footer p{color:var(--muted);font-size:14px;font-weight:300;margin-top:10px}
+
+  /* ---------- WHATSAPP FLUTUANTE ---------- */
+  .wa-float{position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:12px}
+  .wa-float .tip{background:#111;color:#fff;font-size:13.5px;padding:10px 14px;border-radius:12px;border:1px solid #ffffff1a;box-shadow:0 10px 30px #0008;white-space:nowrap;opacity:0;transform:translateX(8px);transition:.35s ease;pointer-events:none}
+  .wa-float.show-tip .tip,.wa-float:hover .tip{opacity:1;transform:none}
+  .wa-float .bubble{position:relative;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 32px -6px #25d36699;transition:transform .25s}
+  .wa-float .bubble:hover{transform:scale(1.07)}
+  .wa-float .bubble:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s ease-out infinite}
+  .wa-float svg{width:32px;height:32px;fill:#fff}
+  @keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+
+  /* ---------- REVEAL ---------- */
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.wa-float .bubble:before{animation:none}}
+
+  /* ---------- MOBILE ---------- */
+  @media (max-width:900px){
+    .hero{min-height:auto;align-items:flex-end}
+    .hero .grid{grid-template-columns:minmax(0,1fr);gap:0;padding:0}
+    .film-wrap{grid-row:1;width:100%}
+    .film-wrap:before{display:none}
+    .film{width:100%;border-radius:0;aspect-ratio:auto;height:min(78svh,720px);min-height:520px;box-shadow:none}
+    .film:after{background:linear-gradient(180deg,#07060c66 0%,transparent 22%,transparent 50%,#07060c 100%)}
+    .film figcaption{display:none}
+    .hero-text{position:relative;z-index:3;margin-top:-210px;padding:0 22px 48px}
+    h1{font-size:clamp(46px,13vw,64px);margin:18px 0 16px}
+    .date{flex-wrap:wrap}
+    .date div{padding:14px 18px 14px 0;margin-right:18px}
+    .date b{font-size:23px}
+    .cta-row .btn{flex:1 1 100%}
+    .count .wrap{justify-content:center;text-align:center}
+    .units{gap:16px}.units b{font-size:36px}
+    section.block{padding:80px 0}
+    .head{grid-template-columns:1fr;gap:16px;margin-bottom:36px}
+    .steps{grid-template-columns:1fr}
+    .step{padding:34px 26px}
+    .step .row .btn{flex:1 1 100%}
+    .night{grid-template-columns:1fr;gap:40px}
+    .hosts{position:static;padding:28px}
+    .note{grid-template-columns:1fr;padding:28px;gap:16px;margin-top:48px}
+    .wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom))}
+    .wa-float .tip{display:none}
   }
 </style>
 <!-- Meta Pixel (PageView; o Purchase é disparado pela integração da Hotmart) -->
@@ -77,148 +160,153 @@ fbq('init','1290074326568386');fbq('track','PageView');
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <span class="ok">&#10003; Ingresso confirmado</span>
-    <h1>Seu lugar está garantido.</h1>
-    <p class="when">Workshop Potência Médica · segunda-feira, 07 de dezembro, às 20h
-      <small>Horário de Brasília · ao vivo pelo Zoom</small></p>
+<header class="hero">
+  <div class="wrap grid">
+    <div class="hero-text">
+      <span class="badge"><i>&#10003;</i>Ingresso confirmado</span>
+      <h1>Seu lugar<br>está <em class="gold-text">garantido.</em></h1>
+      <p class="lead">Você está dentro do <strong>Workshop Potência Médica</strong>, ao vivo com o Dr. Luis Henrique Nunes. Falta só um passo: entrar em contato com a nossa equipe.</p>
+      <div class="date">
+        <div><small>Data</small><b>07 de dezembro</b></div>
+        <div><small>Horário</small><b>20h</b></div>
+        <div><small>Onde</small><b>Zoom</b></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-gold js-wa" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5 0-.2-.3-.3-.6-.4Z"/></svg>
+          Falar com a equipe no WhatsApp</a>
+        <a class="btn btn-ghost" href="#passos">Ver próximos passos</a>
+      </div>
+    </div>
+
+    <div class="film-wrap">
+      <figure class="film">
+        <img src="core-poster.jpg" alt="Dr. Luis Henrique Nunes nos bastidores antes da palestra">
+        <video id="film" muted loop playsinline autoplay preload="auto" poster="core-poster.jpg" aria-hidden="true">
+          <source src="core-loop.mp4" type="video/mp4">
+        </video>
+        <figcaption><span><b>Dr. Luis Henrique Nunes</b>No palco do CORE · 2026</span></figcaption>
+      </figure>
+    </div>
   </div>
 </header>
 
-<main class="wrap">
-
-  <section aria-label="Mensagem do Dr. Luis">
-    <div class="video" id="video">
-      <div class="placeholder">
-        <img src="dr-luis.jpg" alt="Dr. Luis Henrique Nunes">
-        <p>“A gente se encontra no dia 07, às 20h. Antes, faça os 3 passos abaixo.”
-          <span>Dr. Luis Henrique Nunes</span></p>
-      </div>
+<div class="count" aria-label="Contagem regressiva">
+  <div class="wrap">
+    <p>Faltam para o workshop</p>
+    <div class="units" id="units">
+      <div><b id="d">--</b><span>dias</span></div>
+      <div><b id="h">--</b><span>horas</span></div>
+      <div><b id="m">--</b><span>min</span></div>
+      <div><b id="s">--</b><span>seg</span></div>
     </div>
-  </section>
+  </div>
+</div>
 
-  <section aria-labelledby="t-passos">
-    <h2 id="t-passos">Agora, 3 passos rápidos</h2>
-    <p class="sub">Leva menos de um minuto.</p>
-    <div class="steps">
-
-      <div class="step">
-        <div>
-          <h3>Fale com a nossa equipe no WhatsApp</h3>
-          <p>É por lá que você recebe os avisos e o link da sala no dia do evento.</p>
-          <a class="btn btn-wa" id="btn-wa" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a>
-        </div>
+<main>
+  <section class="block" id="passos">
+    <div class="wrap">
+      <div class="head rv">
+        <div><span class="eyebrow">Antes do dia 07</span><h2 class="serif">Dois passos e<br>você está pronto.</h2></div>
+        <p>Seus dados já estão com a gente. Agora é só garantir que os avisos e o link da sala cheguem até você.</p>
       </div>
-
-      <div class="step">
-        <div>
-          <h3>Coloque na sua agenda</h3>
-          <p>Segunda-feira, 07/12, das 20h às 21h30.</p>
+      <div class="steps rv">
+        <div class="step">
+          <div class="n gold-text">01</div>
+          <h3>Fale com a nossa equipe</h3>
+          <p>É pelo WhatsApp que você recebe os lembretes e o link da sala no dia do evento.</p>
+          <div class="row"><a class="btn btn-gold js-wa" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a></div>
+        </div>
+        <div class="step">
+          <div class="n gold-text">02</div>
+          <h3>Reserve na sua agenda</h3>
+          <p>Segunda-feira, 07/12, das 20h às 21h30, horário de Brasília.</p>
           <div class="row">
-            <a class="btn btn-gold" target="_blank" rel="noopener"
+            <a class="btn btn-ghost" target="_blank" rel="noopener"
                href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Workshop%20Pot%C3%AAncia%20M%C3%A9dica%20(ao%20vivo)&amp;dates=20261207T230000Z/20261208T003000Z&amp;details=Workshop%20ao%20vivo%20com%20Dr.%20Luis%20Henrique%20Nunes%20e%20Gabriel%20Almeida.%20O%20link%20do%20Zoom%20chega%20por%20e-mail%20e%20WhatsApp%20no%20dia.&amp;location=Zoom">Google Agenda</a>
-            <a class="btn btn-line" href="workshop-07-12.ics" download>Apple ou Outlook</a>
+            <a class="btn btn-ghost" href="workshop-07-12.ics" download>Apple ou Outlook</a>
           </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="step">
-        <div style="width:100%">
-          <h3>Conte um pouco sobre você</h3>
-          <p>Assim a aula fica mais útil pro seu consultório.</p>
-          <form id="form" novalidate>
-            <div class="two">
-              <label>Nome<input name="nome" autocomplete="name" required></label>
-              <label>E-mail da compra<input name="email" type="email" autocomplete="email" required></label>
-            </div>
-            <div class="two">
-              <label>Especialidade<input name="especialidade" required></label>
-              <label>Cidade / UF<input name="cidade" required></label>
-            </div>
-            <label>Como está o seu consultório hoje?
-              <select name="consultorio" required>
-                <option value="">Escolha uma opção</option>
-                <option>Só convênio</option>
-                <option>Convênio e particular</option>
-                <option>Principalmente particular</option>
-                <option>Ainda não tenho consultório próprio</option>
-              </select>
-            </label>
-            <label>O que você mais quer resolver no consultório?
-              <textarea name="objetivo" maxlength="600"></textarea>
-            </label>
-            <input type="text" name="site" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-            <div><button class="btn btn-gold" type="submit" id="enviar">Enviar</button></div>
-            <p class="msg" id="msg" role="status"></p>
-          </form>
-        </div>
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="night">
+        <aside class="hosts rv">
+          <span class="eyebrow">A noite</span>
+          <h3>Uma noite ao vivo, pensada para o médico que quer conduzir o consultório como empresa.</h3>
+          <ul>
+            <li><span>Com</span>Dr. Luis Henrique Nunes</li>
+            <li><span>Convidado</span>Gabriel Almeida, ao vivo</li>
+            <li><span>Duração</span>Cerca de 90 minutos</li>
+            <li><span>Formato</span>Ao vivo pelo Zoom</li>
+          </ul>
+        </aside>
+        <ol class="agenda rv">
+          <li><div><h4>O mercado de procedimentos no consultório particular</h4><p>Por que ele está crescendo e onde estão as oportunidades.</p></div></li>
+          <li><div><h4>Como o Dr. Luis estruturou o próprio consultório</h4><p>E os resultados dos médicos que ele acompanha.</p></div></li>
+          <li><div><h4>A mentalidade do médico empresário</h4><p>De prescritor a quem conduz o consultório como empresa.</p></div></li>
+          <li><div><h4>Como aproveitar melhor a noite</h4><p>Computador, fone de ouvido e um lugar tranquilo. Chegue 10 minutos antes.</p></div></li>
+        </ol>
       </div>
 
+      <div class="note rv">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5 21.5 7v10l-6-3.5"/></svg></div>
+        <div><h4>O link da sala</h4><p>O link do Zoom chega no dia 07/12, por e-mail e pelo WhatsApp, antes de começar. Não recebeu o e-mail de confirmação? Confira o spam e a aba Promoções.</p></div>
+      </div>
     </div>
   </section>
-
-  <section aria-labelledby="t-noite">
-    <h2 id="t-noite">Como vai ser a noite</h2>
-    <div class="info">
-      <ul>
-        <li>Uma noite só, cerca de 90 minutos, ao vivo pelo Zoom.</li>
-        <li>Com o Dr. Luis Henrique Nunes e participação ao vivo de Gabriel Almeida.</li>
-        <li>O mercado de procedimentos no consultório particular e por que ele está crescendo.</li>
-        <li>Como o Dr. Luis estruturou o próprio consultório e os resultados dos médicos que ele acompanha.</li>
-        <li>A mentalidade de quem deixou de ser só médico prescritor e passou a conduzir o consultório como empresa.</li>
-        <li>Recomendação: computador, fone de ouvido e um lugar tranquilo. Chegue 10 minutos antes.</li>
-      </ul>
-      <div class="zoom"><strong>O link da sala</strong><br>O link do Zoom chega no dia 07/12, por e-mail e pelo WhatsApp, antes de começar. Não precisa fazer mais nada agora.</div>
-    </div>
-  </section>
-
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Não recebeu o e-mail de confirmação? Confira o spam e a aba Promoções.</p>
-    <a class="btn btn-line" id="btn-wa-2" href="#" target="_blank" rel="noopener">Dúvidas? Fale com a equipe</a>
-    <p style="margin-top:22px">Workshop Potência Médica · Dr. Luis Henrique Nunes</p>
+    <div class="mark">Potência <span class="gold-text"><em>Médica</em></span></div>
+    <p>Workshop · Dr. Luis Henrique Nunes · 07.12.2026</p>
   </div>
 </footer>
 
+<a class="wa-float js-wa" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Falar com a equipe no WhatsApp">
+  <span class="tip">Dúvidas? Fale com a equipe</span>
+  <span class="bubble"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5 0-.2-.3-.3-.6-.4Z"/></svg></span>
+</a>
+
 <script>
   /* ===== CONFIGURAR AQUI ===== */
-  var WHATSAPP_NUMERO = "5587991129310";   // número dedicado da mentoria (17/11). Só dígitos, com 55 e DDD. Vazio = botão escondido.
-  var VIDEO_URL = "";         // link de incorporação (YouTube/Vimeo) ou .mp4. Vazio = mostra a foto.
+  var WHATSAPP_NUMERO = "5587991129310";   // número dedicado da mentoria (17/11). Só dígitos, com 55 e DDD.
+  var WHATSAPP_TEXTO  = "Oi! Comprei meu ingresso pro workshop Potência Médica do dia 07/12.";
+  var EVENTO = Date.UTC(2026, 11, 7, 23, 0, 0); // 07/12/2026 20h de Brasília
   /* =========================== */
 
-  var waTexto = encodeURIComponent("Oi! Comprei meu ingresso pro workshop do dia 07/12.");
-  ["btn-wa","btn-wa-2"].forEach(function(id){
-    var a = document.getElementById(id);
-    if (WHATSAPP_NUMERO) a.href = "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + waTexto;
-    else a.style.display = "none";
+  var waHref = "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(WHATSAPP_TEXTO);
+  document.querySelectorAll(".js-wa").forEach(function(a){
+    a.href = waHref;
+    a.addEventListener("click", function(){ if (window.fbq) fbq("track", "Contact"); });
   });
 
-  if (VIDEO_URL) {
-    var v = document.getElementById("video");
-    v.innerHTML = /\.mp4($|\?)/.test(VIDEO_URL)
-      ? '<video src="'+VIDEO_URL+'" controls playsinline preload="metadata"></video>'
-      : '<iframe src="'+VIDEO_URL+'" title="Mensagem do Dr. Luis" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
-  }
+  // Dica do botão flutuante aparece sozinha uma vez
+  setTimeout(function(){ var w=document.getElementById("wa-float"); w.classList.add("show-tip"); setTimeout(function(){ w.classList.remove("show-tip"); }, 5000); }, 2500);
 
-  // Preenche nome e e-mail se vierem na URL (redirecionamento da Hotmart)
-  var q = new URLSearchParams(location.search), f = document.getElementById("form");
-  ["name","nome"].forEach(function(k){ if(q.get(k)) f.nome.value = q.get(k); });
-  ["email"].forEach(function(k){ if(q.get(k)) f.email.value = q.get(k); });
+  // Vídeo: some com a foto quando começa a tocar; respeita quem pede menos movimento
+  var v = document.getElementById("film");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.remove(); }
+  else { var p = v.play(); if (p && p.catch) p.catch(function(){}); }
 
-  f.addEventListener("submit", function(e){
-    e.preventDefault();
-    var msg = document.getElementById("msg"), btn = document.getElementById("enviar");
-    if (!f.checkValidity()) { msg.className="msg err"; msg.textContent="Preencha nome, e-mail, especialidade, cidade e o consultório."; return; }
-    btn.disabled = true; btn.textContent = "Enviando...";
-    var dados = Object.fromEntries(new FormData(f).entries());
-    dados.origem = location.search.slice(0,300);
-    fetch("/api/respostas", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(dados)})
-      .then(function(r){ if(!r.ok) throw 0; msg.className="msg ok-t"; msg.textContent="Recebido, obrigado! Nos vemos dia 07."; f.reset(); btn.textContent="Enviado"; })
-      .catch(function(){ msg.className="msg err"; msg.textContent="Não deu pra enviar agora. Tente de novo em instantes."; btn.disabled=false; btn.textContent="Enviar"; });
-  });
+  // Contagem regressiva
+  function pad(n){ return (n<10?"0":"") + n; }
+  (function tick(){
+    var t = Math.max(0, EVENTO - Date.now()), s = Math.floor(t/1000);
+    document.getElementById("d").textContent = Math.floor(s/86400);
+    document.getElementById("h").textContent = pad(Math.floor(s%86400/3600));
+    document.getElementById("m").textContent = pad(Math.floor(s%3600/60));
+    document.getElementById("s").textContent = pad(s%60);
+    if (t > 0) setTimeout(tick, 1000);
+  })();
+
+  // Entrada suave das seções
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {threshold:.15});
+  document.querySelectorAll(".rv").forEach(function(el){ io.observe(el); });
 </script>
 </body>
 </html>
