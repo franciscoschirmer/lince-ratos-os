@@ -1,0 +1,790 @@
+{
+ "nome": "Prova de palco · 200 médicos",
+ "versao": 2,
+ "saida": "PROVA-200-medicos-v1.mp4",
+ "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+ "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+ "planos": [
+  {
+   "arquivo": "A001_08281941_C737.mov",
+   "src": 5.86,
+   "ini": 0.0,
+   "fim": 2.95,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281941_C737.mov",
+   "src": 29.84,
+   "ini": 2.95,
+   "fim": 4.25,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 4.25,
+   "fim": 5.5
+  },
+  {
+   "arquivo": "A001_08281929_C729.mov",
+   "src": 9.0,
+   "ini": 5.5,
+   "fim": 8.0,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 40.0,
+   "ini": 8.0,
+   "fim": 11.3,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281929_C730.mov",
+   "src": 0.2,
+   "ini": 11.3,
+   "fim": 14.3,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281931_C733.mov",
+   "src": 0.6,
+   "ini": 14.3,
+   "fim": 15.6,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281944_C738.mov",
+   "src": 0.5,
+   "ini": 15.6,
+   "fim": 17.7,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281759_C685.mov",
+   "src": 2.0,
+   "ini": 17.7,
+   "fim": 19.7,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281908_C707.mov",
+   "src": 0.2,
+   "ini": 19.7,
+   "fim": 23.8,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "recorte": "auto"
+  },
+  {
+   "arquivo": "A001_08281931_C733.mov",
+   "src": 5.0,
+   "ini": 23.8,
+   "fim": 26.3,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 10.5,
+   "ini": 26.3,
+   "fim": 28.6,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 28.6,
+   "fim": 29.1
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 26.5,
+   "ini": 29.1,
+   "fim": 31.6,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 43.0,
+   "ini": 31.6,
+   "fim": 33.6,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 48.2,
+   "ini": 33.6,
+   "fim": 35.7,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "falas": [
+  {
+   "arquivo": "voz/q01.wav",
+   "ini": 0.0,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/q02.wav",
+   "ini": 3.0,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/q03.wav",
+   "ini": 11.4,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p08.wav",
+   "ini": 19.8,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p09.wav",
+   "ini": 29.15,
+   "db": 0
+  }
+ ],
+ "legendas": [
+  {
+   "ini": 1.04,
+   "fim": 1.89,
+   "txt": "Acabamos de {palestrar}"
+  },
+  {
+   "ini": 1.9,
+   "fim": 2.6,
+   "txt": "aqui no {Core}"
+  },
+  {
+   "ini": 3.0,
+   "fim": 3.7,
+   "txt": "Então hoje estamos aqui"
+  },
+  {
+   "ini": 3.71,
+   "fim": 4.25,
+   "txt": "com mais de"
+  },
+  {
+   "ini": 4.27,
+   "fim": 5.28,
+   "txt": "{200} médicos"
+  },
+  {
+   "ini": 5.3,
+   "fim": 6.78,
+   "txt": "aprendendo a tratar"
+  },
+  {
+   "ini": 6.8,
+   "fim": 7.58,
+   "txt": "a {obesidade}"
+  },
+  {
+   "ini": 7.6,
+   "fim": 9.08,
+   "txt": "e {resolvendo}"
+  },
+  {
+   "ini": 9.1,
+   "fim": 10.22,
+   "txt": "a {disfunção} erétil"
+  },
+  {
+   "ini": 10.24,
+   "fim": 10.9,
+   "txt": "desses pacientes"
+  },
+  {
+   "ini": 11.4,
+   "fim": 12.76,
+   "txt": "Então, pode tirar essa {foto}"
+  },
+  {
+   "ini": 12.78,
+   "fim": 14.14,
+   "txt": "aqui desse {slide}"
+  },
+  {
+   "ini": 14.16,
+   "fim": 14.8,
+   "txt": "que é como eu faço"
+  },
+  {
+   "ini": 19.8,
+   "fim": 21.62,
+   "txt": "A {potência} médica"
+  },
+  {
+   "ini": 21.64,
+   "fim": 23.82,
+   "txt": "é uma {formação}"
+  },
+  {
+   "ini": 23.84,
+   "fim": 24.92,
+   "txt": "uma {aceleração}"
+  },
+  {
+   "ini": 24.94,
+   "fim": 25.82,
+   "txt": "de resultados"
+  },
+  {
+   "ini": 25.84,
+   "fim": 27.48,
+   "txt": "na {saúde sexual} masculina"
+  },
+  {
+   "ini": 27.5,
+   "fim": 28.5,
+   "txt": "e na {estética} íntima"
+  },
+  {
+   "ini": 29.26,
+   "fim": 30.44,
+   "txt": "Pra poder fazer você"
+  },
+  {
+   "ini": 30.46,
+   "fim": 31.6,
+   "txt": "se tornar o doutor"
+  },
+  {
+   "ini": 31.62,
+   "fim": 32.8,
+   "txt": "{potência} da sua região"
+  },
+  {
+   "ini": 32.88,
+   "fim": 33.82,
+   "txt": "É como eu sou {conhecido}"
+  },
+  {
+   "ini": 33.84,
+   "fim": 34.82,
+   "txt": "lá na região"
+  },
+  {
+   "ini": 34.84,
+   "fim": 35.6,
+   "txt": "o doutor {potência}"
+  }
+ ],
+ "textos": {
+  "total": 39.7,
+  "lockups": [
+   {
+    "ini": 1.0,
+    "fim": 2.9,
+    "x": 80,
+    "y": 150,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "Acabamos de",
+        1.04
+       ],
+       [
+        "palestrar",
+        1.46
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "aqui no CORE",
+      "t": 1.9,
+      "tamanho": 100,
+      "cor": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "ini": 3.05,
+    "fim": 4.25,
+    "x": 80,
+    "y": 150,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "hoje estamos aqui",
+        3.12
+       ],
+       [
+        "com mais de",
+        3.71
+       ]
+      ],
+      "css": "font-size:64px"
+     }
+    ]
+   },
+   {
+    "ini": 4.25,
+    "fim": 5.5,
+    "x": 80,
+    "y": 700,
+    "largura": 940,
+    "alinhar": "centro",
+    "linhas": [
+     {
+      "tipo": "bold",
+      "texto": "+200",
+      "t": 4.27,
+      "tamanho": 260,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "médicos",
+        4.55
+       ]
+      ],
+      "css": "margin-top:10px;font-size:72px"
+     }
+    ]
+   },
+   {
+    "ini": 5.5,
+    "fim": 8.0,
+    "x": 80,
+    "y": 640,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "aprendendo a",
+        5.55
+       ],
+       [
+        "tratar a",
+        6.54
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "obesidade",
+      "t": 7.08,
+      "tamanho": 200,
+      "cor": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "ini": 8.0,
+    "fim": 11.3,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "e resolvendo a",
+        8.06
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "disfunção",
+      "t": 9.5,
+      "tamanho": 140,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "erétil",
+        9.96
+       ],
+       [
+        "desses pacientes",
+        10.24
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 11.45,
+    "fim": 15.6,
+    "x": 80,
+    "y": 700,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "pode tirar",
+        11.5
+       ],
+       [
+        "essa foto",
+        11.86
+       ],
+       [
+        "aqui desse",
+        12.78
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "slide",
+      "t": 13.16,
+      "tamanho": 150,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "que é como eu faço",
+        14.16
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 15.7,
+    "fim": 19.7,
+    "x": 80,
+    "y": 1100,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "depois",
+        15.9
+       ],
+       [
+        "da aula",
+        16.2
+       ]
+      ],
+      "css": "font-size:52px;letter-spacing:0.06em"
+     }
+    ]
+   },
+   {
+    "ini": 19.9,
+    "fim": 23.8,
+    "x": 80,
+    "y": 640,
+    "largura": 940,
+    "alinhar": "direita",
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "A potência",
+        20.6
+       ]
+      ]
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "médica é uma",
+        21.22
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "formação",
+      "t": 22.34,
+      "tamanho": 130,
+      "cor": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "ini": 23.84,
+    "fim": 28.6,
+    "x": 80,
+    "y": 640,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "uma",
+        23.86
+       ],
+       [
+        "aceleração de",
+        24.28
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "resultados",
+      "t": 24.94,
+      "tamanho": 180,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "na saúde",
+        25.84
+       ],
+       [
+        "sexual",
+        26.32
+       ],
+       [
+        "masculina",
+        26.8
+       ]
+      ],
+      "css": "margin-top:4px"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "e na estética",
+        27.5
+       ],
+       [
+        "íntima",
+        28.06
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "ini": 29.2,
+    "fim": 32.830000000000005,
+    "x": 80,
+    "y": 700,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "pra poder fazer você",
+        29.259999999999998
+       ],
+       [
+        "se tornar",
+        30.46
+       ]
+      ]
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "o doutor",
+        31.12
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "potência",
+      "t": 31.62,
+      "tamanho": 230,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "da sua região",
+        32.16
+       ]
+      ],
+      "alinhar": "direita",
+      "css": "width:660px;margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 32.84,
+    "fim": 35.7,
+    "x": 80,
+    "y": 960,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "É como",
+        32.88
+       ],
+       [
+        "eu sou",
+        33.080000000000005
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "conhecido",
+      "t": 33.22,
+      "tamanho": 150
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "lá na região,",
+        33.84
+       ],
+       [
+        "o doutor",
+        34.84
+       ],
+       [
+        "potência",
+        35.06
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   }
+  ],
+  "atras": [
+   {
+    "ini": 19.7,
+    "fim": 23.8,
+    "texto": "FORMAÇÃO",
+    "tamanho": 120,
+    "cor": "#DDB15B",
+    "y": 330,
+    "atraso": 2.64
+   }
+  ],
+  "cartela": {
+   "ini": 35.7,
+   "fim": 39.7
+  }
+ },
+ "cartela": {
+  "ini": 35.7,
+  "fim": 39.7
+ },
+ "trilha": {
+  "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-846.mp3",
+  "bater_em": 4.27,
+  "db": -9,
+  "duck_db": -9,
+  "silencio": [
+   [
+    0.0,
+    3.1
+   ],
+   [
+    28.6,
+    29.1
+   ]
+  ],
+  "fade_out": 1.5
+ },
+ "sfx": [
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+   "fim_em": 4.27,
+   "db": -12
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+   "bater_em": 4.27,
+   "db": -6
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+   "t": 29.1,
+   "db": -9,
+   "dur": 1.8
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "nome": "Objeção · Preciso ser especialista?",
+ "versao": 1,
+ "saida": "objecao-v1.mp4",
+ "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+ "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+ "planos": [
+  {
+   "arquivo": "A001_08281809_C700.mov",
+   "src": 4.6,
+   "ini": 0.0,
+   "fim": 2.8,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281805_C692.mov",
+   "src": 15.3,
+   "ini": 2.8,
+   "fim": 5.5,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281806_C694.mov",
+   "src": 6.6,
+   "ini": 5.5,
+   "fim": 8.55,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 8.55,
+   "fim": 9.05
+  },
+  {
+   "arquivo": "A001_08281804_C690.mov",
+   "src": 0.9,
+   "ini": 9.05,
+   "fim": 11.65,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 0.6,
+   "ini": 11.65,
+   "fim": 13.35,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 5.3,
+   "ini": 13.35,
+   "fim": 14.85,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 8.0,
+   "ini": 14.85,
+   "fim": 16.6,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "vel": 2
+  },
+  {
+   "arquivo": "A001_08281913_C716.mov",
+   "src": 2.2,
+   "ini": 16.6,
+   "fim": 19.85,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "recorte": "auto"
+  },
+  {
+   "arquivo": "A001_08281912_C713.mov",
+   "src": 7.2,
+   "ini": 19.85,
+   "fim": 21.85,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 25.0,
+   "ini": 21.85,
+   "fim": 25.4,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281931_C733.mov",
+   "src": 7.0,
+   "ini": 25.4,
+   "fim": 27.7,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 44.5,
+   "ini": 27.7,
+   "fim": 29.5,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "falas": [
+  {
+   "arquivo": "voz/e01.wav",
+   "ini": 2.95,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/e02.wav",
+   "ini": 9.15,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/e03.wav",
+   "ini": 11.75,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p08.wav",
+   "ini": 20.0,
+   "db": 0
+  }
+ ],
+ "legendas": [
+  {
+   "ini": 2.95,
+   "fim": 4.35,
+   "txt": "O CFM tem um"
+  },
+  {
+   "ini": 4.37,
+   "fim": 5.0,
+   "txt": "{ato} médico"
+  },
+  {
+   "ini": 5.01,
+   "fim": 6.3,
+   "txt": "então não é necessário"
+  },
+  {
+   "ini": 6.31,
+   "fim": 7.2,
+   "txt": "o tipo de {especialista}"
+  },
+  {
+   "ini": 7.22,
+   "fim": 8.45,
+   "txt": "pra executar os procedimentos"
+  },
+  {
+   "ini": 9.15,
+   "fim": 9.8,
+   "txt": "O que você tem que ter"
+  },
+  {
+   "ini": 9.81,
+   "fim": 11.2,
+   "txt": "é {expertise} pra isso"
+  },
+  {
+   "ini": 11.75,
+   "fim": 13.0,
+   "txt": "E o que a gente faz"
+  },
+  {
+   "ini": 13.02,
+   "fim": 14.7,
+   "txt": "é um {protocolo} estruturado"
+  },
+  {
+   "ini": 14.84,
+   "fim": 16.55,
+   "txt": "pra trazer você"
+  },
+  {
+   "ini": 16.6,
+   "fim": 17.3,
+   "txt": "a virar {expert}"
+  },
+  {
+   "ini": 17.31,
+   "fim": 18.17,
+   "txt": "nesses procedimentos"
+  },
+  {
+   "ini": 18.19,
+   "fim": 19.7,
+   "txt": "na saúde sexual {masculina}"
+  },
+  {
+   "ini": 20.0,
+   "fim": 21.84,
+   "txt": "A {Potência} Médica"
+  },
+  {
+   "ini": 21.85,
+   "fim": 24.0,
+   "txt": "é uma {formação}"
+  },
+  {
+   "ini": 24.04,
+   "fim": 25.38,
+   "txt": "uma {aceleração} de resultados"
+  },
+  {
+   "ini": 25.4,
+   "fim": 27.65,
+   "txt": "na {saúde sexual} masculina"
+  },
+  {
+   "ini": 27.7,
+   "fim": 28.95,
+   "txt": "e na estética {íntima}"
+  }
+ ],
+ "textos": {
+  "total": 33.5,
+  "lockups": [
+   {
+    "ini": 0.35,
+    "fim": 2.72,
+    "x": 80,
+    "y": 1060,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "Mas eu",
+        0.42
+       ],
+       [
+        "não sou",
+        0.72
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "urologista.",
+      "t": 1.1,
+      "tamanho": 124,
+      "cor": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "ini": 3.0,
+    "fim": 4.98,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "O CFM",
+        3.12
+       ],
+       [
+        "tem um",
+        3.69
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "ato médico",
+      "t": 4.39,
+      "tamanho": 150,
+      "cor": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "ini": 9.15,
+    "fim": 11.6,
+    "x": 80,
+    "y": 1120,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "O que você tem",
+        9.27
+       ],
+       [
+        "que ter é",
+        9.55
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "expertise",
+      "t": 10.03,
+      "tamanho": 226,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "pra isso.",
+        10.47
+       ]
+      ],
+      "alinhar": "direita",
+      "css": "width:720px;margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 12.0,
+    "fim": 14.83,
+    "x": 80,
+    "y": 1040,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "o que a gente",
+        12.03
+       ],
+       [
+        "faz é um",
+        12.73
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "protocolo",
+      "t": 13.73,
+      "tamanho": 160,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "estruturado",
+        14.23
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 16.6,
+    "fim": 18.15,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "a virar",
+        16.62
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "expert",
+      "t": 16.87,
+      "tamanho": 236,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "nesses procedimentos",
+        17.69
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 21.85,
+    "fim": 25.38,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "é uma",
+        22.06
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "formação",
+      "t": 22.54,
+      "tamanho": 220,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "uma",
+        24.04
+       ],
+       [
+        "aceleração",
+        24.48
+       ],
+       [
+        "de resultados",
+        25.14
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   }
+  ],
+  "atras": [
+   {
+    "ini": 16.6,
+    "fim": 19.85,
+    "texto": "EXPERT",
+    "tamanho": 200,
+    "cor": "#DDB15B",
+    "y": 300,
+    "atraso": 0.27
+   }
+  ],
+  "cartela": {
+   "ini": 29.5,
+   "fim": 33.5
+  }
+ },
+ "cartela": {
+  "ini": 29.5,
+  "fim": 33.5
+ },
+ "ambiente": [
+  {
+   "arquivo": "A001_08281809_C700.mov",
+   "stream": 1,
+   "src": 4.6,
+   "ini": 0.0,
+   "fim": 2.8,
+   "db": -22
+  }
+ ],
+ "trilha": {
+  "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-73.mp3",
+  "bater_em": 14.85,
+  "db": -9,
+  "duck_db": -9,
+  "silencio": [
+   [
+    8.55,
+    9.05
+   ]
+  ],
+  "fade_out": 1.2
+ },
+ "sfx": [
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+   "fim_em": 14.85,
+   "db": -12
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+   "bater_em": 14.85,
+   "db": -6
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+   "t": 9.05,
+   "db": -9,
+   "dur": 1.8
+  }
+ ]
+}

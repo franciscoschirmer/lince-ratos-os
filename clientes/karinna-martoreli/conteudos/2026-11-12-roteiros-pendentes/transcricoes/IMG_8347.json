@@ -1,0 +1,1038 @@
+{
+ "duracao": 68.54,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 1.02,
+   "txt": "Se"
+  },
+  {
+   "i": 1,
+   "ini": 1.02,
+   "fim": 1.28,
+   "txt": "você"
+  },
+  {
+   "i": 2,
+   "ini": 1.28,
+   "fim": 1.58,
+   "txt": "está"
+  },
+  {
+   "i": 3,
+   "ini": 1.58,
+   "fim": 2.28,
+   "txt": "mastigando"
+  },
+  {
+   "i": 4,
+   "ini": 2.28,
+   "fim": 3.1,
+   "txt": "só"
+  },
+  {
+   "i": 5,
+   "ini": 3.1,
+   "fim": 3.32,
+   "txt": "de"
+  },
+  {
+   "i": 6,
+   "ini": 3.32,
+   "fim": 3.42,
+   "txt": "um"
+  },
+  {
+   "i": 7,
+   "ini": 3.42,
+   "fim": 3.72,
+   "txt": "lado,"
+  },
+  {
+   "i": 8,
+   "ini": 3.82,
+   "fim": 3.98,
+   "txt": "estas"
+  },
+  {
+   "i": 9,
+   "ini": 3.98,
+   "fim": 4.44,
+   "txt": "duas"
+  },
+  {
+   "i": 10,
+   "ini": 4.44,
+   "fim": 4.82,
+   "txt": "coisas"
+  },
+  {
+   "i": 11,
+   "ini": 4.82,
+   "fim": 5.44,
+   "txt": "preocupantes"
+  },
+  {
+   "i": 12,
+   "ini": 5.44,
+   "fim": 5.74,
+   "txt": "podem"
+  },
+  {
+   "i": 13,
+   "ini": 5.74,
+   "fim": 6.18,
+   "txt": "acontecer"
+  },
+  {
+   "i": 14,
+   "ini": 6.18,
+   "fim": 6.42,
+   "txt": "com"
+  },
+  {
+   "i": 15,
+   "ini": 6.42,
+   "fim": 6.76,
+   "txt": "você."
+  },
+  {
+   "i": 16,
+   "ini": 7.32,
+   "fim": 7.6,
+   "txt": "E"
+  },
+  {
+   "i": 17,
+   "ini": 7.6,
+   "fim": 7.78,
+   "txt": "o"
+  },
+  {
+   "i": 18,
+   "ini": 7.78,
+   "fim": 8.04,
+   "txt": "mais"
+  },
+  {
+   "i": 19,
+   "ini": 8.04,
+   "fim": 8.7,
+   "txt": "importante"
+  },
+  {
+   "i": 20,
+   "ini": 8.7,
+   "fim": 9.32,
+   "txt": "é"
+  },
+  {
+   "i": 21,
+   "ini": 9.32,
+   "fim": 9.64,
+   "txt": "descobrir"
+  },
+  {
+   "i": 22,
+   "ini": 9.64,
+   "fim": 10.08,
+   "txt": "por"
+  },
+  {
+   "i": 23,
+   "ini": 10.08,
+   "fim": 10.38,
+   "txt": "que"
+  },
+  {
+   "i": 24,
+   "ini": 10.38,
+   "fim": 10.62,
+   "txt": "você"
+  },
+  {
+   "i": 25,
+   "ini": 10.62,
+   "fim": 10.9,
+   "txt": "começou"
+  },
+  {
+   "i": 26,
+   "ini": 10.9,
+   "fim": 11.1,
+   "txt": "a"
+  },
+  {
+   "i": 27,
+   "ini": 11.1,
+   "fim": 11.38,
+   "txt": "evitar"
+  },
+  {
+   "i": 28,
+   "ini": 11.38,
+   "fim": 12.06,
+   "txt": "o"
+  },
+  {
+   "i": 29,
+   "ini": 12.06,
+   "fim": 12.36,
+   "txt": "outro"
+  },
+  {
+   "i": 30,
+   "ini": 12.36,
+   "fim": 12.78,
+   "txt": "lado."
+  },
+  {
+   "i": 31,
+   "ini": 13.28,
+   "fim": 13.38,
+   "txt": "A"
+  },
+  {
+   "i": 32,
+   "ini": 13.38,
+   "fim": 13.68,
+   "txt": "primeira"
+  },
+  {
+   "i": 33,
+   "ini": 13.68,
+   "fim": 13.9,
+   "txt": "é"
+  },
+  {
+   "i": 34,
+   "ini": 13.9,
+   "fim": 14.34,
+   "txt": "consequência"
+  },
+  {
+   "i": 35,
+   "ini": 14.34,
+   "fim": 15.18,
+   "txt": "sobrecarregar"
+  },
+  {
+   "i": 36,
+   "ini": 15.18,
+   "fim": 15.3,
+   "txt": "os"
+  },
+  {
+   "i": 37,
+   "ini": 15.3,
+   "fim": 16.14,
+   "txt": "dentes"
+  },
+  {
+   "i": 38,
+   "ini": 16.14,
+   "fim": 16.36,
+   "txt": "e"
+  },
+  {
+   "i": 39,
+   "ini": 16.36,
+   "fim": 16.42,
+   "txt": "a"
+  },
+  {
+   "i": 40,
+   "ini": 16.42,
+   "fim": 17.0,
+   "txt": "musculatura"
+  },
+  {
+   "i": 41,
+   "ini": 17.0,
+   "fim": 17.18,
+   "txt": "do"
+  },
+  {
+   "i": 42,
+   "ini": 17.18,
+   "fim": 17.54,
+   "txt": "lado,"
+  },
+  {
+   "i": 43,
+   "ini": 17.92,
+   "fim": 18.1,
+   "txt": "que"
+  },
+  {
+   "i": 44,
+   "ini": 18.1,
+   "fim": 18.46,
+   "txt": "trabalha"
+  },
+  {
+   "i": 45,
+   "ini": 18.46,
+   "fim": 18.74,
+   "txt": "mais."
+  },
+  {
+   "i": 46,
+   "ini": 19.32,
+   "fim": 19.58,
+   "txt": "Com"
+  },
+  {
+   "i": 47,
+   "ini": 19.58,
+   "fim": 19.7,
+   "txt": "o"
+  },
+  {
+   "i": 48,
+   "ini": 19.7,
+   "fim": 19.98,
+   "txt": "tempo"
+  },
+  {
+   "i": 49,
+   "ini": 19.98,
+   "fim": 20.26,
+   "txt": "você"
+  },
+  {
+   "i": 50,
+   "ini": 20.26,
+   "fim": 20.52,
+   "txt": "pode"
+  },
+  {
+   "i": 51,
+   "ini": 20.52,
+   "fim": 20.96,
+   "txt": "perceber"
+  },
+  {
+   "i": 52,
+   "ini": 20.96,
+   "fim": 21.86,
+   "txt": "cansar"
+  },
+  {
+   "i": 53,
+   "ini": 21.86,
+   "fim": 22.02,
+   "txt": "só"
+  },
+  {
+   "i": 54,
+   "ini": 22.02,
+   "fim": 22.44,
+   "txt": "mastigar,"
+  },
+  {
+   "i": 55,
+   "ini": 22.66,
+   "fim": 23.26,
+   "txt": "sensibilidade,"
+  },
+  {
+   "i": 56,
+   "ini": 23.48,
+   "fim": 23.94,
+   "txt": "desgaste"
+  },
+  {
+   "i": 57,
+   "ini": 23.94,
+   "fim": 24.22,
+   "txt": "ou"
+  },
+  {
+   "i": 58,
+   "ini": 24.22,
+   "fim": 24.94,
+   "txt": "tensão"
+  },
+  {
+   "i": 59,
+   "ini": 24.94,
+   "fim": 25.46,
+   "txt": "muscular."
+  },
+  {
+   "i": 60,
+   "ini": 26.08,
+   "fim": 26.24,
+   "txt": "A"
+  },
+  {
+   "i": 61,
+   "ini": 26.24,
+   "fim": 26.68,
+   "txt": "segunda"
+  },
+  {
+   "i": 62,
+   "ini": 26.68,
+   "fim": 26.9,
+   "txt": "é"
+  },
+  {
+   "i": 63,
+   "ini": 26.9,
+   "fim": 27.12,
+   "txt": "manter"
+  },
+  {
+   "i": 64,
+   "ini": 27.12,
+   "fim": 27.72,
+   "txt": "escondido"
+  },
+  {
+   "i": 65,
+   "ini": 27.72,
+   "fim": 27.88,
+   "txt": "o"
+  },
+  {
+   "i": 66,
+   "ini": 27.88,
+   "fim": 28.08,
+   "txt": "problema"
+  },
+  {
+   "i": 67,
+   "ini": 28.08,
+   "fim": 28.28,
+   "txt": "do"
+  },
+  {
+   "i": 68,
+   "ini": 28.28,
+   "fim": 28.48,
+   "txt": "lado"
+  },
+  {
+   "i": 69,
+   "ini": 28.48,
+   "fim": 28.62,
+   "txt": "que"
+  },
+  {
+   "i": 70,
+   "ini": 28.62,
+   "fim": 28.88,
+   "txt": "você"
+  },
+  {
+   "i": 71,
+   "ini": 28.88,
+   "fim": 29.36,
+   "txt": "evita."
+  },
+  {
+   "i": 72,
+   "ini": 29.36,
+   "fim": 30.16,
+   "txt": "Talvez"
+  },
+  {
+   "i": 73,
+   "ini": 30.16,
+   "fim": 30.7,
+   "txt": "exista"
+  },
+  {
+   "i": 74,
+   "ini": 30.7,
+   "fim": 30.76,
+   "txt": "um"
+  },
+  {
+   "i": 75,
+   "ini": 30.76,
+   "fim": 30.94,
+   "txt": "dente"
+  },
+  {
+   "i": 76,
+   "ini": 30.94,
+   "fim": 31.66,
+   "txt": "quebrado,"
+  },
+  {
+   "i": 77,
+   "ini": 31.88,
+   "fim": 32.42,
+   "txt": "uma"
+  },
+  {
+   "i": 78,
+   "ini": 32.42,
+   "fim": 33.1,
+   "txt": "restauração"
+  },
+  {
+   "i": 79,
+   "ini": 33.1,
+   "fim": 33.94,
+   "txt": "desconfortável,"
+  },
+  {
+   "i": 80,
+   "ini": 34.38,
+   "fim": 34.82,
+   "txt": "dor,"
+  },
+  {
+   "i": 81,
+   "ini": 35.3,
+   "fim": 35.68,
+   "txt": "ausência"
+  },
+  {
+   "i": 82,
+   "ini": 35.68,
+   "fim": 35.9,
+   "txt": "de"
+  },
+  {
+   "i": 83,
+   "ini": 35.9,
+   "fim": 36.26,
+   "txt": "dentes"
+  },
+  {
+   "i": 84,
+   "ini": 36.26,
+   "fim": 36.42,
+   "txt": "ou"
+  },
+  {
+   "i": 85,
+   "ini": 36.42,
+   "fim": 37.12,
+   "txt": "dificuldade"
+  },
+  {
+   "i": 86,
+   "ini": 37.12,
+   "fim": 37.46,
+   "txt": "para"
+  },
+  {
+   "i": 87,
+   "ini": 37.46,
+   "fim": 37.84,
+   "txt": "encaixar"
+  },
+  {
+   "i": 88,
+   "ini": 37.84,
+   "fim": 37.94,
+   "txt": "a"
+  },
+  {
+   "i": 89,
+   "ini": 37.94,
+   "fim": 38.36,
+   "txt": "mordida."
+  },
+  {
+   "i": 90,
+   "ini": 38.76,
+   "fim": 38.84,
+   "txt": "O"
+  },
+  {
+   "i": 91,
+   "ini": 38.84,
+   "fim": 39.16,
+   "txt": "corpo"
+  },
+  {
+   "i": 92,
+   "ini": 39.16,
+   "fim": 39.48,
+   "txt": "encontra"
+  },
+  {
+   "i": 93,
+   "ini": 39.48,
+   "fim": 39.84,
+   "txt": "uma"
+  },
+  {
+   "i": 94,
+   "ini": 39.84,
+   "fim": 40.1,
+   "txt": "forma"
+  },
+  {
+   "i": 95,
+   "ini": 40.1,
+   "fim": 40.26,
+   "txt": "de"
+  },
+  {
+   "i": 96,
+   "ini": 40.26,
+   "fim": 40.64,
+   "txt": "continuar"
+  },
+  {
+   "i": 97,
+   "ini": 40.64,
+   "fim": 41.48,
+   "txt": "funcionando,"
+  },
+  {
+   "i": 98,
+   "ini": 41.76,
+   "fim": 41.98,
+   "txt": "mas"
+  },
+  {
+   "i": 99,
+   "ini": 41.98,
+   "fim": 42.38,
+   "txt": "essa"
+  },
+  {
+   "i": 100,
+   "ini": 42.38,
+   "fim": 42.9,
+   "txt": "adaptação"
+  },
+  {
+   "i": 101,
+   "ini": 42.9,
+   "fim": 43.06,
+   "txt": "não"
+  },
+  {
+   "i": 102,
+   "ini": 43.06,
+   "fim": 43.5,
+   "txt": "resolve"
+  },
+  {
+   "i": 103,
+   "ini": 43.5,
+   "fim": 43.68,
+   "txt": "a"
+  },
+  {
+   "i": 104,
+   "ini": 43.68,
+   "fim": 43.96,
+   "txt": "causa."
+  },
+  {
+   "i": 105,
+   "ini": 44.38,
+   "fim": 44.7,
+   "txt": "Por"
+  },
+  {
+   "i": 106,
+   "ini": 44.7,
+   "fim": 44.96,
+   "txt": "isso,"
+  },
+  {
+   "i": 107,
+   "ini": 45.02,
+   "fim": 45.14,
+   "txt": "não"
+  },
+  {
+   "i": 108,
+   "ini": 45.14,
+   "fim": 45.54,
+   "txt": "basta"
+  },
+  {
+   "i": 109,
+   "ini": 45.54,
+   "fim": 46.18,
+   "txt": "simplesmente"
+  },
+  {
+   "i": 110,
+   "ini": 46.18,
+   "fim": 46.52,
+   "txt": "se"
+  },
+  {
+   "i": 111,
+   "ini": 46.52,
+   "fim": 46.96,
+   "txt": "obrigar"
+  },
+  {
+   "i": 112,
+   "ini": 46.96,
+   "fim": 47.1,
+   "txt": "a"
+  },
+  {
+   "i": 113,
+   "ini": 47.1,
+   "fim": 47.58,
+   "txt": "mastigar"
+  },
+  {
+   "i": 114,
+   "ini": 47.58,
+   "fim": 47.82,
+   "txt": "do"
+  },
+  {
+   "i": 115,
+   "ini": 47.82,
+   "fim": 48.08,
+   "txt": "outro"
+  },
+  {
+   "i": 116,
+   "ini": 48.08,
+   "fim": 48.56,
+   "txt": "lado."
+  },
+  {
+   "i": 117,
+   "ini": 49.16,
+   "fim": 49.88,
+   "txt": "Primeiro"
+  },
+  {
+   "i": 118,
+   "ini": 49.88,
+   "fim": 50.5,
+   "txt": "precisamos"
+  },
+  {
+   "i": 119,
+   "ini": 50.5,
+   "fim": 50.82,
+   "txt": "entender"
+  },
+  {
+   "i": 120,
+   "ini": 50.82,
+   "fim": 51.08,
+   "txt": "por"
+  },
+  {
+   "i": 121,
+   "ini": 51.08,
+   "fim": 51.2,
+   "txt": "que"
+  },
+  {
+   "i": 122,
+   "ini": 51.2,
+   "fim": 51.28,
+   "txt": "ele"
+  },
+  {
+   "i": 123,
+   "ini": 51.28,
+   "fim": 51.7,
+   "txt": "deixou"
+  },
+  {
+   "i": 124,
+   "ini": 51.7,
+   "fim": 51.84,
+   "txt": "de"
+  },
+  {
+   "i": 125,
+   "ini": 51.84,
+   "fim": 52.3,
+   "txt": "participar"
+  },
+  {
+   "i": 126,
+   "ini": 52.3,
+   "fim": 52.5,
+   "txt": "da"
+  },
+  {
+   "i": 127,
+   "ini": 52.5,
+   "fim": 53.08,
+   "txt": "mastigação."
+  },
+  {
+   "i": 128,
+   "ini": 53.08,
+   "fim": 54.1,
+   "txt": "Se"
+  },
+  {
+   "i": 129,
+   "ini": 54.1,
+   "fim": 54.54,
+   "txt": "você"
+  },
+  {
+   "i": 130,
+   "ini": 54.54,
+   "fim": 54.94,
+   "txt": "já"
+  },
+  {
+   "i": 131,
+   "ini": 54.94,
+   "fim": 55.48,
+   "txt": "escolhe"
+  },
+  {
+   "i": 132,
+   "ini": 55.48,
+   "fim": 56.78,
+   "txt": "automaticamente"
+  },
+  {
+   "i": 133,
+   "ini": 56.78,
+   "fim": 57.44,
+   "txt": "um"
+  },
+  {
+   "i": 134,
+   "ini": 57.44,
+   "fim": 57.7,
+   "txt": "lado"
+  },
+  {
+   "i": 135,
+   "ini": 57.7,
+   "fim": 57.92,
+   "txt": "para"
+  },
+  {
+   "i": 136,
+   "ini": 57.92,
+   "fim": 58.66,
+   "txt": "mastigar,"
+  },
+  {
+   "i": 137,
+   "ini": 58.88,
+   "fim": 59.0,
+   "txt": "não"
+  },
+  {
+   "i": 138,
+   "ini": 59.0,
+   "fim": 59.64,
+   "txt": "espere"
+  },
+  {
+   "i": 139,
+   "ini": 59.64,
+   "fim": 60.32,
+   "txt": "desconforto"
+  },
+  {
+   "i": 140,
+   "ini": 60.32,
+   "fim": 60.68,
+   "txt": "aumentar."
+  },
+  {
+   "i": 141,
+   "ini": 61.1,
+   "fim": 61.38,
+   "txt": "Agente"
+  },
+  {
+   "i": 142,
+   "ini": 61.38,
+   "fim": 61.54,
+   "txt": "uma"
+  },
+  {
+   "i": 143,
+   "ini": 61.54,
+   "fim": 62.1,
+   "txt": "avaliação"
+  },
+  {
+   "i": 144,
+   "ini": 62.1,
+   "fim": 62.7,
+   "txt": "pela"
+  },
+  {
+   "i": 145,
+   "ini": 62.7,
+   "fim": 63.06,
+   "txt": "link"
+  },
+  {
+   "i": 146,
+   "ini": 63.06,
+   "fim": 63.26,
+   "txt": "da"
+  },
+  {
+   "i": 147,
+   "ini": 63.26,
+   "fim": 63.48,
+   "txt": "bio."
+  },
+  {
+   "i": 148,
+   "ini": 63.82,
+   "fim": 63.92,
+   "txt": "Eu"
+  },
+  {
+   "i": 149,
+   "ini": 63.92,
+   "fim": 64.02,
+   "txt": "sou"
+  },
+  {
+   "i": 150,
+   "ini": 64.02,
+   "fim": 64.34,
+   "txt": "Karina"
+  },
+  {
+   "i": 151,
+   "ini": 64.34,
+   "fim": 64.68,
+   "txt": "Morim,"
+  },
+  {
+   "i": 152,
+   "ini": 64.82,
+   "fim": 65.3,
+   "txt": "dentista"
+  },
+  {
+   "i": 153,
+   "ini": 65.3,
+   "fim": 65.42,
+   "txt": "em"
+  },
+  {
+   "i": 154,
+   "ini": 65.42,
+   "fim": 65.72,
+   "txt": "planta"
+  },
+  {
+   "i": 155,
+   "ini": 65.72,
+   "fim": 66.3,
+   "txt": "odontista,"
+  },
+  {
+   "i": 156,
+   "ini": 66.72,
+   "fim": 66.8,
+   "txt": "no"
+  },
+  {
+   "i": 157,
+   "ini": 66.8,
+   "fim": 67.16,
+   "txt": "Brooklyn,"
+  },
+  {
+   "i": 158,
+   "ini": 67.4,
+   "fim": 67.46,
+   "txt": "em"
+  },
+  {
+   "i": 159,
+   "ini": 67.46,
+   "fim": 67.6,
+   "txt": "São"
+  },
+  {
+   "i": 160,
+   "ini": 67.6,
+   "fim": 67.94,
+   "txt": "Paulo."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.76,
+   "txt": "Se você está mastigando só de um lado, estas duas coisas preocupantes podem acontecer com você."
+  },
+  {
+   "ini": 7.32,
+   "fim": 12.78,
+   "txt": "E o mais importante é descobrir por que você começou a evitar o outro lado."
+  },
+  {
+   "ini": 13.28,
+   "fim": 18.74,
+   "txt": "A primeira é consequência sobrecarregar os dentes e a musculatura do lado, que trabalha mais."
+  },
+  {
+   "ini": 19.32,
+   "fim": 25.46,
+   "txt": "Com o tempo você pode perceber cansar só mastigar, sensibilidade, desgaste ou tensão muscular."
+  },
+  {
+   "ini": 26.08,
+   "fim": 29.36,
+   "txt": "A segunda é manter escondido o problema do lado que você evita."
+  },
+  {
+   "ini": 29.36,
+   "fim": 36.42,
+   "txt": "Talvez exista um dente quebrado, uma restauração desconfortável, dor, ausência de dentes ou"
+  },
+  {
+   "ini": 36.42,
+   "fim": 38.36,
+   "txt": "dificuldade para encaixar a mordida."
+  },
+  {
+   "ini": 38.76,
+   "fim": 43.96,
+   "txt": "O corpo encontra uma forma de continuar funcionando, mas essa adaptação não resolve a causa."
+  },
+  {
+   "ini": 44.38,
+   "fim": 48.56,
+   "txt": "Por isso, não basta simplesmente se obrigar a mastigar do outro lado."
+  },
+  {
+   "ini": 49.16,
+   "fim": 53.08,
+   "txt": "Primeiro precisamos entender por que ele deixou de participar da mastigação."
+  },
+  {
+   "ini": 53.08,
+   "fim": 60.68,
+   "txt": "Se você já escolhe automaticamente um lado para mastigar, não espere desconforto aumentar."
+  },
+  {
+   "ini": 61.1,
+   "fim": 63.48,
+   "txt": "Agente uma avaliação pela link da bio."
+  },
+  {
+   "ini": 63.82,
+   "fim": 67.94,
+   "txt": "Eu sou Karina Morim, dentista em planta odontista, no Brooklyn, em São Paulo."
+  }
+ ]
+}

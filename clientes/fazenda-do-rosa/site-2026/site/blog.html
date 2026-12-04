@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diário do Rosa · Fazenda do Rosa</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+<section class="bg sand-top">
+  <img class="bgi" src="img/hp-topo-areia.jpg" alt="">
+  <div class="in">
+    <h1 class="ttl-up">Diário do Rosa <b>Histórias de Reconexão</b></h1>
+    <p>Aqui compartilhamos <b>histórias autênticas</b>, guias especiais e a filosofia de vida que inspira cada dia na <b>Fazenda do Rosa</b>. Cada artigo é um convite para viver de forma mais <b><i>consciente e conectada</i></b>.</p>
+  </div>
+</section>
+
+<section class="bg blog-sec">
+  <img class="bgi" src="img/b-bg-mar.jpg" alt="">
+  <div id="rows"></div>
+</section>
+
+<script>
+var SEC=[
+ ['Guias da Região:',['Roteiro de 3 Dias na Praia do Rosa: O Guia Definitivo','As 5 Melhores Trilhas para Fazer no Rosa','Onde Ver o Pôr do Sol Mais Bonito da Região','Guia Completo da Temporada de Baleias','Como Chegar à Praia do Rosa: Todas as Opções de Transporte','Os Melhores Restaurantes da Praia do Rosa']],
+ ['Histórias do Rosa:',['Da Fazenda à Mesa: Uma Conversa com Nosso Chef','A História da Família Haleva e o Sonho que Virou a Fazenda','Casamento Real: A História de Diego e Glauber','35 Anos de Histórias: Como a Fazenda do Rosa Nasceu','Memórias de Hóspedes: 35 Anos de Momentos Especiais']],
+ ['Bem-Estar &amp; Natureza:',['5 Benefícios da Yoga Praticada de Frente para o Mar',"A Filosofia 'Slow Living': Como Desacelerar na Vida Moderna",'Meditação para Iniciantes: Um Guia Prático','Como a Natureza Cura: A Ciência por Trás do Bem-Estar','Desconexão Digital: Por que Menos Tela Significa Mais Vida','O Poder Terapêutico do Som das Ondas']],
+ ['Sustentabilidade em Ação:',['Nosso Compromisso com o Lixo Zero: Como Fazemos a Diferença','Apoiando a Comunidade Local: Conheça Nossos Parceiros','Preservação da Mata Atlântica: Nosso Papel na Conservação','35 Anos Cuidando da Natureza: Nossa Jornada Sustentável','Turismo Consciente: Como Você Pode Viajar com Mais Propósito']]
+];
+var n=0,h='';
+SEC.forEach(function(s){
+  h+='<div class="blog-row"><h2>'+s[0]+'</h2><div class="scroller">';
+  s[1].forEach(function(t){n++;var f='b-'+(n<10?'0':'')+n+'.jpg';
+    h+='<article class="glass post"><img src="img/'+f+'" alt="" loading="lazy"><h3>'+t+'</h3><a class="pill" href="materia.html?t='+encodeURIComponent(t)+'&amp;i='+f+'">Ler matéria</a></article>'});
+  h+='</div></div>';
+});
+document.getElementById('rows').innerHTML=h;
+</script>
+<script src="common.js"></script>
+</body></html>

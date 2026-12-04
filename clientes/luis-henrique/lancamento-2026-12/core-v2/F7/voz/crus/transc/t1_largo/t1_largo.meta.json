@@ -1,0 +1,20 @@
+{
+  "fonte": "F7\\voz\\crus\\t1_largo.wav",
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 7.0,
+  "tempo_carga_s": 102.6,
+  "tempo_transcricao_s": 85.7,
+  "velocidade": "0.1x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "F7\\voz\\crus\\transc\\t1_largo\\t1_largo.txt",
+    "F7\\voz\\crus\\transc\\t1_largo\\t1_largo.srt",
+    "F7\\voz\\crus\\transc\\t1_largo\\t1_largo.vtt",
+    "F7\\voz\\crus\\transc\\t1_largo\\t1_largo.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

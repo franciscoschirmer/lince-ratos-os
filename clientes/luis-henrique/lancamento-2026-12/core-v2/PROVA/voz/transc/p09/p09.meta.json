@@ -1,0 +1,20 @@
+{
+  "fonte": "PROVA\\voz\\p09.wav",
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 6.48,
+  "tempo_carga_s": 10.9,
+  "tempo_transcricao_s": 1.7,
+  "velocidade": "3.9x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "PROVA\\voz\\transc\\p09\\p09.txt",
+    "PROVA\\voz\\transc\\p09\\p09.srt",
+    "PROVA\\voz\\transc\\p09\\p09.vtt",
+    "PROVA\\voz\\transc\\p09\\p09.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

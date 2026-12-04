@@ -17,3 +17,7 @@
 
 ## Black 2026
 - 2026-10-20 · áudio da Vic (`transcricoes/2026-10-20-audio-vic-black.md`): 50% OFF, carrinho abre 11/11, antecipação com Save the Date, e-mails e mensagens do grupo, criativos reaproveitados. Tarefa-mãe no ClickUp: 17trfwhp3n3 (🎯 Projetos Especiais). Reaproveitamento de criativos das Blacks anteriores em `black-2026/`.
+- LP da Black no RD Station (id 9459172), no ar em materiais.fazendadorosa.com.br/black-friday desde 28/10/2026: redação e o que foi aplicado em `black-2026/lp-black-2026-redacao.md`, imagens em `black-2026/lp-imagens/`. Formulário (nome, e-mail, celular) cai na Base de Leads do RD e redireciona pro Grupo VIP; botão verde rola até o formulário.
+- Grupo VIP do WhatsApp: grupo 1 (chat.whatsapp.com/Dt1DoDEJFgl3rIT5wV3INk) criado em 28/10 e lotado em 04/11; grupo 2 (chat.whatsapp.com/D8j9DO0qxvd76TyXgfmoAL) é o destino da LP desde 04/11. Quando lotar: Configurações da LP > Ação de formulário > trocar a URL > Aplicar alterações.
+- Rastreio: pixel do Meta 1120203188556916 instalado pela integração "Eventos do Facebook Ads" do RD (todas as LPs; API de Conversões desligada). O GTM-P9NDB6DN saiu da LP em 28/10 (continua no site), porque disparava Lead em toda visita.
+- Drive da campanha: pasta 2026 > BLACK FRIDAY (`15FJjBEgTwdQ0zf82GzocOgw_5hdmt_n8`), com "Vídeos ajustados" e "BF09 · Fim de semana em família" (`1EY_0ClQMhnYnvlNIsWYo2-XtQjOdroSp`). Vídeos da Black em `black-2026/reels-black/` (planos JSON, montadores, takes fora do git).

@@ -1,0 +1,474 @@
+{
+  "fonte": "originais\\amostra-fala-pt.mp4",
+  "duracao": 16.0,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 3.46,
+      "texto": "Doutora, tem alguma medicação que ajude a ter mais disposição?",
+      "prob_sem_fala": 0.011,
+      "logprob_medio": -0.118,
+      "palavras": [
+        {
+          "palavra": "Doutora,",
+          "inicio": 0.0,
+          "fim": 0.64,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "tem",
+          "inicio": 0.64,
+          "fim": 0.78,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "alguma",
+          "inicio": 0.78,
+          "fim": 1.02,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "medicação",
+          "inicio": 1.02,
+          "fim": 1.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 1.54,
+          "fim": 2.0,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "ajude",
+          "inicio": 2.0,
+          "fim": 2.36,
+          "probabilidade": 0.942
+        },
+        {
+          "palavra": "a",
+          "inicio": 2.36,
+          "fim": 2.46,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "ter",
+          "inicio": 2.46,
+          "fim": 2.58,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "mais",
+          "inicio": 2.58,
+          "fim": 2.76,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "disposição?",
+          "inicio": 2.76,
+          "fim": 3.46,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 3.72,
+      "fim": 6.62,
+      "texto": "Gente, essa resposta é difícil de dar, né?",
+      "prob_sem_fala": 0.011,
+      "logprob_medio": -0.118,
+      "palavras": [
+        {
+          "palavra": "Gente,",
+          "inicio": 3.72,
+          "fim": 4.32,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "essa",
+          "inicio": 4.32,
+          "fim": 4.64,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "resposta",
+          "inicio": 4.64,
+          "fim": 5.26,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 5.26,
+          "fim": 5.58,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "difícil",
+          "inicio": 5.58,
+          "fim": 5.78,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 5.78,
+          "fim": 6.2,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "dar,",
+          "inicio": 6.2,
+          "fim": 6.4,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "né?",
+          "inicio": 6.5,
+          "fim": 6.62,
+          "probabilidade": 0.995
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 6.72,
+      "fim": 14.32,
+      "texto": "Porque tem tanta coisa que pode causar cansaço físico, mental, indisposição, tanta coisa.",
+      "prob_sem_fala": 0.011,
+      "logprob_medio": -0.118,
+      "palavras": [
+        {
+          "palavra": "Porque",
+          "inicio": 6.72,
+          "fim": 7.2,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tem",
+          "inicio": 7.2,
+          "fim": 7.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tanta",
+          "inicio": 7.42,
+          "fim": 7.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "coisa",
+          "inicio": 7.84,
+          "fim": 8.28,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 8.28,
+          "fim": 8.52,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "pode",
+          "inicio": 8.52,
+          "fim": 8.8,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "causar",
+          "inicio": 8.8,
+          "fim": 9.56,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "cansaço",
+          "inicio": 9.56,
+          "fim": 11.36,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "físico,",
+          "inicio": 11.36,
+          "fim": 12.32,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "mental,",
+          "inicio": 12.32,
+          "fim": 12.58,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "indisposição,",
+          "inicio": 12.82,
+          "fim": 13.6,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "tanta",
+          "inicio": 13.62,
+          "fim": 13.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "coisa.",
+          "inicio": 13.84,
+          "fim": 14.32,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 15.04,
+      "fim": 15.64,
+      "texto": "Desidratação.",
+      "prob_sem_fala": 0.011,
+      "logprob_medio": -0.118,
+      "palavras": [
+        {
+          "palavra": "Desidratação.",
+          "inicio": 15.04,
+          "fim": 15.64,
+          "probabilidade": 0.999
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Doutora,",
+      "inicio": 0.0,
+      "fim": 0.64,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "tem",
+      "inicio": 0.64,
+      "fim": 0.78,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "alguma",
+      "inicio": 0.78,
+      "fim": 1.02,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "medicação",
+      "inicio": 1.02,
+      "fim": 1.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 1.54,
+      "fim": 2.0,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "ajude",
+      "inicio": 2.0,
+      "fim": 2.36,
+      "probabilidade": 0.942
+    },
+    {
+      "palavra": "a",
+      "inicio": 2.36,
+      "fim": 2.46,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "ter",
+      "inicio": 2.46,
+      "fim": 2.58,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "mais",
+      "inicio": 2.58,
+      "fim": 2.76,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "disposição?",
+      "inicio": 2.76,
+      "fim": 3.46,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "Gente,",
+      "inicio": 3.72,
+      "fim": 4.32,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "essa",
+      "inicio": 4.32,
+      "fim": 4.64,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "resposta",
+      "inicio": 4.64,
+      "fim": 5.26,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 5.26,
+      "fim": 5.58,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "difícil",
+      "inicio": 5.58,
+      "fim": 5.78,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 5.78,
+      "fim": 6.2,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "dar,",
+      "inicio": 6.2,
+      "fim": 6.4,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "né?",
+      "inicio": 6.5,
+      "fim": 6.62,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "Porque",
+      "inicio": 6.72,
+      "fim": 7.2,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tem",
+      "inicio": 7.2,
+      "fim": 7.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tanta",
+      "inicio": 7.42,
+      "fim": 7.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "coisa",
+      "inicio": 7.84,
+      "fim": 8.28,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 8.28,
+      "fim": 8.52,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "pode",
+      "inicio": 8.52,
+      "fim": 8.8,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "causar",
+      "inicio": 8.8,
+      "fim": 9.56,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "cansaço",
+      "inicio": 9.56,
+      "fim": 11.36,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "físico,",
+      "inicio": 11.36,
+      "fim": 12.32,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "mental,",
+      "inicio": 12.32,
+      "fim": 12.58,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "indisposição,",
+      "inicio": 12.82,
+      "fim": 13.6,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "tanta",
+      "inicio": 13.62,
+      "fim": 13.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "coisa.",
+      "inicio": 13.84,
+      "fim": 14.32,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Desidratação.",
+      "inicio": 15.04,
+      "fim": 15.64,
+      "probabilidade": 0.999
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.46,
+      "texto": "Doutora, tem alguma medicação que ajude a"
+    },
+    {
+      "inicio": 2.46,
+      "fim": 3.46,
+      "texto": "ter mais disposição?"
+    },
+    {
+      "inicio": 3.72,
+      "fim": 6.62,
+      "texto": "Gente, essa resposta é difícil de dar, né?"
+    },
+    {
+      "inicio": 6.72,
+      "fim": 9.56,
+      "texto": "Porque tem tanta coisa que pode causar"
+    },
+    {
+      "inicio": 9.56,
+      "fim": 13.6,
+      "texto": "cansaço físico, mental, indisposição,"
+    },
+    {
+      "inicio": 13.62,
+      "fim": 14.32,
+      "texto": "tanta coisa."
+    },
+    {
+      "inicio": 15.04,
+      "fim": 15.64,
+      "texto": "Desidratação."
+    }
+  ]
+}

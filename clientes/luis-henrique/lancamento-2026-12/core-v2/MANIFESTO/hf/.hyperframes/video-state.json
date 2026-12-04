@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "historyId": "8e2b5f49-2e40-4747-84d0-1ade202c3d1d",
+  "currentRevision": "eed9be11-23d6-41cb-8756-f216d48a8cbf",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "e2765b008c3b3e5126b8a91499f65bcf87102bd4850709fbd6483c6bdaf671d7",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\e2\\e2765b008c3b3e5126b8a91499f65bcf87102bd4850709fbd6483c6bdaf671d7"
+    },
+    "meta.json": {
+      "hash": "711bbc4a1d5678f434734d011fc68bbfb4a047171caeffe47b37a8bf817f45cb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\71\\711bbc4a1d5678f434734d011fc68bbfb4a047171caeffe47b37a8bf817f45cb"
+    },
+    "package.json": {
+      "hash": "e12fc25d724919ac839206d89083aeec01aba7197fc390ffedc94adb1c3645e3",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\e1\\e12fc25d724919ac839206d89083aeec01aba7197fc390ffedc94adb1c3645e3"
+    },
+    "compositions/atras.html": {
+      "hash": "3cab2ff69a891e4e681a63b3d7aefd9e12bcb2f3762b246520d4c773bf1ea5b2",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\3c\\3cab2ff69a891e4e681a63b3d7aefd9e12bcb2f3762b246520d4c773bf1ea5b2"
+    }
+  },
+  "revisions": {
+    "8e09a9b1-7e75-4d2f-bc60-fb2417a5c1b9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795649100255,
+      "endedAt": 1795649100257,
+      "files": {
+        "compositions/atras.html": {
+          "before": null,
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\65\\6506f28716febf8f37b48b3603139f5678e89e4579ad0fe090d08b241909f942"
+        }
+      }
+    },
+    "2c4c60ee-155f-40b3-8717-a25630be7496": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795695715382,
+      "endedAt": 1795695715389,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\70\\7054ce94ce6f89cfeef3d44d65de10f77b72318e4efbc4a897af456f41e0c00a",
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\e2\\e2765b008c3b3e5126b8a91499f65bcf87102bd4850709fbd6483c6bdaf671d7"
+        }
+      }
+    },
+    "eed9be11-23d6-41cb-8756-f216d48a8cbf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795695820748,
+      "endedAt": 1795695820752,
+      "files": {
+        "compositions/atras.html": {
+          "before": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\65\\6506f28716febf8f37b48b3603139f5678e89e4579ad0fe090d08b241909f942",
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\8e2b5f49-2e40-4747-84d0-1ade202c3d1d\\blobs\\3c\\3cab2ff69a891e4e681a63b3d7aefd9e12bcb2f3762b246520d4c773bf1ea5b2"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "3c1b0cdc-a0f3-4409-9021-8e08c9e76304",
+      "completedAt": 1795695883266,
+      "output": "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\clientes\\luis-henrique\\lancamento-2026-12\\core-v2\\MANIFESTO\\work\\atras.webm",
+      "status": "completed",
+      "revision": "eed9be11-23d6-41cb-8756-f216d48a8cbf"
+    },
+    "retainedRevisions": [
+      "eed9be11-23d6-41cb-8756-f216d48a8cbf",
+      "2c4c60ee-155f-40b3-8717-a25630be7496"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

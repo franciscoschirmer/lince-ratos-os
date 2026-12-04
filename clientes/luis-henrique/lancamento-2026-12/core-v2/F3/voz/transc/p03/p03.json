@@ -1,0 +1,266 @@
+{
+  "fonte": "F3\\voz\\p03.wav",
+  "duracao": 6.24,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 3.2,
+      "texto": "que nos últimos seis anos teve um aumento de 95%",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.086,
+      "palavras": [
+        {
+          "palavra": "que",
+          "inicio": 0.0,
+          "fim": 0.0,
+          "probabilidade": 0.55
+        },
+        {
+          "palavra": "nos",
+          "inicio": 0.0,
+          "fim": 0.1,
+          "probabilidade": 0.942
+        },
+        {
+          "palavra": "últimos",
+          "inicio": 0.1,
+          "fim": 0.26,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "seis",
+          "inicio": 0.26,
+          "fim": 0.5,
+          "probabilidade": 0.911
+        },
+        {
+          "palavra": "anos",
+          "inicio": 0.5,
+          "fim": 0.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "teve",
+          "inicio": 0.82,
+          "fim": 1.84,
+          "probabilidade": 0.871
+        },
+        {
+          "palavra": "um",
+          "inicio": 1.9,
+          "fim": 2.02,
+          "probabilidade": 0.845
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 2.02,
+          "fim": 2.22,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 2.22,
+          "fim": 2.34,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "95",
+          "inicio": 2.34,
+          "fim": 2.78,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "%",
+          "inicio": 2.78,
+          "fim": 3.2,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 3.2,
+      "fim": 6.06,
+      "texto": "na procura por procedimentos estéticos do homem.",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.086,
+      "palavras": [
+        {
+          "palavra": "na",
+          "inicio": 3.2,
+          "fim": 3.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "procura",
+          "inicio": 3.84,
+          "fim": 4.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "por",
+          "inicio": 4.42,
+          "fim": 4.52,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "procedimentos",
+          "inicio": 4.52,
+          "fim": 4.92,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "estéticos",
+          "inicio": 4.92,
+          "fim": 5.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "do",
+          "inicio": 5.54,
+          "fim": 5.84,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "homem.",
+          "inicio": 5.84,
+          "fim": 6.06,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "que",
+      "inicio": 0.0,
+      "fim": 0.0,
+      "probabilidade": 0.55
+    },
+    {
+      "palavra": "nos",
+      "inicio": 0.0,
+      "fim": 0.1,
+      "probabilidade": 0.942
+    },
+    {
+      "palavra": "últimos",
+      "inicio": 0.1,
+      "fim": 0.26,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "seis",
+      "inicio": 0.26,
+      "fim": 0.5,
+      "probabilidade": 0.911
+    },
+    {
+      "palavra": "anos",
+      "inicio": 0.5,
+      "fim": 0.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "teve",
+      "inicio": 0.82,
+      "fim": 1.84,
+      "probabilidade": 0.871
+    },
+    {
+      "palavra": "um",
+      "inicio": 1.9,
+      "fim": 2.02,
+      "probabilidade": 0.845
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 2.02,
+      "fim": 2.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 2.22,
+      "fim": 2.34,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "95",
+      "inicio": 2.34,
+      "fim": 2.78,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "%",
+      "inicio": 2.78,
+      "fim": 3.2,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "na",
+      "inicio": 3.2,
+      "fim": 3.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "procura",
+      "inicio": 3.84,
+      "fim": 4.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "por",
+      "inicio": 4.42,
+      "fim": 4.52,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "procedimentos",
+      "inicio": 4.52,
+      "fim": 4.92,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "estéticos",
+      "inicio": 4.92,
+      "fim": 5.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "do",
+      "inicio": 5.54,
+      "fim": 5.84,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "homem.",
+      "inicio": 5.84,
+      "fim": 6.06,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.22,
+      "texto": "que nos últimos seis anos teve um aumento"
+    },
+    {
+      "inicio": 2.22,
+      "fim": 4.92,
+      "texto": "de 95 % na procura por procedimentos"
+    },
+    {
+      "inicio": 4.92,
+      "fim": 6.06,
+      "texto": "estéticos do homem."
+    }
+  ]
+}

@@ -41,25 +41,57 @@ def fonte(nome, tam):
     if k not in _fontes: _fontes[k] = ImageFont.truetype(FONTES[nome], tam)
     return _fontes[k]
 
+# A The Seasons desta máquina é a versão DEMO da Fontspring: todo caractere acentuado (í, ã, ê, ç...) vira um
+# glifo "DEMO" (a Marina pegou no BF09 v1, 2026-11-03). Nas fontes "script"/"scriptb" o texto é desenhado sem o
+# acento e o acento entra à mão: agudo/grave como traço, circunflexo como duas pernas, til como curva; no "í" o
+# ponto do i é apagado antes. Fonte licenciada resolve de vez (pendência antiga).
+ACENTOS = {"á": ("a", "agudo"), "é": ("e", "agudo"), "í": ("i", "agudo"), "ó": ("o", "agudo"), "ú": ("u", "agudo"),
+           "à": ("a", "grave"), "â": ("a", "circ"), "ê": ("e", "circ"), "ô": ("o", "circ"), "ã": ("a", "til"), "õ": ("o", "til"),
+           "Á": ("A", "agudo"), "É": ("E", "agudo"), "Í": ("I", "agudo"), "Ó": ("O", "agudo"), "Ú": ("U", "agudo"), "Ã": ("A", "til"), "Õ": ("O", "til")}
+
+def _acentos_a_mao(d, x, y_topo, t, f, tam, cor):
+    """Desenha os acentos do texto t (fonte script) já escrito sem eles a partir de (x, y_topo)."""
+    base = "".join(ACENTOS.get(ch, (ch,))[0] for ch in t)
+    for i, ch in enumerate(t):
+        if ch not in ACENTOS: continue
+        letra, tipo = ACENTOS[ch]
+        x0 = x + f.getlength(base[:i]); bb = f.getbbox(letra); lw = f.getlength(letra)
+        cx = x0 + bb[0] + (bb[2] - bb[0]) / 2 + tam * 0.06   # itálica: acento um pouco à direita
+        topo = y_topo + bb[1]                                  # topo do glifo (no i, o topo do ponto)
+        if letra == "i":  # apaga o ponto do i (terço de cima do glifo) e põe o acento no lugar
+            d.rectangle((x0 + bb[0] - tam * 0.02, topo - 1, x0 + bb[2] + tam * 0.02, topo + (bb[3] - bb[1]) * 0.36), fill=(0, 0, 0, 0))
+            topo = topo + (bb[3] - bb[1]) * 0.36 - tam * 0.02
+        g = max(2, int(tam * 0.055)); a = tam * 0.14
+        if tipo == "agudo": d.line([(cx - a * 0.35, topo - a * 0.15), (cx + a * 0.35, topo - a * 0.95)], fill=cor, width=g)
+        elif tipo == "grave": d.line([(cx - a * 0.35, topo - a * 0.95), (cx + a * 0.35, topo - a * 0.15)], fill=cor, width=g)
+        elif tipo == "circ": d.line([(cx - a * 0.45, topo - a * 0.15), (cx, topo - a * 0.9), (cx + a * 0.45, topo - a * 0.15)], fill=cor, width=g, joint="curve")
+        elif tipo == "til":
+            pts = [(cx - a * 0.55 + a * 1.1 * k / 12, topo - a * 0.55 - a * 0.3 * __import__("math").sin(k / 12 * 2 * 3.14159)) for k in range(13)]
+            d.line(pts, fill=cor, width=g, joint="curve")
+
 def desenha_texto(img, el, alpha=1.0, escala=1.0):
     """Desenha um elemento de texto (PIL RGBA) centralizado em x, com a linha de base em y."""
     cor = CORES.get(el.get("cor", "cream"), el.get("cor"))
     partes = el.get("partes") or [[el["txt"], el.get("fonte", "regular")]]
+    # fonte script (demo): escreve sem acento e desenha o acento à mão (ver ACENTOS)
+    partes = [["".join(ACENTOS.get(c, (c,))[0] for c in t), fn, t] if fn in ("script", "scriptb") and any(c in ACENTOS for c in t) else [t, fn, None] for t, fn in partes]
     tam = int(round(el["tam"] * escala)); esp = el.get("esp", 0) * escala
-    fs = [fonte(f, tam) for _, f in partes]
-    largs = [f.getlength(t) + esp * len(t) for (t, _), f in zip(partes, fs)]
+    fs = [fonte(f, tam) for _, f, _ in partes]
+    largs = [f.getlength(t) + esp * len(t) for (t, _, _), f in zip(partes, fs)]
     total = sum(largs); x = el.get("x", W / 2) - total / 2; y = el["y"]
     camada = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(camada)
     contorno = el.get("contorno", 0); sombra = el.get("sombra", 0)
     if sombra:  # sombra: deslocamento em px; desenha o texto em preto, borrado, por baixo
         from PIL import ImageFilter
         sc = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sc); xs = x
-        for (t, fn), f, lg in zip(partes, fs, largs):
+        for (t, fn, orig), f, lg in zip(partes, fs, largs):
             asc, _ = f.getmetrics()
-            if fn != "emoji": ds.text((xs + sombra, y - asc + sombra), t, font=f, fill=(0, 0, 0, 170))
+            if fn != "emoji":
+                ds.text((xs + sombra, y - asc + sombra), t, font=f, fill=(0, 0, 0, 170))
+                if orig: _acentos_a_mao(ds, xs + sombra, y - asc + sombra, orig, f, tam, (0, 0, 0, 170))
             xs += lg
         camada.alpha_composite(sc.filter(ImageFilter.GaussianBlur(max(2, sombra * 1.5))))
-    for (t, fn), f, lg in zip(partes, fs, largs):
+    for (t, fn, orig), f, lg in zip(partes, fs, largs):
         asc, desc = f.getmetrics()
         if esp:
             cx = x
@@ -73,6 +105,7 @@ def desenha_texto(img, el, alpha=1.0, escala=1.0):
                 d.text((x, y - asc), t, font=f, embedded_color=True)
             else:
                 d.text((x, y - asc), t, font=f, fill=cor + (255,))
+                if orig: _acentos_a_mao(d, x, y - asc, orig, f, tam, cor + (255,))
         x += lg
     if alpha < 1: camada.putalpha(camada.getchannel("A").point(lambda v: int(v * alpha)))
     img.alpha_composite(camada)

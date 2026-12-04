@@ -1,0 +1,492 @@
+{
+ "saida": "F3-95-luis-henrique-v2.mp4",
+ "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+ "fontes": "../fontes",
+ "sons": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/sons",
+ "fala": {
+  "arquivo": "PALESTRA_iPhone16001_08281850_D008-001.mov",
+  "stream": 1,
+  "ini": 1.4,
+  "trechos": [
+   [
+    2453.06,
+    2455.38
+   ],
+   [
+    2455.58,
+    2459.96
+   ],
+   {
+    "silencio": 0.45
+   },
+   [
+    2463.63,
+    2464.7
+   ],
+   [
+    2465.46,
+    2467.1
+   ],
+   [
+    2467.44,
+    2469.42
+   ],
+   [
+    2471.56,
+    2472.06
+   ]
+  ]
+ },
+ "clipes": [
+  {
+   "arquivo": "A001_08281752_C678.mov",
+   "src": 0.0,
+   "ini": 0.0,
+   "fim": 1.4,
+   "cor": "pb",
+   "vel": 1.06,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "arquivo": "A001_08281913_C716.mov",
+   "src": 2.0,
+   "ini": 1.4,
+   "fim": 4.84,
+   "cor": "palco",
+   "flash": true,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 3.0,
+   "ini": 4.84,
+   "fim": 8.1,
+   "cor": "palco",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "arquivo": "A001_08281912_C713.mov",
+   "src": 1.0,
+   "ini": 8.1,
+   "fim": 10.16,
+   "cor": "palco",
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "arquivo": "A001_08281908_C707.mov",
+   "src": 0.5,
+   "ini": 10.16,
+   "fim": 11.8,
+   "cor": "palco",
+   "punch": 0.14,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "arquivo": "A001_08281913_C715.mov",
+   "src": 0.0,
+   "ini": 11.8,
+   "fim": 14.0,
+   "cor": "palco",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "fade_out": 0.3
+  }
+ ],
+ "cartela": {
+  "ini": 14.0,
+  "fim": 16.5,
+  "linhas": [
+   {
+    "linha": 60,
+    "y": 820
+   },
+   {
+    "txt": "POTÊNCIA MÉDICA",
+    "fonte": "Outfit ExtraBold",
+    "px": 104,
+    "esp": 6,
+    "y": 900
+   },
+   {
+    "txt": "Dr. Luis Henrique Nunes",
+    "fonte": "Nunito Sans",
+    "px": 52,
+    "cor": "CCCCCC",
+    "y": 995,
+    "atraso": 0.15
+   },
+   {
+    "txt": "WORKSHOP AO VIVO · 07.12",
+    "fonte": "Outfit SemiBold",
+    "px": 54,
+    "esp": 5,
+    "dourado": true,
+    "y": 1110,
+    "atraso": 0.35
+   },
+   {
+    "txt": "Inscrição no link",
+    "fonte": "Nunito Sans",
+    "px": 42,
+    "cor": "B5B5B5",
+    "y": 1200,
+    "atraso": 0.55
+   }
+  ]
+ },
+ "sfx": [
+  {
+   "som": "subida",
+   "t": 0.1,
+   "db": -12
+  },
+  {
+   "som": "flash",
+   "t": 1.36,
+   "db": -14
+  },
+  {
+   "som": "impacto",
+   "t": 1.4,
+   "db": -4
+  },
+  {
+   "som": "pop",
+   "t": 1.8,
+   "db": -20
+  },
+  {
+   "som": "pop",
+   "t": 2.52,
+   "db": -20
+  },
+  {
+   "som": "ding",
+   "t": 4.24,
+   "db": -19
+  },
+  {
+   "som": "whoosh",
+   "t": 4.74,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "t": 6.0,
+   "db": -20
+  },
+  {
+   "som": "ding",
+   "t": 7.02,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "t": 9.04,
+   "db": -20
+  },
+  {
+   "som": "boom",
+   "t": 10.16,
+   "db": -4
+  },
+  {
+   "som": "impacto",
+   "t": 10.16,
+   "db": -11
+  },
+  {
+   "som": "whoosh",
+   "t": 11.7,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "t": 12.02,
+   "db": -20
+  },
+  {
+   "som": "ding",
+   "t": 13.44,
+   "db": -19
+  },
+  {
+   "som": "impacto",
+   "t": 14.0,
+   "db": -9
+  },
+  {
+   "som": "ding",
+   "t": 14.35,
+   "db": -17
+  }
+ ],
+ "trilha": {
+  "arquivo": "trilha-teste.wav",
+  "db": -17
+ },
+ "ambiente": [
+  {
+   "arquivo": "A001_08281752_C678.mov",
+   "stream": 1,
+   "src": 0.0,
+   "ini": 0.0,
+   "fim": 1.4,
+   "db": -12
+  }
+ ],
+ "id": {
+  "dourado": "C9A96E",
+  "leg_fonte": "Outfit SemiBold",
+  "leg_px": 64,
+  "leg_y": 1380,
+  "num_fonte": "Outfit ExtraBold",
+  "num_px": 300,
+  "num_y": 340,
+  "sec_px": 80,
+  "pri_px": 132,
+  "sec_y": 1238,
+  "pri_y": 1262,
+  "vaz_px": 440,
+  "vaz_borda": 4
+ },
+ "blocos": [
+  {
+   "sec": [
+    [
+     "Está",
+     1.42
+    ],
+    [
+     "tendo",
+     1.55
+    ],
+    [
+     "um",
+     1.7
+    ]
+   ],
+   "pri": [
+    [
+     "MERCADO",
+     1.8
+    ]
+   ],
+   "fim": 2.22
+  },
+  {
+   "sec": [
+    [
+     "que",
+     2.22
+    ],
+    [
+     "está",
+     2.45
+    ]
+   ],
+   "pri": [
+    [
+     "CRESCENDO",
+     2.52
+    ],
+    [
+     "MUITO",
+     3.0
+    ]
+   ],
+   "fim": 3.8
+  },
+  {
+   "sec": [
+    [
+     "que",
+     3.82
+    ],
+    [
+     "é",
+     4.1
+    ],
+    [
+     "a",
+     4.2
+    ]
+   ],
+   "pri": [
+    [
+     "SAÚDE",
+     4.24
+    ],
+    [
+     "MASCULINA",
+     4.5
+    ]
+   ],
+   "ouro": true,
+   "fim": 4.84
+  },
+  {
+   "sec": [
+    [
+     "os",
+     4.84
+    ],
+    [
+     "homens",
+     5.06
+    ],
+    [
+     "estão",
+     5.24
+    ],
+    [
+     "cada",
+     5.44
+    ],
+    [
+     "vez",
+     5.6
+    ]
+   ],
+   "pri": [
+    [
+     "PROCURANDO",
+     6.0
+    ]
+   ],
+   "fim": 6.62
+  },
+  {
+   "sec": [
+    [
+     "mais",
+     6.62
+    ]
+   ],
+   "pri": [
+    [
+     "TRATAMENTO",
+     7.02
+    ]
+   ],
+   "ouro": true,
+   "fim": 8.1
+  },
+  {
+   "sec": [
+    [
+     "nos",
+     8.56
+    ],
+    [
+     "últimos",
+     8.7
+    ]
+   ],
+   "pri": [
+    [
+     "SEIS",
+     9.04
+    ],
+    [
+     "ANOS",
+     9.26
+    ]
+   ],
+   "fim": 9.68
+  },
+  {
+   "sec": [
+    [
+     "teve",
+     9.7
+    ],
+    [
+     "um",
+     9.86
+    ],
+    [
+     "aumento",
+     9.92
+    ],
+    [
+     "de",
+     10.08
+    ]
+   ],
+   "fim": 11.28
+  },
+  {
+   "sec": [
+    [
+     "na",
+     11.3
+    ],
+    [
+     "procura",
+     11.4
+    ],
+    [
+     "por",
+     11.92
+    ]
+   ],
+   "pri": [
+    [
+     "PROCEDIMENTOS",
+     12.02
+    ],
+    [
+     "/",
+     12.4
+    ],
+    [
+     "ESTÉTICOS",
+     12.42
+    ]
+   ],
+   "fim": 13.24
+  },
+  {
+   "sec": [
+    [
+     "do",
+     13.26
+    ]
+   ],
+   "pri": [
+    [
+     "HOMEM",
+     13.44
+    ]
+   ],
+   "ouro": true,
+   "fim": 14.0
+  }
+ ],
+ "vazados": [
+  {
+   "txt": "+95%",
+   "ini": 10.16,
+   "fim": 11.28,
+   "y": 400
+  }
+ ]
+}

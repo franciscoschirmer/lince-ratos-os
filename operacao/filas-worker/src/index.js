@@ -1,5 +1,5 @@
 // Filas de aprovação e revisão no chat do ClickUp (mesma lógica de .claude/skills/fila-aprovacao/fila.mjs).
-// Roda na Cloudflare por horário (wrangler.toml), seg-sex 10h e 16h30 de Brasília.
+// Roda na Cloudflare por horário (wrangler.toml), seg-sex 10h e 16h30 de Brasília, com reenvio do que não sair.
 // Também roda o Farol de Clientes (src/farol.js): todo dia às 7h e, em até 1 minuto, sempre que uma peça do Calendário
 // entra ou sai de "postado/subido" (webhook do ClickUp → marca no KV → cron de 1 min dispara a recontagem numa invocação própria).
 // E a postagem automática a cada 1 min (src/postar.js).
@@ -95,15 +95,64 @@ async function postar(env, nome, texto) {
     { method: 'POST', body: JSON.stringify({ type: 'message', content: texto, content_format: 'text/md', assignee: M.assignee }) });
 }
 
-async function rodar(env, nome) {
+// ---------- Disparo das filas: uma invocação por fila, com registro e reenvio ----------
+// Cada fila roda numa invocação própria (a CPU do plano grátis é curta). O KV guarda o que saiu em cada horário;
+// a cada 5 min o cron confere e reenvia o que faltou: até 3 tentativas, 5 min entre elas, depois avisa no canal.
+const SLOTS = [{ id: '10h', ini: 600, fim: 980 }, { id: '16h30', ini: 990, fim: 1200 }]; // minutos do dia em Brasília
+const MAX_TENTATIVAS = 3, INTERVALO = 5 * 60000, TTL_FILA = 3 * 86400;
+const agoraTxt = () => new Date().toLocaleString('pt-BR', { timeZone: tz });
+function relogioBR() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return { data: `${p.year}-${p.month}-${p.day}`, minutos: Number(p.hour) * 60 + Number(p.minute), util: !['Sat', 'Sun'].includes(p.weekday) };
+}
+const chaveFila = (data, slot, modo) => `fila:${data}:${slot}:${modo}`;
+
+// primario = disparo do horário: posta mesmo se o KV falhar. Reenvio sem KV não posta, pra nunca duplicar.
+async function executarFila(env, modo, slot, primario) {
+  const k = chaveFila(relogioBR().data, slot, modo);
+  let st = null;
+  try { st = await env.POSTAR.get(k, 'json'); } catch (e) { if (!primario) return 'kv indisponível'; }
+  if (st && (st.postada || st.avisado)) return 'já resolvida';
+  if (st && Date.now() - st.at < INTERVALO) return 'aguardando intervalo';
+  const n = ((st && st.n) || 0) + 1;
+  if (n > MAX_TENTATIVAS) return 'tentativas esgotadas';
+  try { await env.POSTAR.put(k, JSON.stringify({ n, at: Date.now() }), { expirationTtl: TTL_FILA }); }
+  catch (e) { if (!primario) return 'kv indisponível'; }
   try {
-    await postar(env, nome, await montar(env, nome));
-    console.log(`fila ${nome}: postada`);
+    await postar(env, modo, await montar(env, modo));
+    console.log(`fila ${modo} ${slot}: postada (tentativa ${n})`);
+    try { await env.POSTAR.put(k, JSON.stringify({ postada: true, n, at: Date.now() }), { expirationTtl: TTL_FILA }); }
+    catch (e) { console.error(`fila ${modo}: postou, mas não registrou · ${e.message}`); }
+    return 'postada';
   } catch (e) {
-    console.error(`fila ${nome}: falhou · ${e.message}`);
-    // última tentativa: avisar no próprio canal que a fila não rodou
-    try { await postar(env, nome, `⚠️ **Fila não rodou** · ${new Date().toLocaleString('pt-BR', { timeZone: tz })}\nMotivo: ${e.message}`); }
-    catch (e2) { console.error(`aviso de falha também não saiu · ${e2.message}`); }
+    console.error(`fila ${modo} ${slot}: tentativa ${n} falhou · ${e.message}`);
+    if (n >= MAX_TENTATIVAS) await avisarFalha(env, modo, slot, n, e.message);
+    return 'falhou';
+  }
+}
+async function avisarFalha(env, modo, slot, n, motivo) {
+  await postar(env, modo, `⚠️ **Fila das ${slot} não rodou** · ${agoraTxt()}
+${n} tentativas sem sucesso. Motivo: ${motivo}`);
+  await env.POSTAR.put(chaveFila(relogioBR().data, slot, modo), JSON.stringify({ avisado: true, n, at: Date.now() }), { expirationTtl: TTL_FILA });
+}
+function dispararFila(env, modo, slot, primario) {
+  return env.SELF.fetch(`${env.WORKER_URL.replace(/\/$/, '')}/?fila=${modo}&slot=${slot}${primario ? '&primario=1' : ''}`, { headers: { 'x-chave': env.PREVIEW_CHAVE } })
+    .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.text(); })
+    .catch(e => console.error(`fila ${modo} ${slot}: invocação falhou · ${e.message}`));
+}
+// roda a cada 5 min no cron de 1 min: só age se a fila do horário não saiu
+async function conferirFilas(env) {
+  const { data, minutos, util } = relogioBR();
+  if (!util || minutos % 5 !== 0) return;
+  const slot = SLOTS.find(x => minutos >= x.ini + 5 && minutos <= x.fim);
+  if (!slot) return;
+  for (const modo of Object.keys(MODOS)) {
+    const st = await env.POSTAR.get(chaveFila(data, slot.id, modo), 'json');
+    if (st && (st.postada || st.avisado)) continue;
+    if (st && Date.now() - st.at < INTERVALO) continue;
+    // 3 tentativas sem resposta (a execução morreu antes de avisar): avisa daqui
+    if (st && st.n >= MAX_TENTATIVAS) await avisarFalha(env, modo, slot.id, st.n, 'a execução foi interrompida antes de postar (ver os logs do Worker)');
+    else await dispararFila(env, modo, slot.id, false);
   }
 }
 
@@ -136,6 +185,7 @@ export default {
     if (evento.cron === '* * * * *') {
       ctx.waitUntil(cronPostar(env, api, texto => postar(env, 'aprovacao', texto)).catch(e => console.error(`postagem: ${e.message}`)));
       // Farol pendente (status mudou e a recontagem não saiu na hora, ou mudou durante a anterior)
+      ctx.waitUntil(conferirFilas(env).catch(e => console.error(`conferência das filas: ${e.message}`)));
       ctx.waitUntil((async () => {
         if (await env.POSTAR.get('farol:pendente') && !(await env.POSTAR.get('farol:lock'))) await recontarFarol(env);
       })().catch(e => console.error(`farol pendente: ${e.message}`)));
@@ -151,7 +201,8 @@ export default {
       })());
       return;
     }
-    ctx.waitUntil((async () => { await rodar(env, 'aprovacao'); await rodar(env, 'revisao'); })());
+    const slot = evento.cron === '0 13 * * 1-5' ? '10h' : '16h30';
+    ctx.waitUntil((async () => { await dispararFila(env, 'aprovacao', slot, true); await dispararFila(env, 'revisao', slot, true); })());
   },
   // prévia sem postar, só com a chave: GET /?modo=revisao  (cabeçalho x-chave)
   async fetch(req, env, ctx) {
@@ -170,6 +221,7 @@ export default {
         { method: 'POST', body: JSON.stringify({ type: 'message', content: '🧪 TESTE Cloudflare\n\n' + await montar(env, modo), content_format: 'text/md' }) });
       return new Response('postado no canal de teste: ' + ((r.data || r).id || 'sem id'));
     }
+    if (q.get('fila') in MODOS) return new Response(await executarFila(env, q.get('fila'), q.get('slot') === '16h30' ? '16h30' : '10h', q.get('primario') === '1'));
     if (q.get('postar') === '1') { await cronPostar(env, api, null); return new Response('postagem: rodou'); }
     if (q.get('farol') === '1') return new Response(JSON.stringify(await farol(env, api)), { headers: { 'content-type': 'application/json' } });
     return new Response(await montar(env, modo), { headers: { 'content-type': 'text/plain; charset=utf-8' } });

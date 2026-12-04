@@ -1,0 +1,126 @@
+{
+ "vozes": {
+  "M": {
+   "nome": "Mosseri",
+   "voz": "pt-BR-AntonioNeural",
+   "rate": "+10%",
+   "pitch": "+0Hz"
+  },
+  "S": {
+   "nome": "Samir",
+   "voz": "en-US-AndrewMultilingualNeural",
+   "rate": "+10%",
+   "pitch": "+0Hz"
+  }
+ },
+ "blocos": [
+  {
+   "ini": 0.0,
+   "fim": 3.16,
+   "quem": "M",
+   "pt": "A gente vai dar suporte a vídeos longos e vídeos na horizontal."
+  },
+  {
+   "ini": 4.08,
+   "fim": 7.22,
+   "quem": "S",
+   "pt": "Tipo, essa conversa de uma hora pode viver no Instagram."
+  },
+  {
+   "ini": 7.34,
+   "fim": 7.78,
+   "quem": "M",
+   "pt": "Exato."
+  },
+  {
+   "ini": 8.18,
+   "fim": 14.88,
+   "quem": "S",
+   "pt": "Então, pra quem não tá vendo agora: tem um vídeo longo lá em cima que diz \"A Wiener Dog Bit My Butt\"."
+  },
+  {
+   "ini": 16.4,
+   "fim": 18.4,
+   "quem": "M",
+   "pt": "A gente ainda não tem muito conteúdo."
+  },
+  {
+   "ini": 19.94,
+   "fim": 24.84,
+   "quem": "S",
+   "pt": "É um vídeo de quinze minutos que fica no topo da página."
+  },
+  {
+   "ini": 25.06,
+   "fim": 28.98,
+   "quem": "S",
+   "pt": "E se eu rolar, basicamente já começo a assistir na hora."
+  },
+  {
+   "ini": 28.98,
+   "fim": 29.9,
+   "quem": "S",
+   "pt": "E aí dá pra virar?"
+  },
+  {
+   "ini": 29.96,
+   "fim": 33.9,
+   "quem": "M",
+   "pt": "É, dá pra virar e entrar. No Explore, rola pra baixo: tem mais."
+  },
+  {
+   "ini": 34.24,
+   "fim": 34.95,
+   "quem": "S",
+   "pt": "Tô vendo."
+  },
+  {
+   "ini": 35.0,
+   "fim": 38.8,
+   "quem": "M",
+   "pt": "São o que a gente chama de dois por um: ocupam dois espaços da grade."
+  },
+  {
+   "ini": 39.1,
+   "fim": 46.42,
+   "quem": "M",
+   "pt": "Então, as ideias que mais nos animam são vídeos longos que também podem aparecer, ou se apresentar, como vídeos curtos."
+  },
+  {
+   "ini": 46.42,
+   "fim": 50.9,
+   "quem": "M",
+   "pt": "Né? Por exemplo, vocês já fazem muito isso, fazem esses podcasts."
+  },
+  {
+   "ini": 50.9,
+   "fim": 53.56,
+   "quem": "M",
+   "pt": "O exemplo mais fácil: vocês fatiam,"
+  },
+  {
+   "ini": 53.56,
+   "fim": 58.48,
+   "quem": "M",
+   "pt": "usam plataformas como o Instagram como topo de funil, pra dar visibilidade,"
+  },
+  {
+   "ini": 58.52,
+   "fim": 63.7,
+   "quem": "M",
+   "pt": "e aí a pessoa vai pra um player de podcast, pro YouTube ou pra onde for, ver o conteúdo completo."
+  },
+  {
+   "ini": 64.06,
+   "fim": 68.08,
+   "quem": "M",
+   "pt": "Tipo, digamos que você queira usar esse vídeo e postar no Instagram."
+  },
+  {
+   "ini": 68.7,
+   "fim": 82.52,
+   "quem": "M",
+   "pt": "A gente tentaria fazer ele aparecer não só como vídeo longo, mas tentaria te ajudar, com ferramentas, a cortar ele em clipes, pra que ele viva como pedaços curtos de vídeo. E aí, pros usuários que quiserem mergulhar, eles podem decidir mergulhar e ver o vídeo inteiro."
+  }
+ ]
+}

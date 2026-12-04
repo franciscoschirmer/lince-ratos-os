@@ -1,0 +1,368 @@
+{
+  "fonte": "F7\\voz\\crus\\t1_largo.wav",
+  "duracao": 7.0,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 1.12,
+      "texto": "foi mais ou menos 30 mil, né?",
+      "prob_sem_fala": 0.017,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "foi",
+          "inicio": 0.0,
+          "fim": 0.1,
+          "probabilidade": 0.865
+        },
+        {
+          "palavra": "mais",
+          "inicio": 0.1,
+          "fim": 0.16,
+          "probabilidade": 0.838
+        },
+        {
+          "palavra": "ou",
+          "inicio": 0.16,
+          "fim": 0.18,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "menos",
+          "inicio": 0.18,
+          "fim": 0.3,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "30",
+          "inicio": 0.3,
+          "fim": 0.5,
+          "probabilidade": 0.882
+        },
+        {
+          "palavra": "mil,",
+          "inicio": 0.5,
+          "fim": 0.8,
+          "probabilidade": 0.974
+        },
+        {
+          "palavra": "né?",
+          "inicio": 0.96,
+          "fim": 1.12,
+          "probabilidade": 0.944
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 1.98,
+      "fim": 3.8,
+      "texto": "Então, aumento pendente pode gerar de 10",
+      "prob_sem_fala": 0.017,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 1.98,
+          "fim": 2.34,
+          "probabilidade": 0.973
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 2.34,
+          "fim": 2.7,
+          "probabilidade": 0.825
+        },
+        {
+          "palavra": "pendente",
+          "inicio": 2.7,
+          "fim": 3.0,
+          "probabilidade": 0.576
+        },
+        {
+          "palavra": "pode",
+          "inicio": 3.0,
+          "fim": 3.16,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "gerar",
+          "inicio": 3.16,
+          "fim": 3.4,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "de",
+          "inicio": 3.4,
+          "fim": 3.48,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "10",
+          "inicio": 3.48,
+          "fim": 3.8,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 3.8,
+      "fim": 6.08,
+      "texto": "a 20 mil. Dei uma alteraçãozinha",
+      "prob_sem_fala": 0.017,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "a",
+          "inicio": 3.8,
+          "fim": 4.08,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "20",
+          "inicio": 4.08,
+          "fim": 4.34,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "mil.",
+          "inicio": 4.34,
+          "fim": 4.64,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Dei",
+          "inicio": 5.06,
+          "fim": 5.42,
+          "probabilidade": 0.819
+        },
+        {
+          "palavra": "uma",
+          "inicio": 5.42,
+          "fim": 5.44,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "alteraçãozinha",
+          "inicio": 5.44,
+          "fim": 6.08,
+          "probabilidade": 0.987
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 6.08,
+      "fim": 6.74,
+      "texto": "aqui, vou passar rápido.",
+      "prob_sem_fala": 0.017,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "aqui,",
+          "inicio": 6.08,
+          "fim": 6.22,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "vou",
+          "inicio": 6.24,
+          "fim": 6.32,
+          "probabilidade": 0.767
+        },
+        {
+          "palavra": "passar",
+          "inicio": 6.32,
+          "fim": 6.52,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "rápido.",
+          "inicio": 6.52,
+          "fim": 6.74,
+          "probabilidade": 0.868
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "foi",
+      "inicio": 0.0,
+      "fim": 0.1,
+      "probabilidade": 0.865
+    },
+    {
+      "palavra": "mais",
+      "inicio": 0.1,
+      "fim": 0.16,
+      "probabilidade": 0.838
+    },
+    {
+      "palavra": "ou",
+      "inicio": 0.16,
+      "fim": 0.18,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "menos",
+      "inicio": 0.18,
+      "fim": 0.3,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "30",
+      "inicio": 0.3,
+      "fim": 0.5,
+      "probabilidade": 0.882
+    },
+    {
+      "palavra": "mil,",
+      "inicio": 0.5,
+      "fim": 0.8,
+      "probabilidade": 0.974
+    },
+    {
+      "palavra": "né?",
+      "inicio": 0.96,
+      "fim": 1.12,
+      "probabilidade": 0.944
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 1.98,
+      "fim": 2.34,
+      "probabilidade": 0.973
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 2.34,
+      "fim": 2.7,
+      "probabilidade": 0.825
+    },
+    {
+      "palavra": "pendente",
+      "inicio": 2.7,
+      "fim": 3.0,
+      "probabilidade": 0.576
+    },
+    {
+      "palavra": "pode",
+      "inicio": 3.0,
+      "fim": 3.16,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "gerar",
+      "inicio": 3.16,
+      "fim": 3.4,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "de",
+      "inicio": 3.4,
+      "fim": 3.48,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "10",
+      "inicio": 3.48,
+      "fim": 3.8,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "a",
+      "inicio": 3.8,
+      "fim": 4.08,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "20",
+      "inicio": 4.08,
+      "fim": 4.34,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "mil.",
+      "inicio": 4.34,
+      "fim": 4.64,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Dei",
+      "inicio": 5.06,
+      "fim": 5.42,
+      "probabilidade": 0.819
+    },
+    {
+      "palavra": "uma",
+      "inicio": 5.42,
+      "fim": 5.44,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "alteraçãozinha",
+      "inicio": 5.44,
+      "fim": 6.08,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "aqui,",
+      "inicio": 6.08,
+      "fim": 6.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "vou",
+      "inicio": 6.24,
+      "fim": 6.32,
+      "probabilidade": 0.767
+    },
+    {
+      "palavra": "passar",
+      "inicio": 6.32,
+      "fim": 6.52,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "rápido.",
+      "inicio": 6.52,
+      "fim": 6.74,
+      "probabilidade": 0.868
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.12,
+      "texto": "foi mais ou menos 30 mil, né?"
+    },
+    {
+      "inicio": 1.98,
+      "fim": 4.08,
+      "texto": "Então, aumento pendente pode gerar de 10 a"
+    },
+    {
+      "inicio": 4.08,
+      "fim": 4.64,
+      "texto": "20 mil."
+    },
+    {
+      "inicio": 5.06,
+      "fim": 6.52,
+      "texto": "Dei uma alteraçãozinha aqui, vou passar"
+    },
+    {
+      "inicio": 6.52,
+      "fim": 6.74,
+      "texto": "rápido."
+    }
+  ]
+}

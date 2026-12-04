@@ -1,0 +1,20 @@
+{
+  "fonte": "MEDICAS\\voz\\p01.wav",
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 6.0,
+  "tempo_carga_s": 57.7,
+  "tempo_transcricao_s": 14.9,
+  "velocidade": "0.4x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "MEDICAS\\voz\\transc\\p01\\p01.txt",
+    "MEDICAS\\voz\\transc\\p01\\p01.srt",
+    "MEDICAS\\voz\\transc\\p01\\p01.vtt",
+    "MEDICAS\\voz\\transc\\p01\\p01.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

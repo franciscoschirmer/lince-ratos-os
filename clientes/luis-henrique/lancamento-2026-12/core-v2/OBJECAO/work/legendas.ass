@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Fala,Montserrat SemiBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0.5,0,1,0,3,2,90,90,640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.01,0:00:06.30,Fala,,0,0,0,,{\fad(110,70)}então não é necessário
+Dialogue: 0,0:00:06.31,0:00:07.20,Fala,,0,0,0,,{\fad(110,70)}o tipo de {\fnPlayfair Display\i1\fs92\c&H6EA9C9&}especialista{\r}
+Dialogue: 0,0:00:07.22,0:00:08.45,Fala,,0,0,0,,{\fad(110,70)}pra executar os procedimentos
+Dialogue: 0,0:00:14.84,0:00:16.55,Fala,,0,0,0,,{\fad(110,70)}pra trazer você
+Dialogue: 0,0:00:18.19,0:00:19.70,Fala,,0,0,0,,{\fad(110,70)}na saúde sexual {\fnPlayfair Display\i1\fs92\c&H6EA9C9&}masculina{\r}
+Dialogue: 0,0:00:20.00,0:00:21.84,Fala,,0,0,0,,{\fad(110,70)}A {\fnPlayfair Display\i1\fs92\c&H6EA9C9&}Potência{\r} Médica
+Dialogue: 0,0:00:25.40,0:00:27.65,Fala,,0,0,0,,{\fad(110,70)}na {\fnPlayfair Display\i1\fs92\c&H6EA9C9&}saúde sexual{\r} masculina
+Dialogue: 0,0:00:27.70,0:00:28.95,Fala,,0,0,0,,{\fad(110,70)}e na estética {\fnPlayfair Display\i1\fs92\c&H6EA9C9&}íntima{\r}

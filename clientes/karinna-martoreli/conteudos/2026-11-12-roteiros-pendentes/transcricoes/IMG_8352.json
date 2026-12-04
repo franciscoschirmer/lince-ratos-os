@@ -1,0 +1,1443 @@
+{
+ "duracao": 89.01,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 1.22,
+   "txt": "Três"
+  },
+  {
+   "i": 1,
+   "ini": 1.22,
+   "fim": 1.58,
+   "txt": "coisas"
+  },
+  {
+   "i": 2,
+   "ini": 1.58,
+   "fim": 1.76,
+   "txt": "que"
+  },
+  {
+   "i": 3,
+   "ini": 1.76,
+   "fim": 2.0,
+   "txt": "podem"
+  },
+  {
+   "i": 4,
+   "ini": 2.0,
+   "fim": 2.56,
+   "txt": "acontecer"
+  },
+  {
+   "i": 5,
+   "ini": 2.56,
+   "fim": 2.86,
+   "txt": "quando"
+  },
+  {
+   "i": 6,
+   "ini": 2.86,
+   "fim": 3.14,
+   "txt": "você"
+  },
+  {
+   "i": 7,
+   "ini": 3.14,
+   "fim": 3.62,
+   "txt": "deixa"
+  },
+  {
+   "i": 8,
+   "ini": 3.62,
+   "fim": 3.74,
+   "txt": "o"
+  },
+  {
+   "i": 9,
+   "ini": 3.74,
+   "fim": 3.88,
+   "txt": "dente"
+  },
+  {
+   "i": 10,
+   "ini": 3.88,
+   "fim": 4.4,
+   "txt": "perdido"
+  },
+  {
+   "i": 11,
+   "ini": 4.4,
+   "fim": 4.92,
+   "txt": "sem"
+  },
+  {
+   "i": 12,
+   "ini": 4.92,
+   "fim": 5.6,
+   "txt": "reposição."
+  },
+  {
+   "i": 13,
+   "ini": 6.18,
+   "fim": 6.34,
+   "txt": "A"
+  },
+  {
+   "i": 14,
+   "ini": 6.34,
+   "fim": 6.74,
+   "txt": "primeira"
+  },
+  {
+   "i": 15,
+   "ini": 6.74,
+   "fim": 7.3,
+   "txt": "acontece"
+  },
+  {
+   "i": 16,
+   "ini": 7.3,
+   "fim": 8.12,
+   "txt": "naquele"
+  },
+  {
+   "i": 17,
+   "ini": 8.12,
+   "fim": 8.42,
+   "txt": "espaço."
+  },
+  {
+   "i": 18,
+   "ini": 9.1,
+   "fim": 9.26,
+   "txt": "Os"
+  },
+  {
+   "i": 19,
+   "ini": 9.26,
+   "fim": 9.58,
+   "txt": "dentes"
+  },
+  {
+   "i": 20,
+   "ini": 9.58,
+   "fim": 10.04,
+   "txt": "vizinhos"
+  },
+  {
+   "i": 21,
+   "ini": 10.04,
+   "fim": 10.56,
+   "txt": "podem"
+  },
+  {
+   "i": 22,
+   "ini": 10.56,
+   "fim": 10.88,
+   "txt": "se"
+  },
+  {
+   "i": 23,
+   "ini": 10.88,
+   "fim": 11.46,
+   "txt": "inclinar"
+  },
+  {
+   "i": 24,
+   "ini": 11.46,
+   "fim": 12.06,
+   "txt": "e"
+  },
+  {
+   "i": 25,
+   "ini": 12.06,
+   "fim": 12.18,
+   "txt": "o"
+  },
+  {
+   "i": 26,
+   "ini": 12.18,
+   "fim": 12.48,
+   "txt": "dente"
+  },
+  {
+   "i": 27,
+   "ini": 12.48,
+   "fim": 12.66,
+   "txt": "da"
+  },
+  {
+   "i": 28,
+   "ini": 12.66,
+   "fim": 12.92,
+   "txt": "arcada"
+  },
+  {
+   "i": 29,
+   "ini": 12.92,
+   "fim": 13.46,
+   "txt": "oposta"
+  },
+  {
+   "i": 30,
+   "ini": 13.46,
+   "fim": 13.76,
+   "txt": "pode"
+  },
+  {
+   "i": 31,
+   "ini": 13.76,
+   "fim": 13.94,
+   "txt": "se"
+  },
+  {
+   "i": 32,
+   "ini": 13.94,
+   "fim": 14.72,
+   "txt": "movimentar"
+  },
+  {
+   "i": 33,
+   "ini": 14.72,
+   "fim": 14.88,
+   "txt": "para"
+  },
+  {
+   "i": 34,
+   "ini": 14.88,
+   "fim": 15.2,
+   "txt": "perder"
+  },
+  {
+   "i": 35,
+   "ini": 15.2,
+   "fim": 15.36,
+   "txt": "o"
+  },
+  {
+   "i": 36,
+   "ini": 15.36,
+   "fim": 15.88,
+   "txt": "contato."
+  },
+  {
+   "i": 37,
+   "ini": 16.4,
+   "fim": 16.56,
+   "txt": "Isso"
+  },
+  {
+   "i": 38,
+   "ini": 16.56,
+   "fim": 16.8,
+   "txt": "pode"
+  },
+  {
+   "i": 39,
+   "ini": 16.8,
+   "fim": 17.14,
+   "txt": "alterar"
+  },
+  {
+   "i": 40,
+   "ini": 17.14,
+   "fim": 17.2,
+   "txt": "a"
+  },
+  {
+   "i": 41,
+   "ini": 17.2,
+   "fim": 17.52,
+   "txt": "mordida"
+  },
+  {
+   "i": 42,
+   "ini": 17.52,
+   "fim": 17.68,
+   "txt": "e"
+  },
+  {
+   "i": 43,
+   "ini": 17.68,
+   "fim": 18.1,
+   "txt": "dificultar"
+  },
+  {
+   "i": 44,
+   "ini": 18.1,
+   "fim": 18.28,
+   "txt": "a"
+  },
+  {
+   "i": 45,
+   "ini": 18.28,
+   "fim": 18.7,
+   "txt": "higiene."
+  },
+  {
+   "i": 46,
+   "ini": 19.2,
+   "fim": 19.3,
+   "txt": "A"
+  },
+  {
+   "i": 47,
+   "ini": 19.3,
+   "fim": 19.88,
+   "txt": "segunda"
+  },
+  {
+   "i": 48,
+   "ini": 19.88,
+   "fim": 20.88,
+   "txt": "acontece"
+  },
+  {
+   "i": 49,
+   "ini": 20.88,
+   "fim": 21.7,
+   "txt": "no"
+  },
+  {
+   "i": 50,
+   "ini": 21.7,
+   "fim": 22.32,
+   "txt": "osso"
+  },
+  {
+   "i": 51,
+   "ini": 22.32,
+   "fim": 22.76,
+   "txt": "onde"
+  },
+  {
+   "i": 52,
+   "ini": 22.76,
+   "fim": 23.14,
+   "txt": "estava"
+  },
+  {
+   "i": 53,
+   "ini": 23.14,
+   "fim": 23.42,
+   "txt": "aquela"
+  },
+  {
+   "i": 54,
+   "ini": 23.42,
+   "fim": 23.86,
+   "txt": "raiz."
+  },
+  {
+   "i": 55,
+   "ini": 24.48,
+   "fim": 24.64,
+   "txt": "A"
+  },
+  {
+   "i": 56,
+   "ini": 24.64,
+   "fim": 24.92,
+   "txt": "região"
+  },
+  {
+   "i": 57,
+   "ini": 24.92,
+   "fim": 25.16,
+   "txt": "onde"
+  },
+  {
+   "i": 58,
+   "ini": 25.16,
+   "fim": 25.62,
+   "txt": "estava"
+  },
+  {
+   "i": 59,
+   "ini": 25.62,
+   "fim": 26.02,
+   "txt": "a"
+  },
+  {
+   "i": 60,
+   "ini": 26.02,
+   "fim": 26.34,
+   "txt": "raiz"
+  },
+  {
+   "i": 61,
+   "ini": 26.34,
+   "fim": 26.54,
+   "txt": "pode"
+  },
+  {
+   "i": 62,
+   "ini": 26.54,
+   "fim": 26.88,
+   "txt": "perder"
+  },
+  {
+   "i": 63,
+   "ini": 26.88,
+   "fim": 27.26,
+   "txt": "volume"
+  },
+  {
+   "i": 64,
+   "ini": 27.26,
+   "fim": 27.42,
+   "txt": "ao"
+  },
+  {
+   "i": 65,
+   "ini": 27.42,
+   "fim": 27.54,
+   "txt": "longo"
+  },
+  {
+   "i": 66,
+   "ini": 27.54,
+   "fim": 27.7,
+   "txt": "do"
+  },
+  {
+   "i": 67,
+   "ini": 27.7,
+   "fim": 28.08,
+   "txt": "tempo."
+  },
+  {
+   "i": 68,
+   "ini": 28.08,
+   "fim": 28.66,
+   "txt": "Essa"
+  },
+  {
+   "i": 69,
+   "ini": 28.66,
+   "fim": 29.44,
+   "txt": "remodelação"
+  },
+  {
+   "i": 70,
+   "ini": 29.44,
+   "fim": 29.78,
+   "txt": "varia"
+  },
+  {
+   "i": 71,
+   "ini": 29.78,
+   "fim": 29.92,
+   "txt": "entre"
+  },
+  {
+   "i": 72,
+   "ini": 29.92,
+   "fim": 30.06,
+   "txt": "as"
+  },
+  {
+   "i": 73,
+   "ini": 30.06,
+   "fim": 30.42,
+   "txt": "pessoas,"
+  },
+  {
+   "i": 74,
+   "ini": 30.54,
+   "fim": 30.66,
+   "txt": "mas"
+  },
+  {
+   "i": 75,
+   "ini": 30.66,
+   "fim": 30.88,
+   "txt": "pode"
+  },
+  {
+   "i": 76,
+   "ini": 30.88,
+   "fim": 31.46,
+   "txt": "influenciar"
+  },
+  {
+   "i": 77,
+   "ini": 31.46,
+   "fim": 31.56,
+   "txt": "no"
+  },
+  {
+   "i": 78,
+   "ini": 31.56,
+   "fim": 31.92,
+   "txt": "tratamento"
+  },
+  {
+   "i": 79,
+   "ini": 31.92,
+   "fim": 32.4,
+   "txt": "futuro."
+  },
+  {
+   "i": 80,
+   "ini": 33.04,
+   "fim": 33.26,
+   "txt": "A"
+  },
+  {
+   "i": 81,
+   "ini": 33.26,
+   "fim": 33.78,
+   "txt": "terceira"
+  },
+  {
+   "i": 82,
+   "ini": 33.78,
+   "fim": 34.1,
+   "txt": "acontece"
+  },
+  {
+   "i": 83,
+   "ini": 34.1,
+   "fim": 34.34,
+   "txt": "na"
+  },
+  {
+   "i": 84,
+   "ini": 34.34,
+   "fim": 34.64,
+   "txt": "função."
+  },
+  {
+   "i": 85,
+   "ini": 35.26,
+   "fim": 35.56,
+   "txt": "Para"
+  },
+  {
+   "i": 86,
+   "ini": 35.56,
+   "fim": 36.0,
+   "txt": "escapar"
+  },
+  {
+   "i": 87,
+   "ini": 36.0,
+   "fim": 36.18,
+   "txt": "do"
+  },
+  {
+   "i": 88,
+   "ini": 36.18,
+   "fim": 36.56,
+   "txt": "espaço,"
+  },
+  {
+   "i": 89,
+   "ini": 36.9,
+   "fim": 36.92,
+   "txt": "você"
+  },
+  {
+   "i": 90,
+   "ini": 36.92,
+   "fim": 37.12,
+   "txt": "pode"
+  },
+  {
+   "i": 91,
+   "ini": 37.12,
+   "fim": 37.54,
+   "txt": "começar"
+  },
+  {
+   "i": 92,
+   "ini": 37.54,
+   "fim": 37.68,
+   "txt": "a"
+  },
+  {
+   "i": 93,
+   "ini": 37.68,
+   "fim": 38.06,
+   "txt": "mastigar"
+  },
+  {
+   "i": 94,
+   "ini": 38.06,
+   "fim": 38.4,
+   "txt": "mais"
+  },
+  {
+   "i": 95,
+   "ini": 38.4,
+   "fim": 38.56,
+   "txt": "do"
+  },
+  {
+   "i": 96,
+   "ini": 38.56,
+   "fim": 38.72,
+   "txt": "outro"
+  },
+  {
+   "i": 97,
+   "ini": 38.72,
+   "fim": 39.1,
+   "txt": "lado."
+  },
+  {
+   "i": 98,
+   "ini": 39.46,
+   "fim": 39.48,
+   "txt": "O"
+  },
+  {
+   "i": 99,
+   "ini": 39.48,
+   "fim": 39.64,
+   "txt": "corpo"
+  },
+  {
+   "i": 100,
+   "ini": 39.64,
+   "fim": 39.8,
+   "txt": "se"
+  },
+  {
+   "i": 101,
+   "ini": 39.8,
+   "fim": 40.4,
+   "txt": "adapta,"
+  },
+  {
+   "i": 102,
+   "ini": 40.48,
+   "fim": 40.58,
+   "txt": "mas"
+  },
+  {
+   "i": 103,
+   "ini": 40.58,
+   "fim": 40.82,
+   "txt": "essa"
+  },
+  {
+   "i": 104,
+   "ini": 40.82,
+   "fim": 41.44,
+   "txt": "adaptação"
+  },
+  {
+   "i": 105,
+   "ini": 41.44,
+   "fim": 41.64,
+   "txt": "pode"
+  },
+  {
+   "i": 106,
+   "ini": 41.64,
+   "fim": 42.14,
+   "txt": "concentrar"
+  },
+  {
+   "i": 107,
+   "ini": 42.14,
+   "fim": 42.3,
+   "txt": "o"
+  },
+  {
+   "i": 108,
+   "ini": 42.3,
+   "fim": 42.54,
+   "txt": "trabalho"
+  },
+  {
+   "i": 109,
+   "ini": 42.54,
+   "fim": 42.8,
+   "txt": "em"
+  },
+  {
+   "i": 110,
+   "ini": 42.8,
+   "fim": 43.0,
+   "txt": "menos"
+  },
+  {
+   "i": 111,
+   "ini": 43.0,
+   "fim": 43.48,
+   "txt": "dentes,"
+  },
+  {
+   "i": 112,
+   "ini": 43.8,
+   "fim": 44.34,
+   "txt": "esconder"
+  },
+  {
+   "i": 113,
+   "ini": 44.34,
+   "fim": 44.6,
+   "txt": "uma"
+  },
+  {
+   "i": 114,
+   "ini": 44.6,
+   "fim": 47.88,
+   "txt": "limitação"
+  },
+  {
+   "i": 115,
+   "ini": 47.88,
+   "fim": 48.42,
+   "txt": "crescente."
+  },
+  {
+   "i": 116,
+   "ini": 48.78,
+   "fim": 49.16,
+   "txt": "Nada"
+  },
+  {
+   "i": 117,
+   "ini": 49.16,
+   "fim": 49.46,
+   "txt": "disso"
+  },
+  {
+   "i": 118,
+   "ini": 49.46,
+   "fim": 49.8,
+   "txt": "significa"
+  },
+  {
+   "i": 119,
+   "ini": 49.8,
+   "fim": 50.18,
+   "txt": "que"
+  },
+  {
+   "i": 120,
+   "ini": 50.18,
+   "fim": 50.42,
+   "txt": "todo"
+  },
+  {
+   "i": 121,
+   "ini": 50.42,
+   "fim": 50.68,
+   "txt": "dente"
+  },
+  {
+   "i": 122,
+   "ini": 50.68,
+   "fim": 50.96,
+   "txt": "ausente"
+  },
+  {
+   "i": 123,
+   "ini": 50.96,
+   "fim": 51.24,
+   "txt": "deve"
+  },
+  {
+   "i": 124,
+   "ini": 51.24,
+   "fim": 51.58,
+   "txt": "receber"
+  },
+  {
+   "i": 125,
+   "ini": 51.58,
+   "fim": 52.66,
+   "txt": "automaticamente"
+  },
+  {
+   "i": 126,
+   "ini": 52.66,
+   "fim": 52.8,
+   "txt": "o"
+  },
+  {
+   "i": 127,
+   "ini": 52.8,
+   "fim": 53.18,
+   "txt": "implante."
+  },
+  {
+   "i": 128,
+   "ini": 53.72,
+   "fim": 54.28,
+   "txt": "Existem"
+  },
+  {
+   "i": 129,
+   "ini": 54.28,
+   "fim": 54.54,
+   "txt": "diferentes"
+  },
+  {
+   "i": 130,
+   "ini": 54.54,
+   "fim": 55.18,
+   "txt": "formas"
+  },
+  {
+   "i": 131,
+   "ini": 55.18,
+   "fim": 55.4,
+   "txt": "de"
+  },
+  {
+   "i": 132,
+   "ini": 55.4,
+   "fim": 56.1,
+   "txt": "reabilitação."
+  },
+  {
+   "i": 133,
+   "ini": 56.1,
+   "fim": 56.32,
+   "txt": "uma"
+  },
+  {
+   "i": 134,
+   "ini": 56.32,
+   "fim": 57.04,
+   "txt": "hortodontia"
+  },
+  {
+   "i": 135,
+   "ini": 57.04,
+   "fim": 57.38,
+   "txt": "ou"
+  },
+  {
+   "i": 136,
+   "ini": 57.38,
+   "fim": 57.52,
+   "txt": "a"
+  },
+  {
+   "i": 137,
+   "ini": 57.52,
+   "fim": 58.38,
+   "txt": "implantodontia"
+  },
+  {
+   "i": 138,
+   "ini": 58.38,
+   "fim": 58.84,
+   "txt": "e"
+  },
+  {
+   "i": 139,
+   "ini": 58.84,
+   "fim": 58.92,
+   "txt": "a"
+  },
+  {
+   "i": 140,
+   "ini": 58.92,
+   "fim": 59.24,
+   "txt": "escolha"
+  },
+  {
+   "i": 141,
+   "ini": 59.24,
+   "fim": 59.62,
+   "txt": "depende"
+  },
+  {
+   "i": 142,
+   "ini": 59.62,
+   "fim": 60.06,
+   "txt": "também"
+  },
+  {
+   "i": 143,
+   "ini": 60.06,
+   "fim": 60.38,
+   "txt": "do"
+  },
+  {
+   "i": 144,
+   "ini": 60.38,
+   "fim": 60.8,
+   "txt": "osso"
+  },
+  {
+   "i": 145,
+   "ini": 60.8,
+   "fim": 60.94,
+   "txt": "da"
+  },
+  {
+   "i": 146,
+   "ini": 60.94,
+   "fim": 61.46,
+   "txt": "gengiva,"
+  },
+  {
+   "i": 147,
+   "ini": 61.66,
+   "fim": 61.74,
+   "txt": "dos"
+  },
+  {
+   "i": 148,
+   "ini": 61.74,
+   "fim": 62.02,
+   "txt": "dentes"
+  },
+  {
+   "i": 149,
+   "ini": 62.02,
+   "fim": 62.48,
+   "txt": "vizinhos"
+  },
+  {
+   "i": 150,
+   "ini": 62.48,
+   "fim": 62.74,
+   "txt": "e"
+  },
+  {
+   "i": 151,
+   "ini": 62.74,
+   "fim": 62.82,
+   "txt": "da"
+  },
+  {
+   "i": 152,
+   "ini": 62.82,
+   "fim": 63.28,
+   "txt": "mordida"
+  },
+  {
+   "i": 153,
+   "ini": 63.28,
+   "fim": 63.48,
+   "txt": "da"
+  },
+  {
+   "i": 154,
+   "ini": 63.48,
+   "fim": 63.62,
+   "txt": "sua"
+  },
+  {
+   "i": 155,
+   "ini": 63.62,
+   "fim": 64.08,
+   "txt": "saúde."
+  },
+  {
+   "i": 156,
+   "ini": 64.44,
+   "fim": 64.74,
+   "txt": "O"
+  },
+  {
+   "i": 157,
+   "ini": 64.74,
+   "fim": 65.0,
+   "txt": "ponto"
+  },
+  {
+   "i": 158,
+   "ini": 65.0,
+   "fim": 65.2,
+   "txt": "é"
+  },
+  {
+   "i": 159,
+   "ini": 65.2,
+   "fim": 65.7,
+   "txt": "simples,"
+  },
+  {
+   "i": 160,
+   "ini": 66.12,
+   "fim": 66.56,
+   "txt": "deixar"
+  },
+  {
+   "i": 161,
+   "ini": 66.56,
+   "fim": 67.0,
+   "txt": "espaço"
+  },
+  {
+   "i": 162,
+   "ini": 67.0,
+   "fim": 67.4,
+   "txt": "sem"
+  },
+  {
+   "i": 163,
+   "ini": 67.4,
+   "fim": 67.96,
+   "txt": "avaliação"
+  },
+  {
+   "i": 164,
+   "ini": 67.96,
+   "fim": 68.24,
+   "txt": "também"
+  },
+  {
+   "i": 165,
+   "ini": 68.24,
+   "fim": 68.38,
+   "txt": "é"
+  },
+  {
+   "i": 166,
+   "ini": 68.38,
+   "fim": 68.46,
+   "txt": "uma"
+  },
+  {
+   "i": 167,
+   "ini": 68.46,
+   "fim": 68.98,
+   "txt": "decisão,"
+  },
+  {
+   "i": 168,
+   "ini": 69.36,
+   "fim": 69.66,
+   "txt": "só"
+  },
+  {
+   "i": 169,
+   "ini": 69.66,
+   "fim": 69.82,
+   "txt": "que"
+  },
+  {
+   "i": 170,
+   "ini": 69.82,
+   "fim": 70.32,
+   "txt": "tomada"
+  },
+  {
+   "i": 171,
+   "ini": 70.32,
+   "fim": 70.92,
+   "txt": "sem"
+  },
+  {
+   "i": 172,
+   "ini": 70.92,
+   "fim": 71.54,
+   "txt": "planejamento."
+  },
+  {
+   "i": 173,
+   "ini": 72.12,
+   "fim": 72.28,
+   "txt": "Se"
+  },
+  {
+   "i": 174,
+   "ini": 72.28,
+   "fim": 72.5,
+   "txt": "você"
+  },
+  {
+   "i": 175,
+   "ini": 72.5,
+   "fim": 72.9,
+   "txt": "vive"
+  },
+  {
+   "i": 176,
+   "ini": 72.9,
+   "fim": 73.18,
+   "txt": "com"
+  },
+  {
+   "i": 177,
+   "ini": 73.18,
+   "fim": 73.26,
+   "txt": "o"
+  },
+  {
+   "i": 178,
+   "ini": 73.26,
+   "fim": 73.44,
+   "txt": "dente"
+  },
+  {
+   "i": 179,
+   "ini": 73.44,
+   "fim": 73.94,
+   "txt": "ausente,"
+  },
+  {
+   "i": 180,
+   "ini": 74.24,
+   "fim": 74.64,
+   "txt": "agende"
+  },
+  {
+   "i": 181,
+   "ini": 74.64,
+   "fim": 74.84,
+   "txt": "uma"
+  },
+  {
+   "i": 182,
+   "ini": 74.84,
+   "fim": 75.38,
+   "txt": "avaliação"
+  },
+  {
+   "i": 183,
+   "ini": 75.38,
+   "fim": 75.52,
+   "txt": "para"
+  },
+  {
+   "i": 184,
+   "ini": 75.52,
+   "fim": 75.78,
+   "txt": "entender"
+  },
+  {
+   "i": 185,
+   "ini": 75.78,
+   "fim": 75.98,
+   "txt": "o"
+  },
+  {
+   "i": 186,
+   "ini": 75.98,
+   "fim": 76.04,
+   "txt": "que"
+  },
+  {
+   "i": 187,
+   "ini": 76.04,
+   "fim": 76.2,
+   "txt": "já"
+  },
+  {
+   "i": 188,
+   "ini": 76.2,
+   "fim": 76.54,
+   "txt": "mudou"
+  },
+  {
+   "i": 189,
+   "ini": 76.54,
+   "fim": 76.98,
+   "txt": "e"
+  },
+  {
+   "i": 190,
+   "ini": 76.98,
+   "fim": 77.36,
+   "txt": "quais"
+  },
+  {
+   "i": 191,
+   "ini": 77.36,
+   "fim": 77.56,
+   "txt": "as"
+  },
+  {
+   "i": 192,
+   "ini": 77.56,
+   "fim": 77.98,
+   "txt": "opções"
+  },
+  {
+   "i": 193,
+   "ini": 77.98,
+   "fim": 78.34,
+   "txt": "fazem"
+  },
+  {
+   "i": 194,
+   "ini": 78.34,
+   "fim": 78.8,
+   "txt": "sentido"
+  },
+  {
+   "i": 195,
+   "ini": 78.8,
+   "fim": 79.06,
+   "txt": "para"
+  },
+  {
+   "i": 196,
+   "ini": 79.06,
+   "fim": 79.38,
+   "txt": "você."
+  },
+  {
+   "i": 197,
+   "ini": 79.96,
+   "fim": 80.56,
+   "txt": "Compartilhe"
+  },
+  {
+   "i": 198,
+   "ini": 80.56,
+   "fim": 80.76,
+   "txt": "este"
+  },
+  {
+   "i": 199,
+   "ini": 80.76,
+   "fim": 81.14,
+   "txt": "vídeo"
+  },
+  {
+   "i": 200,
+   "ini": 81.14,
+   "fim": 81.58,
+   "txt": "com"
+  },
+  {
+   "i": 201,
+   "ini": 81.58,
+   "fim": 81.72,
+   "txt": "quem"
+  },
+  {
+   "i": 202,
+   "ini": 81.72,
+   "fim": 81.92,
+   "txt": "está"
+  },
+  {
+   "i": 203,
+   "ini": 81.92,
+   "fim": 82.32,
+   "txt": "esperando"
+  },
+  {
+   "i": 204,
+   "ini": 82.32,
+   "fim": 82.72,
+   "txt": "espaço"
+  },
+  {
+   "i": 205,
+   "ini": 82.72,
+   "fim": 83.12,
+   "txt": "doer"
+  },
+  {
+   "i": 206,
+   "ini": 83.12,
+   "fim": 83.5,
+   "txt": "para"
+  },
+  {
+   "i": 207,
+   "ini": 83.5,
+   "fim": 83.94,
+   "txt": "procurar"
+  },
+  {
+   "i": 208,
+   "ini": 83.94,
+   "fim": 84.3,
+   "txt": "ajuda."
+  },
+  {
+   "i": 209,
+   "ini": 84.3,
+   "fim": 84.82,
+   "txt": "Eu"
+  },
+  {
+   "i": 210,
+   "ini": 84.82,
+   "fim": 84.88,
+   "txt": "sou"
+  },
+  {
+   "i": 211,
+   "ini": 84.88,
+   "fim": 85.18,
+   "txt": "Karina"
+  },
+  {
+   "i": 212,
+   "ini": 85.18,
+   "fim": 85.5,
+   "txt": "Morim,"
+  },
+  {
+   "i": 213,
+   "ini": 85.72,
+   "fim": 86.2,
+   "txt": "dentista"
+  },
+  {
+   "i": 214,
+   "ini": 86.2,
+   "fim": 86.32,
+   "txt": "e"
+  },
+  {
+   "i": 215,
+   "ini": 86.32,
+   "fim": 87.22,
+   "txt": "plantodontista"
+  },
+  {
+   "i": 216,
+   "ini": 87.22,
+   "fim": 87.4,
+   "txt": "no"
+  },
+  {
+   "i": 217,
+   "ini": 87.4,
+   "fim": 87.78,
+   "txt": "Brooklyn,"
+  },
+  {
+   "i": 218,
+   "ini": 88.0,
+   "fim": 88.08,
+   "txt": "em"
+  },
+  {
+   "i": 219,
+   "ini": 88.08,
+   "fim": 88.18,
+   "txt": "São"
+  },
+  {
+   "i": 220,
+   "ini": 88.18,
+   "fim": 88.48,
+   "txt": "Paulo."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.6,
+   "txt": "Três coisas que podem acontecer quando você deixa o dente perdido sem reposição."
+  },
+  {
+   "ini": 6.18,
+   "fim": 8.42,
+   "txt": "A primeira acontece naquele espaço."
+  },
+  {
+   "ini": 9.1,
+   "fim": 14.88,
+   "txt": "Os dentes vizinhos podem se inclinar e o dente da arcada oposta pode se movimentar para"
+  },
+  {
+   "ini": 14.88,
+   "fim": 15.88,
+   "txt": "perder o contato."
+  },
+  {
+   "ini": 16.4,
+   "fim": 18.7,
+   "txt": "Isso pode alterar a mordida e dificultar a higiene."
+  },
+  {
+   "ini": 19.2,
+   "fim": 23.86,
+   "txt": "A segunda acontece no osso onde estava aquela raiz."
+  },
+  {
+   "ini": 24.48,
+   "fim": 28.08,
+   "txt": "A região onde estava a raiz pode perder volume ao longo do tempo."
+  },
+  {
+   "ini": 28.08,
+   "fim": 32.4,
+   "txt": "Essa remodelação varia entre as pessoas, mas pode influenciar no tratamento futuro."
+  },
+  {
+   "ini": 33.04,
+   "fim": 34.64,
+   "txt": "A terceira acontece na função."
+  },
+  {
+   "ini": 35.26,
+   "fim": 39.1,
+   "txt": "Para escapar do espaço, você pode começar a mastigar mais do outro lado."
+  },
+  {
+   "ini": 39.46,
+   "fim": 43.48,
+   "txt": "O corpo se adapta, mas essa adaptação pode concentrar o trabalho em menos dentes,"
+  },
+  {
+   "ini": 43.8,
+   "fim": 48.42,
+   "txt": "esconder uma limitação crescente."
+  },
+  {
+   "ini": 48.78,
+   "fim": 53.18,
+   "txt": "Nada disso significa que todo dente ausente deve receber automaticamente o implante."
+  },
+  {
+   "ini": 53.72,
+   "fim": 56.1,
+   "txt": "Existem diferentes formas de reabilitação."
+  },
+  {
+   "ini": 56.1,
+   "fim": 62.02,
+   "txt": "uma hortodontia ou a implantodontia e a escolha depende também do osso da gengiva, dos dentes"
+  },
+  {
+   "ini": 62.02,
+   "fim": 64.08,
+   "txt": "vizinhos e da mordida da sua saúde."
+  },
+  {
+   "ini": 64.44,
+   "fim": 70.92,
+   "txt": "O ponto é simples, deixar espaço sem avaliação também é uma decisão, só que tomada sem"
+  },
+  {
+   "ini": 70.92,
+   "fim": 71.54,
+   "txt": "planejamento."
+  },
+  {
+   "ini": 72.12,
+   "fim": 76.2,
+   "txt": "Se você vive com o dente ausente, agende uma avaliação para entender o que já"
+  },
+  {
+   "ini": 76.2,
+   "fim": 79.38,
+   "txt": "mudou e quais as opções fazem sentido para você."
+  },
+  {
+   "ini": 79.96,
+   "fim": 84.3,
+   "txt": "Compartilhe este vídeo com quem está esperando espaço doer para procurar ajuda."
+  },
+  {
+   "ini": 84.3,
+   "fim": 88.48,
+   "txt": "Eu sou Karina Morim, dentista e plantodontista no Brooklyn, em São Paulo."
+  }
+ ]
+}

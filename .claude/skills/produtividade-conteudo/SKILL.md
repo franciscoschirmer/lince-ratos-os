@@ -23,7 +23,8 @@ no dashboard privado do Francisco (dado financeiro, confidencial).
 | Container onde comentar o fechamento | tarefa `🔄 Review/Retro Semanal (Sexta-feira)` `86ahaqq7k` |
 
 Pessoas no ClickUp: Pâmela `284651027` · Mateus `118126212` · Marina `81994084` · Francisco `158419961` ·
-Giovanna `284462463` · Admin Lince & Co `266535331`. O Victor **não tem usuário** no ClickUp.
+Giovanna `284462463` · Admin Lince & Co `266535331`. O Victor não tem usuário próprio: desde 2026-10-30 o
+**Admin Lince & Co como responsável** é o Victor (vídeo repassado sai do nome do Francisco e vai pro Admin).
 
 ## Status → evento
 
@@ -51,7 +52,8 @@ Design = carrossel, card, capa, estatico, design. Vídeo = reels, corte, roteiro
 
 ## Quem produziu (ordem de decisão; guardar em `atribuicao` qual regra valeu)
 Olhar só Pâmela `284651027` e Mateus `118126212` nos watchers/responsáveis; qualquer outro watcher (Victoria, Henri,
-Admin, id `-1`, desconhecidos) é ignorado.
+Admin, id `-1`, desconhecidos) é ignorado, exceto o Admin como **responsável** (regra -1).
+-1. **Admin Lince & Co `266535331` como responsável** em peça que não é design → `Victor` (`responsavel`). Decisão do Francisco, 2026-10-30.
 0. **Comentário do Francisco com "repassado", "VH" ou "Victor"** (e sem citar Mateus ou Pâmela) em peça que não é design → `Victor` (`repassado`). Vale acima de quem acompanha a tarefa (decisão do Francisco, 2026-10-08).
 1. Só a Pâmela presente (sem Mateus) e a peça não é vídeo → `Pamela` (`watcher`)
 2. Só o Mateus presente, ou Mateus autor de comentário, e a peça não é design → `Mateus` (`watcher` / `comentario`)

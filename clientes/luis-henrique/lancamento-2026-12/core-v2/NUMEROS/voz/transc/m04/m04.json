@@ -1,0 +1,317 @@
+{
+  "fonte": "NUMEROS\\voz\\m04.wav",
+  "duracao": 9.79,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 4.44,
+      "texto": "Mas é criar um ecossistema nesse seu consultório,",
+      "prob_sem_fala": 0.002,
+      "logprob_medio": -0.16,
+      "palavras": [
+        {
+          "palavra": "Mas",
+          "inicio": 0.0,
+          "fim": 0.22,
+          "probabilidade": 0.29
+        },
+        {
+          "palavra": "é",
+          "inicio": 0.22,
+          "fim": 0.38,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "criar",
+          "inicio": 0.38,
+          "fim": 0.78,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 0.78,
+          "fim": 1.02,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ecossistema",
+          "inicio": 1.02,
+          "fim": 1.98,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "nesse",
+          "inicio": 1.98,
+          "fim": 2.66,
+          "probabilidade": 0.971
+        },
+        {
+          "palavra": "seu",
+          "inicio": 2.66,
+          "fim": 3.96,
+          "probabilidade": 0.832
+        },
+        {
+          "palavra": "consultório,",
+          "inicio": 3.96,
+          "fim": 4.44,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 4.46,
+      "fim": 6.68,
+      "texto": "onde o paciente chega por um procedimento,",
+      "prob_sem_fala": 0.002,
+      "logprob_medio": -0.16,
+      "palavras": [
+        {
+          "palavra": "onde",
+          "inicio": 4.46,
+          "fim": 4.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 4.82,
+          "fim": 4.94,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "paciente",
+          "inicio": 4.94,
+          "fim": 5.28,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "chega",
+          "inicio": 5.28,
+          "fim": 5.6,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "por",
+          "inicio": 5.6,
+          "fim": 5.88,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "um",
+          "inicio": 5.88,
+          "fim": 5.98,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "procedimento,",
+          "inicio": 5.98,
+          "fim": 6.68,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 7.48,
+      "fim": 9.7,
+      "texto": "causa uma fidelização, ele traz recorrência.",
+      "prob_sem_fala": 0.002,
+      "logprob_medio": -0.16,
+      "palavras": [
+        {
+          "palavra": "causa",
+          "inicio": 7.48,
+          "fim": 7.8,
+          "probabilidade": 0.906
+        },
+        {
+          "palavra": "uma",
+          "inicio": 7.8,
+          "fim": 8.16,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "fidelização,",
+          "inicio": 8.16,
+          "fim": 8.64,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "ele",
+          "inicio": 8.78,
+          "fim": 8.9,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "traz",
+          "inicio": 8.9,
+          "fim": 9.16,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "recorrência.",
+          "inicio": 9.16,
+          "fim": 9.7,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Mas",
+      "inicio": 0.0,
+      "fim": 0.22,
+      "probabilidade": 0.29
+    },
+    {
+      "palavra": "é",
+      "inicio": 0.22,
+      "fim": 0.38,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "criar",
+      "inicio": 0.38,
+      "fim": 0.78,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 0.78,
+      "fim": 1.02,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ecossistema",
+      "inicio": 1.02,
+      "fim": 1.98,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "nesse",
+      "inicio": 1.98,
+      "fim": 2.66,
+      "probabilidade": 0.971
+    },
+    {
+      "palavra": "seu",
+      "inicio": 2.66,
+      "fim": 3.96,
+      "probabilidade": 0.832
+    },
+    {
+      "palavra": "consultório,",
+      "inicio": 3.96,
+      "fim": 4.44,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "onde",
+      "inicio": 4.46,
+      "fim": 4.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 4.82,
+      "fim": 4.94,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "paciente",
+      "inicio": 4.94,
+      "fim": 5.28,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "chega",
+      "inicio": 5.28,
+      "fim": 5.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "por",
+      "inicio": 5.6,
+      "fim": 5.88,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "um",
+      "inicio": 5.88,
+      "fim": 5.98,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "procedimento,",
+      "inicio": 5.98,
+      "fim": 6.68,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "causa",
+      "inicio": 7.48,
+      "fim": 7.8,
+      "probabilidade": 0.906
+    },
+    {
+      "palavra": "uma",
+      "inicio": 7.8,
+      "fim": 8.16,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "fidelização,",
+      "inicio": 8.16,
+      "fim": 8.64,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "ele",
+      "inicio": 8.78,
+      "fim": 8.9,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "traz",
+      "inicio": 8.9,
+      "fim": 9.16,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "recorrência.",
+      "inicio": 9.16,
+      "fim": 9.7,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 3.96,
+      "texto": "Mas é criar um ecossistema nesse seu"
+    },
+    {
+      "inicio": 3.96,
+      "fim": 5.98,
+      "texto": "consultório, onde o paciente chega por um"
+    },
+    {
+      "inicio": 5.98,
+      "fim": 8.9,
+      "texto": "procedimento, causa uma fidelização, ele"
+    },
+    {
+      "inicio": 8.9,
+      "fim": 9.7,
+      "texto": "traz recorrência."
+    }
+  ]
+}

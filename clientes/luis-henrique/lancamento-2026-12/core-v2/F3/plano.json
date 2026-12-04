@@ -1,0 +1,376 @@
+{
+ "nome": "F3 · +95%",
+ "versao": 1,
+ "saida": "F3-95-v1.mp4",
+ "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+ "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+ "planos": [
+  {
+   "arquivo": "A001_08281752_C678.mov",
+   "src": 0.03,
+   "ini": 0.0,
+   "fim": 1.3,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281913_C716.mov",
+   "src": 8.95,
+   "ini": 1.3,
+   "fim": 5.1,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 36.5,
+   "ini": 5.1,
+   "fim": 8.2,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 8.2,
+   "fim": 8.7
+  },
+  {
+   "arquivo": "A001_08281908_C707.mov",
+   "src": 4.4,
+   "ini": 8.7,
+   "fim": 12.6,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "recorte": "auto"
+  },
+  {
+   "arquivo": "A001_08281931_C733.mov",
+   "src": 13.5,
+   "ini": 12.6,
+   "fim": 15.0,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "falas": [
+  {
+   "arquivo": "voz/p02.wav",
+   "ini": 1.45,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p03.wav",
+   "ini": 8.75,
+   "db": 0
+  }
+ ],
+ "legendas": [
+  {
+   "ini": 1.45,
+   "fim": 2.6,
+   "txt": "Está tendo um {mercado}"
+  },
+  {
+   "ini": 2.62,
+   "fim": 3.57,
+   "txt": "que está {crescendo} muito"
+  },
+  {
+   "ini": 3.59,
+   "fim": 5.07,
+   "txt": "que é a {saúde} masculina"
+  },
+  {
+   "ini": 5.09,
+   "fim": 5.59,
+   "txt": "Os homens estão"
+  },
+  {
+   "ini": 5.61,
+   "fim": 6.73,
+   "txt": "cada vez {procurando}"
+  },
+  {
+   "ini": 6.75,
+   "fim": 8.05,
+   "txt": "mais {tratamento}"
+  },
+  {
+   "ini": 8.75,
+   "fim": 9.55,
+   "txt": "Nos últimos seis anos"
+  },
+  {
+   "ini": 9.57,
+   "fim": 11.07,
+   "txt": "teve um {aumento} de"
+  },
+  {
+   "ini": 11.09,
+   "fim": 12.57,
+   "txt": "{95%} na procura"
+  },
+  {
+   "ini": 12.59,
+   "fim": 13.65,
+   "txt": "por {procedimentos}"
+  },
+  {
+   "ini": 13.67,
+   "fim": 14.95,
+   "txt": "{estéticos} do homem"
+  }
+ ],
+ "textos": {
+  "total": 17.5,
+  "lockups": [
+   {
+    "ini": 1.8,
+    "fim": 5.1,
+    "x": 80,
+    "y": 1010,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "um mercado",
+        1.89
+       ],
+       [
+        "que está",
+        2.39
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "crescendo",
+      "t": 2.67,
+      "tamanho": 190,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "muito",
+        3.15
+       ],
+       [
+        "· a saúde",
+        4.27
+       ],
+       [
+        "masculina",
+        4.51
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 5.15,
+    "fim": 8.2,
+    "x": 80,
+    "y": 680,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "Os homens",
+        5.25
+       ],
+       [
+        "estão",
+        5.47
+       ],
+       [
+        "cada vez",
+        5.61
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "procurando",
+      "t": 6.25,
+      "tamanho": 176,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "mais tratamento",
+        6.75
+       ]
+      ],
+      "alinhar": "direita",
+      "css": "width:700px;margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 8.75,
+    "fim": 12.6,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "nos últimos",
+        8.85
+       ],
+       [
+        "seis anos",
+        9.01
+       ]
+      ]
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "teve um",
+        9.57
+       ],
+       [
+        "aumento de",
+        10.77
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "+95%",
+      "t": 11.09,
+      "tamanho": 170,
+      "cor": "#C9A96E"
+     }
+    ]
+   },
+   {
+    "ini": 12.6,
+    "fim": 15.0,
+    "x": 80,
+    "y": 760,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "na procura por",
+        12.62
+       ],
+       [
+        "procedimentos",
+        13.27
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "estéticos",
+      "t": 13.67,
+      "tamanho": 200,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "do homem",
+        14.29
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   }
+  ],
+  "atras": [
+   {
+    "ini": 8.7,
+    "fim": 12.6,
+    "texto": "+95%",
+    "tamanho": 200,
+    "cor": "#DDB15B",
+    "y": 300,
+    "atraso": 2.39
+   }
+  ],
+  "cartela": {
+   "ini": 15.0,
+   "fim": 17.5
+  }
+ },
+ "cartela": {
+  "ini": 15.0,
+  "fim": 17.5
+ },
+ "ambiente": [
+  {
+   "arquivo": "A001_08281752_C678.mov",
+   "stream": 1,
+   "src": 0.03,
+   "ini": 0.0,
+   "fim": 1.3,
+   "db": -22
+  }
+ ],
+ "trilha": {
+  "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-680.mp3",
+  "bater_em": 1.3,
+  "db": -9,
+  "duck_db": -9,
+  "silencio": [
+   [
+    8.2,
+    8.7
+   ]
+  ],
+  "fade_out": 1.2
+ },
+ "sfx": [
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+   "fim_em": 1.3,
+   "db": -12
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+   "bater_em": 1.3,
+   "db": -6
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+   "t": 8.7,
+   "db": -9,
+   "dur": 1.8
+  }
+ ]
+}

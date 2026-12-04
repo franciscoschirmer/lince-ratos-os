@@ -1,0 +1,27 @@
+// Dados das acomodações (textos do Figma). Usado em hospedagem.html e quarto.html.
+var QUARTOS=[
+ {id:'eco',nome:'Eco Suíte',sub:'Vista panorâmica, máxima tranquilidade',img:'q-eco.jpg',tags:'casal celebracao',
+  txt:'Nossa categoria premium combina design sustentável com conforto incomparável. Vista deslumbrante do oceano e comodidades que respeitam a natureza.',
+  det:['A partir de R$ XXX/noite','Até 2 pessoas','Varanda privativa frente ao mar','Banheira de hidromassagem','Nossa acomodação mais exclusiva','Experiência premium à beira-mar']},
+ {id:'bem1',nome:'Bem-Estar 1',sub:'Equilíbrio perfeito para casais',img:'q-bem1.jpg',pos:'50% 40%',tags:'casal',
+  txt:'Projetada especialmente para casais em busca de reconexão. Ambiente íntimo com elementos que favorecem o bem-estar e a tranquilidade.',
+  det:['A partir de R$ XXX/noite','Até 2 pessoas','Ambiente íntimo e relaxante com vista para o mar','Ideal para reconexão a dois','Espaço pensado para o bem-estar']},
+ {id:'bem2',nome:'Bem-Estar 2',sub:'Conforto para famílias pequenas',img:'q-bem2.jpg',tags:'familia',
+  txt:'Ideal para famílias que valorizam momentos de qualidade juntas. Vista privilegiada e espaços amplos para criar memórias inesquecíveis.',
+  det:['A partir de R$ XXX/noite','Até 4 pessoas','2 quartos privativos com vista para o mar','Ambiente familiar acolhedor','Espaço para relaxar juntos']},
+ {id:'mar2',nome:'Mar 2',sub:'Vista privilegiada para toda família',img:'q-mar2.jpg',tags:'familia celebracao',
+  txt:'Inserida em nosso jardim tropical, oferece privacidade e contato direto com a flora nativa. Perfeita para quem busca simplicidade autêntica.',
+  det:['A partir de R$ XXX/noite','Até 6 pessoas','2 quartos','Ideal para famílias maiores','Localização frontal ao mar']},
+ {id:'praia2',nome:'Praia 2',sub:'Diversão em família à beira-mar',img:'q-praia2.jpg',tags:'familia pet',
+  txt:'Ampla e funcional, ideal para famílias que querem estar próximas do mar e das atividades da fazenda.',
+  det:['A partir de R$ XXX/noite','Até 6 pessoas','2 quartos amplos com vista para o mar','Acesso facilitado à praia','Perfeita para crianças','100% térrea com churrasqueira na varanda']},
+ {id:'praia1',nome:'Praia 1',sub:'Simplicidade à beira-mar',img:'q-praia1.jpg',tags:'casal familia pet',
+  txt:'Funcional e bem posicionada, oferece o essencial com qualidade para uma estadia tranquila.',
+  det:['A partir de R$ XXX/noite','Até 4 pessoas','100% térrea','Funcional e bem localizada com vista para o mar','Boa opção para casais ou família pequena','Proximidade da praia']},
+ {id:'jardim2',nome:'Jardim 2',sub:'Aconchego em meio à natureza',img:'q-jardim2.jpg',tags:'familia pet',extra:1,
+  txt:'Rodeada pela mata nativa, perfeita para quem busca tranquilidade e contato direto com a natureza.',
+  det:['A partir de R$ XXX/noite','Até 6 pessoas','2 quartos rodeados pela mata com vista para o mar','Ambiente tranquilo e natural','Melhor custo-benefício']},
+ {id:'hibisco1',nome:'Hibisco 1',sub:'Charme e aconchego',img:'q-hibisco1.jpg',tags:'casal',extra:1,
+  txt:'Charmosa e aconchegante, ideal para casais que buscam uma opção romântica com excelente custo-benefício.',
+  det:['A partir de R$ XXX/noite','Até 2 pessoas','Ambiente acolhedor e charmoso com vista para o mar','Ideal para casais','Opção com excelente custo-benefício']}
+];

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:02,580
+Teve um faturamento de R $ 45 mil, sendo
+
+2
+00:00:02,580 --> 00:00:04,540
+que teve de custo cerca de R $ 3 .500.
+
+3
+00:00:04,820 --> 00:00:06,160
+Então ficou R $ 41 .700.

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diário do Rosa · Fazenda do Rosa</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+<section class="bg q-hero">
+  <img class="bgi" id="hero" src="img/m-hero.jpg" alt="">
+  <div class="lbl" style="justify-content:flex-start"><b id="tt" style="font-size:28px;text-transform:uppercase">Roteiro de 3 Dias na Praia do Rosa: O Guia Definitivo</b></div>
+</section>
+
+<article class="art">
+  <a class="back" href="blog.html">&lt; Voltar para o blog</a>
+  <div class="body">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ac erat sit amet neque convallis cursus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Sed non orci sed erat fermentum pellentesque. Vivamus viverra, lorem sit amet facilisis vulputate, lectus arcu accumsan risus, sed luctus massa lorem sed massa.</p>
+    <p>Suspendisse potenti. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Praesent eget mi nec lorem suscipit gravida. Sed ullamcorper, sem sit amet varius suscipit, libero sapien porttitor nisl, at sodales sapien odio a erat. Curabitur at neque sit amet massa tempor tristique.</p>
+    <p>Aliquam erat volutpat. Maecenas in ligula non elit malesuada pretium. Fusce sit amet velit non erat luctus efficitur. Nulla facilisi. In hac habitasse platea dictumst. Morbi volutpat augue sit amet velit cursus, sed fermentum libero pharetra. Donec vitae nisl ut elit interdum ultricies.</p>
+    <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nulla facilisi. Praesent lacinia nisi nec lorem suscipit, a faucibus nisl luctus. Donec sed turpis nec sapien consequat fermentum. Nam vel justo vitae lorem feugiat aliquet. Integer ac arcu nec purus dignissim sagittis.</p>
+    <p>Cras sit amet nunc vel risus pharetra tristique. Proin efficitur, augue vel facilisis porttitor, justo lorem tincidunt orci, sit amet fermentum massa erat non dolor. Mauris euismod, arcu quis malesuada convallis, magna sem luctus risus, nec elementum justo augue vitae nibh.</p>
+    <p>Sed nec nunc nec nisl sodales tincidunt. Vivamus euismod risus in ligula commodo, et luctus est malesuada. Morbi euismod erat sit amet justo tincidunt, non posuere massa viverra. Integer sit amet felis vel nulla tincidunt gravida. Duis in elit sed lorem consequat tempus.</p>
+  </div>
+  <button class="share" id="share">Compartilhar</button>
+</article>
+
+<script>
+var p=new URLSearchParams(location.search);
+if(p.get('t')){document.getElementById('tt').textContent=p.get('t');document.title=p.get('t')+' · Diário do Rosa'}
+if(p.get('i')&&/^b-\d\d\.jpg$/.test(p.get('i')))document.getElementById('hero').src='img/'+p.get('i');
+document.getElementById('share').onclick=function(){
+  if(navigator.share)navigator.share({title:document.title,url:location.href});
+  else{navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='Link copiado'}
+};
+</script>
+<script src="common.js"></script>
+</body></html>

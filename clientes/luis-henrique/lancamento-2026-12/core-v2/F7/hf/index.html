@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+      #root { position: relative; width: 100%; height: 100%; }
+      .lockup { position: absolute; left: 0; top: 0; width: 1080px; }
+      .linha { display: block; white-space: nowrap; line-height: 1.05; text-shadow: 0 2px 10px rgba(0,0,0,0.55), 0 0 30px rgba(0,0,0,0.25); }
+      .pequeno { font-family: "Inter", sans-serif; font-weight: 500; font-size: 60px; color: #fff; letter-spacing: -0.01em; }
+      .pequeno .m { display: inline-block; overflow: hidden; vertical-align: bottom; margin-right: 0.28em; padding: 0.06em 0 0.02em; }
+      .pequeno .w { display: inline-block; opacity: 0; will-change: transform, opacity; }
+      .serif { font-family: "Playfair Display", serif; font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+      .bold { font-family: "Inter", sans-serif; font-weight: 700; letter-spacing: -0.03em; }
+      .grande { display: inline-block; opacity: 0; transform-origin: 0% 70%; will-change: transform, filter, opacity, letter-spacing; }
+      .lockup .bloco { will-change: transform, opacity; }
+      .atras { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; letter-spacing: -0.02em; line-height: 1; }
+      .atras .g { display: inline-block; opacity: 0; transform-origin: 50% 50%; }
+      #cartela { position: absolute; inset: 0; background: #000; font-family: "Inter", sans-serif; color: #fff; text-align: center; }
+      #cartela .el { position: absolute; left: 0; width: 1080px; opacity: 0; }
+      #cartela .marca { top: 520px; font-size: 32px; font-weight: 500; letter-spacing: 0.42em; color: #D0D0CE; padding-left: 0.42em; }
+      #cartela .nome { top: 582px; font-size: 30px; font-weight: 400; color: #D0D0CE; }
+      #cartela .fio { top: 720px; left: 480px; width: 120px; height: 2px; background: #DDB15B; transform-origin: 50% 50%; }
+      #cartela .workshop { top: 790px; font-size: 150px; font-weight: 700; letter-spacing: 0.01em; line-height: 1; }
+      #cartela .aovivo { top: 962px; font-size: 44px; font-weight: 500; letter-spacing: 0.42em; padding-left: 0.42em; }
+      #cartela .data { top: 1070px; font-family: "Playfair Display", serif; font-style: italic; font-weight: 700; font-size: 118px; color: #DDB15B; line-height: 1; }
+      #cartela .cta { top: 1290px; font-size: 34px; font-weight: 400; letter-spacing: 0.06em; color: #D0D0CE; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="16.700" data-fps="30" data-width="1080" data-height="1920">
+      <div id="lk0" class="clip lockup" data-start="1.650" data-duration="2.750" data-track-index="0" style="transform: translate(80px, 640px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk0-l0-w0" class="w">aumento peniano</span></span><span class="m"><span id="lk0-l0-w1" class="w">pode gerar</span></span><span class="m"><span id="lk0-l0-w2" class="w">de</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk0-l1-g" class="grande bold" style="font-size:130px;color:#FFFFFF">R$ 10 a 20 mil</span></div>
+      </div>
+      <div id="lk1" class="clip lockup" data-start="5.450" data-duration="4.900" data-track-index="0" style="transform: translate(80px, 740px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk1-l0-w0" class="w">vasectomia</span></span><span class="m"><span id="lk1-l0-w1" class="w">sem agulha</span></span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk1-l1-w0" class="w">você faz</span></span><span class="m"><span id="lk1-l1-w1" class="w">no consultório em</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk1-l2-g" class="grande bold" style="font-size:150px;color:#FFFFFF">15 minutos</span></div>
+      </div>
+      <div id="lk2" class="clip lockup" data-start="10.400" data-duration="3.750" data-track-index="0" style="transform: translate(80px, 540px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk2-l0-w0" class="w">circuncisão</span></span><span class="m"><span id="lk2-l0-w1" class="w">com grampeador</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk2-l1-g" class="grande bold" style="font-size:125px;color:#FFFFFF">5 a 10 minutos</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:4px"><span class="m"><span id="lk2-l2-w0" class="w">no consultório também</span></span></div>
+      </div>
+      <div id="cartela" class="clip" data-start="14.200" data-duration="2.500" data-track-index="1">
+        <div id="ct-marca" class="el marca">POTÊNCIA MÉDICA</div>
+        <div id="ct-nome" class="el nome">Dr. Luis Henrique Nunes</div>
+        <div id="ct-fio" class="el fio"></div>
+        <div id="ct-workshop" class="el workshop">WORKSHOP</div>
+        <div id="ct-aovivo" class="el aovivo">AO VIVO</div>
+        <div id="ct-data" class="el data">07.12 · 20h</div>
+        <div id="ct-cta" class="el cta">Inscreva-se</div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#lk0-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 1.680);
+    tl.fromTo("#lk0-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 2.260);
+    tl.fromTo("#lk0-l0-w2", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 2.640);
+    tl.fromTo("#lk0-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 2.720);
+    tl.fromTo("#lk1-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 5.500);
+    tl.fromTo("#lk1-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 6.190);
+    tl.fromTo("#lk1-l1-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 7.050);
+    tl.fromTo("#lk1-l1-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 7.550);
+    tl.fromTo("#lk1-l2-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 8.350);
+    tl.fromTo("#lk2-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 10.420);
+    tl.fromTo("#lk2-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 10.950);
+    tl.fromTo("#lk2-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 11.570);
+    tl.fromTo("#lk2-l2-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 12.370);
+    tl.fromTo("#ct-workshop", { opacity: 0, scale: 1.18, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.220, ease: "power3.out" }, 14.300);
+    tl.fromTo("#ct-aovivo", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.30, ease: "power3.out" }, 14.500);
+    tl.fromTo("#ct-fio", { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.40, ease: "power3.out" }, 14.500);
+    tl.fromTo("#ct-marca", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 14.620);
+    tl.fromTo("#ct-nome", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 14.700);
+    tl.fromTo("#ct-data", { opacity: 0, scale: 1.18, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.220, ease: "power3.out" }, 14.820);
+    tl.fromTo("#ct-cta", { opacity: 0 }, { opacity: 1, duration: 0.40, ease: "power2.out" }, 15.250);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,278 @@
+{
+  "fonte": "PROVA\\voz\\q02.wav",
+  "duracao": 7.55,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 4.6,
+      "texto": "Então hoje estamos aqui com mais de 200 médicos aprendendo a tratar a obesidade",
+      "prob_sem_fala": 0.0,
+      "logprob_medio": -0.093,
+      "palavras": [
+        {
+          "palavra": "Então",
+          "inicio": 0.0,
+          "fim": 0.08,
+          "probabilidade": 0.961
+        },
+        {
+          "palavra": "hoje",
+          "inicio": 0.08,
+          "fim": 0.22,
+          "probabilidade": 0.546
+        },
+        {
+          "palavra": "estamos",
+          "inicio": 0.22,
+          "fim": 0.4,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 0.4,
+          "fim": 0.62,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "com",
+          "inicio": 0.62,
+          "fim": 0.86,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "mais",
+          "inicio": 0.86,
+          "fim": 1.08,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 1.08,
+          "fim": 1.2,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "200",
+          "inicio": 1.2,
+          "fim": 1.5,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "médicos",
+          "inicio": 1.5,
+          "fim": 2.24,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aprendendo",
+          "inicio": 2.24,
+          "fim": 3.42,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "a",
+          "inicio": 3.42,
+          "fim": 3.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tratar",
+          "inicio": 3.54,
+          "fim": 3.8,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 3.8,
+          "fim": 4.08,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "obesidade",
+          "inicio": 4.08,
+          "fim": 4.6,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 4.6,
+      "fim": 7.26,
+      "texto": "e resolvendo a disfunção erétil.",
+      "prob_sem_fala": 0.0,
+      "logprob_medio": -0.093,
+      "palavras": [
+        {
+          "palavra": "e",
+          "inicio": 4.6,
+          "fim": 5.06,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "resolvendo",
+          "inicio": 5.06,
+          "fim": 6.1,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 6.1,
+          "fim": 6.5,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "disfunção",
+          "inicio": 6.5,
+          "fim": 6.96,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "erétil.",
+          "inicio": 6.96,
+          "fim": 7.26,
+          "probabilidade": 0.945
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Então",
+      "inicio": 0.0,
+      "fim": 0.08,
+      "probabilidade": 0.961
+    },
+    {
+      "palavra": "hoje",
+      "inicio": 0.08,
+      "fim": 0.22,
+      "probabilidade": 0.546
+    },
+    {
+      "palavra": "estamos",
+      "inicio": 0.22,
+      "fim": 0.4,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 0.4,
+      "fim": 0.62,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "com",
+      "inicio": 0.62,
+      "fim": 0.86,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "mais",
+      "inicio": 0.86,
+      "fim": 1.08,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 1.08,
+      "fim": 1.2,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "200",
+      "inicio": 1.2,
+      "fim": 1.5,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "médicos",
+      "inicio": 1.5,
+      "fim": 2.24,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aprendendo",
+      "inicio": 2.24,
+      "fim": 3.42,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "a",
+      "inicio": 3.42,
+      "fim": 3.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tratar",
+      "inicio": 3.54,
+      "fim": 3.8,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 3.8,
+      "fim": 4.08,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "obesidade",
+      "inicio": 4.08,
+      "fim": 4.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "e",
+      "inicio": 4.6,
+      "fim": 5.06,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "resolvendo",
+      "inicio": 5.06,
+      "fim": 6.1,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 6.1,
+      "fim": 6.5,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "disfunção",
+      "inicio": 6.5,
+      "fim": 6.96,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "erétil.",
+      "inicio": 6.96,
+      "fim": 7.26,
+      "probabilidade": 0.945
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.5,
+      "texto": "Então hoje estamos aqui com mais de 200"
+    },
+    {
+      "inicio": 1.5,
+      "fim": 5.06,
+      "texto": "médicos aprendendo a tratar a obesidade e"
+    },
+    {
+      "inicio": 5.06,
+      "fim": 7.26,
+      "texto": "resolvendo a disfunção erétil."
+    }
+  ]
+}

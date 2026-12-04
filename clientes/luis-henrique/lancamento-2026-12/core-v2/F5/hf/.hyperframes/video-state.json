@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "historyId": "646705a5-82e5-450a-89f7-f7a890d9caac",
+  "currentRevision": "d0aa8c04-21bf-480d-90d6-4e2824ed46fb",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "d41d63ce9467c06fbec528fca1b5040f237e4e12a0d5f63caf52d66ac5af47c4",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\d4\\d41d63ce9467c06fbec528fca1b5040f237e4e12a0d5f63caf52d66ac5af47c4"
+    },
+    "meta.json": {
+      "hash": "5fde568b6d572b655f2703b6ff4921a03986389c0a72a2701ee5884800c3132c",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\5f\\5fde568b6d572b655f2703b6ff4921a03986389c0a72a2701ee5884800c3132c"
+    },
+    "package.json": {
+      "hash": "e12fc25d724919ac839206d89083aeec01aba7197fc390ffedc94adb1c3645e3",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\e1\\e12fc25d724919ac839206d89083aeec01aba7197fc390ffedc94adb1c3645e3"
+    },
+    "compositions/atras.html": {
+      "hash": "6f345d738183b425cbf2bd8f46e319cb2da6ba3c7e7b44821f5d40515c20584b",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\6f\\6f345d738183b425cbf2bd8f46e319cb2da6ba3c7e7b44821f5d40515c20584b"
+    }
+  },
+  "revisions": {
+    "00e2c9fa-0bd7-40f5-bd36-c76e97b5225e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795646973792,
+      "endedAt": 1795646973797,
+      "files": {
+        "compositions/atras.html": {
+          "before": null,
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\e3\\e3bd5b4f0e48261623c3e31f94d93288c3354d57b10a7e9df2f6310b8cb6f323"
+        }
+      }
+    },
+    "d0aa8c04-21bf-480d-90d6-4e2824ed46fb": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795648864371,
+      "endedAt": 1795648864373,
+      "files": {
+        "compositions/atras.html": {
+          "before": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\e3\\e3bd5b4f0e48261623c3e31f94d93288c3354d57b10a7e9df2f6310b8cb6f323",
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\646705a5-82e5-450a-89f7-f7a890d9caac\\blobs\\6f\\6f345d738183b425cbf2bd8f46e319cb2da6ba3c7e7b44821f5d40515c20584b"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e0cec736-12ef-47d3-a8e8-efefdb5684d1",
+      "completedAt": 1795648886750,
+      "output": "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\clientes\\luis-henrique\\lancamento-2026-12\\core-v2\\F5\\work\\atras.webm",
+      "status": "completed",
+      "revision": "d0aa8c04-21bf-480d-90d6-4e2824ed46fb"
+    },
+    "retainedRevisions": [
+      "d0aa8c04-21bf-480d-90d6-4e2824ed46fb",
+      "00e2c9fa-0bd7-40f5-bd36-c76e97b5225e"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

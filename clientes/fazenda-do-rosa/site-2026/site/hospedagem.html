@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hospedagem · Fazenda do Rosa</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+<section class="bg sand-top">
+  <img class="bgi" src="img/hp-topo-areia.jpg" alt="">
+  <div class="in">
+    <h1 class="ttl-up">Encontre seu <b>refúgio ideal</b></h1>
+    <p>Escolha seu refúgio ideal entre nossas <b><i>oito categorias exclusivas</i></b>.</p>
+    <p>Cada acomodação é um convite à desconexão digital e reconexão com o que realmente importa.</p>
+  </div>
+</section>
+
+<section class="bg rooms-sec">
+  <img class="bgi" src="img/hp-bg-mar.jpg" alt="">
+  <div class="filter" id="filter">
+    <button class="tg" id="ftg">FILTRAR</button>
+    <div class="chips"><button data-t="casal">Casal</button><button data-t="familia">Família</button><button data-t="celebracao">Celebração</button><button data-t="pet">Pet-friendly</button></div>
+  </div>
+  <div class="rooms" id="rooms"></div>
+  <button class="pill sm" id="more" style="width:307px;max-width:100%;border:0;font-family:inherit;cursor:pointer">Ver mais hospedagens</button>
+</section>
+
+<script src="quartos.js"></script>
+<script>
+var el=document.getElementById('rooms');
+el.innerHTML=QUARTOS.map(function(q){
+  return '<article class="glass room'+(q.extra?' extra':'')+'" data-t="'+q.tags+'">'+
+  '<div class="ph"><img src="img/'+q.img+'" alt="'+q.nome+'" style="object-position:'+(q.pos||'center')+'"><div class="lbl"><b>'+q.nome+'</b><i>'+q.sub+'</i></div></div>'+
+  '<div class="tx"><p>'+q.txt+'</p><h5>Detalhes:</h5><ul>'+q.det.map(function(d){return '<li>'+d+'</li>'}).join('')+'</ul></div>'+
+  '<div class="split"><a href="quarto.html?q='+q.id+'#reservar">Reservar</a><a href="quarto.html?q='+q.id+'">Ver mais</a></div></article>';
+}).join('');
+var more=document.getElementById('more');
+more.onclick=function(){el.classList.toggle('all');more.textContent=el.classList.contains('all')?'Ver menos':'Ver mais hospedagens'};
+var f=document.getElementById('filter');
+document.getElementById('ftg').onclick=function(){f.classList.toggle('open')};
+f.querySelectorAll('.chips button').forEach(function(c){c.onclick=function(){
+  c.classList.toggle('on');
+  var on=[].map.call(f.querySelectorAll('.chips .on'),function(x){return x.dataset.t});
+  if(on.length)el.classList.add('all');
+  el.querySelectorAll('.room').forEach(function(r){r.style.display=!on.length?'':(on.some(function(v){return r.dataset.t.indexOf(v)>-1})?'flex':'none')});
+}});
+</script>
+<script src="common.js"></script>
+</body></html>

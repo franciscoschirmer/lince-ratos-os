@@ -1,0 +1,268 @@
+{
+  "fonte": "MANIFESTO\\voz\\m01.wav",
+  "duracao": 6.64,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 6.26,
+      "texto": "O homem está cada vez procurando mais a sua saúde, a saúde estética, a saúde de uma forma geral.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.108,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 0.0,
+          "fim": 0.08,
+          "probabilidade": 0.723
+        },
+        {
+          "palavra": "homem",
+          "inicio": 0.08,
+          "fim": 0.32,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "está",
+          "inicio": 0.32,
+          "fim": 0.48,
+          "probabilidade": 0.726
+        },
+        {
+          "palavra": "cada",
+          "inicio": 0.48,
+          "fim": 0.62,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "vez",
+          "inicio": 0.62,
+          "fim": 0.74,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "procurando",
+          "inicio": 0.74,
+          "fim": 1.16,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "mais",
+          "inicio": 1.16,
+          "fim": 1.36,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 1.36,
+          "fim": 1.48,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "sua",
+          "inicio": 1.48,
+          "fim": 1.64,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "saúde,",
+          "inicio": 1.64,
+          "fim": 2.1,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 2.18,
+          "fim": 2.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "saúde",
+          "inicio": 2.84,
+          "fim": 3.06,
+          "probabilidade": 0.948
+        },
+        {
+          "palavra": "estética,",
+          "inicio": 3.06,
+          "fim": 3.54,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "a",
+          "inicio": 3.68,
+          "fim": 4.02,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "saúde",
+          "inicio": 4.02,
+          "fim": 4.56,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 4.56,
+          "fim": 5.4,
+          "probabilidade": 0.932
+        },
+        {
+          "palavra": "uma",
+          "inicio": 5.4,
+          "fim": 5.9,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "forma",
+          "inicio": 5.9,
+          "fim": 6.08,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "geral.",
+          "inicio": 6.08,
+          "fim": 6.26,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "O",
+      "inicio": 0.0,
+      "fim": 0.08,
+      "probabilidade": 0.723
+    },
+    {
+      "palavra": "homem",
+      "inicio": 0.08,
+      "fim": 0.32,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "está",
+      "inicio": 0.32,
+      "fim": 0.48,
+      "probabilidade": 0.726
+    },
+    {
+      "palavra": "cada",
+      "inicio": 0.48,
+      "fim": 0.62,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "vez",
+      "inicio": 0.62,
+      "fim": 0.74,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "procurando",
+      "inicio": 0.74,
+      "fim": 1.16,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "mais",
+      "inicio": 1.16,
+      "fim": 1.36,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 1.36,
+      "fim": 1.48,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "sua",
+      "inicio": 1.48,
+      "fim": 1.64,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "saúde,",
+      "inicio": 1.64,
+      "fim": 2.1,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 2.18,
+      "fim": 2.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "saúde",
+      "inicio": 2.84,
+      "fim": 3.06,
+      "probabilidade": 0.948
+    },
+    {
+      "palavra": "estética,",
+      "inicio": 3.06,
+      "fim": 3.54,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "a",
+      "inicio": 3.68,
+      "fim": 4.02,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "saúde",
+      "inicio": 4.02,
+      "fim": 4.56,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 4.56,
+      "fim": 5.4,
+      "probabilidade": 0.932
+    },
+    {
+      "palavra": "uma",
+      "inicio": 5.4,
+      "fim": 5.9,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "forma",
+      "inicio": 5.9,
+      "fim": 6.08,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "geral.",
+      "inicio": 6.08,
+      "fim": 6.26,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.48,
+      "texto": "O homem está cada vez procurando mais a"
+    },
+    {
+      "inicio": 1.48,
+      "fim": 5.4,
+      "texto": "sua saúde, a saúde estética, a saúde de"
+    },
+    {
+      "inicio": 5.4,
+      "fim": 6.26,
+      "texto": "uma forma geral."
+    }
+  ]
+}

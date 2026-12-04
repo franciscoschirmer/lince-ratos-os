@@ -1,0 +1,331 @@
+{
+  "fonte": "MANIFESTO\\voz\\p09.wav",
+  "duracao": 6.48,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.11,
+      "fim": 3.57,
+      "texto": "para poder fazer você se tornar o doutor potência da sua região.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.093,
+      "palavras": [
+        {
+          "palavra": "para",
+          "inicio": 0.11,
+          "fim": 0.51,
+          "probabilidade": 0.647
+        },
+        {
+          "palavra": "poder",
+          "inicio": 0.51,
+          "fim": 0.87,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "fazer",
+          "inicio": 0.87,
+          "fim": 1.09,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "você",
+          "inicio": 1.09,
+          "fim": 1.31,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "se",
+          "inicio": 1.31,
+          "fim": 1.53,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tornar",
+          "inicio": 1.53,
+          "fim": 1.81,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 1.81,
+          "fim": 2.09,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "doutor",
+          "inicio": 2.09,
+          "fim": 2.47,
+          "probabilidade": 0.978
+        },
+        {
+          "palavra": "potência",
+          "inicio": 2.47,
+          "fim": 3.01,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "da",
+          "inicio": 3.01,
+          "fim": 3.17,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "sua",
+          "inicio": 3.17,
+          "fim": 3.31,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "região.",
+          "inicio": 3.31,
+          "fim": 3.57,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 3.73,
+      "fim": 6.35,
+      "texto": "É como eu sou conhecido lá na região, o doutor potência.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.093,
+      "palavras": [
+        {
+          "palavra": "É",
+          "inicio": 3.73,
+          "fim": 3.85,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "como",
+          "inicio": 3.85,
+          "fim": 3.97,
+          "probabilidade": 0.954
+        },
+        {
+          "palavra": "eu",
+          "inicio": 3.97,
+          "fim": 4.09,
+          "probabilidade": 0.938
+        },
+        {
+          "palavra": "sou",
+          "inicio": 4.09,
+          "fim": 4.13,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "conhecido",
+          "inicio": 4.13,
+          "fim": 4.69,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "lá",
+          "inicio": 4.69,
+          "fim": 5.21,
+          "probabilidade": 0.848
+        },
+        {
+          "palavra": "na",
+          "inicio": 5.21,
+          "fim": 5.35,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "região,",
+          "inicio": 5.35,
+          "fim": 5.61,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 5.69,
+          "fim": 5.79,
+          "probabilidade": 0.96
+        },
+        {
+          "palavra": "doutor",
+          "inicio": 5.79,
+          "fim": 5.99,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "potência.",
+          "inicio": 5.99,
+          "fim": 6.35,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "para",
+      "inicio": 0.11,
+      "fim": 0.51,
+      "probabilidade": 0.647
+    },
+    {
+      "palavra": "poder",
+      "inicio": 0.51,
+      "fim": 0.87,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "fazer",
+      "inicio": 0.87,
+      "fim": 1.09,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "você",
+      "inicio": 1.09,
+      "fim": 1.31,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "se",
+      "inicio": 1.31,
+      "fim": 1.53,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tornar",
+      "inicio": 1.53,
+      "fim": 1.81,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 1.81,
+      "fim": 2.09,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "doutor",
+      "inicio": 2.09,
+      "fim": 2.47,
+      "probabilidade": 0.978
+    },
+    {
+      "palavra": "potência",
+      "inicio": 2.47,
+      "fim": 3.01,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "da",
+      "inicio": 3.01,
+      "fim": 3.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "sua",
+      "inicio": 3.17,
+      "fim": 3.31,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "região.",
+      "inicio": 3.31,
+      "fim": 3.57,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "É",
+      "inicio": 3.73,
+      "fim": 3.85,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "como",
+      "inicio": 3.85,
+      "fim": 3.97,
+      "probabilidade": 0.954
+    },
+    {
+      "palavra": "eu",
+      "inicio": 3.97,
+      "fim": 4.09,
+      "probabilidade": 0.938
+    },
+    {
+      "palavra": "sou",
+      "inicio": 4.09,
+      "fim": 4.13,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "conhecido",
+      "inicio": 4.13,
+      "fim": 4.69,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "lá",
+      "inicio": 4.69,
+      "fim": 5.21,
+      "probabilidade": 0.848
+    },
+    {
+      "palavra": "na",
+      "inicio": 5.21,
+      "fim": 5.35,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "região,",
+      "inicio": 5.35,
+      "fim": 5.61,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 5.69,
+      "fim": 5.79,
+      "probabilidade": 0.96
+    },
+    {
+      "palavra": "doutor",
+      "inicio": 5.79,
+      "fim": 5.99,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "potência.",
+      "inicio": 5.99,
+      "fim": 6.35,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.11,
+      "fim": 2.47,
+      "texto": "para poder fazer você se tornar o doutor"
+    },
+    {
+      "inicio": 2.47,
+      "fim": 3.57,
+      "texto": "potência da sua região."
+    },
+    {
+      "inicio": 3.73,
+      "fim": 5.79,
+      "texto": "É como eu sou conhecido lá na região, o"
+    },
+    {
+      "inicio": 5.79,
+      "fim": 6.35,
+      "texto": "doutor potência."
+    }
+  ]
+}

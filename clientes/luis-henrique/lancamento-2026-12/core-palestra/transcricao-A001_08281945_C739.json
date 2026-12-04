@@ -1,0 +1,901 @@
+{
+ "duracao": 57.215,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 1.08,
+   "fim": 1.6,
+   "txt": "Fala"
+  },
+  {
+   "i": 1,
+   "ini": 1.6,
+   "fim": 1.84,
+   "txt": "pessoal,"
+  },
+  {
+   "i": 2,
+   "ini": 3.28,
+   "fim": 7.92,
+   "txt": "acabamos"
+  },
+  {
+   "i": 3,
+   "ini": 7.92,
+   "fim": 7.96,
+   "txt": "de"
+  },
+  {
+   "i": 4,
+   "ini": 7.96,
+   "fim": 8.26,
+   "txt": "terminar"
+  },
+  {
+   "i": 5,
+   "ini": 8.26,
+   "fim": 8.52,
+   "txt": "aqui"
+  },
+  {
+   "i": 6,
+   "ini": 8.52,
+   "fim": 8.64,
+   "txt": "a"
+  },
+  {
+   "i": 7,
+   "ini": 8.64,
+   "fim": 8.98,
+   "txt": "palestra"
+  },
+  {
+   "i": 8,
+   "ini": 8.98,
+   "fim": 9.18,
+   "txt": "no"
+  },
+  {
+   "i": 9,
+   "ini": 9.18,
+   "fim": 9.46,
+   "txt": "CORE,"
+  },
+  {
+   "i": 10,
+   "ini": 9.6,
+   "fim": 9.72,
+   "txt": "meu"
+  },
+  {
+   "i": 11,
+   "ini": 9.72,
+   "fim": 9.98,
+   "txt": "assunto"
+  },
+  {
+   "i": 12,
+   "ini": 9.98,
+   "fim": 10.12,
+   "txt": "hoje"
+  },
+  {
+   "i": 13,
+   "ini": 10.12,
+   "fim": 10.3,
+   "txt": "foi"
+  },
+  {
+   "i": 14,
+   "ini": 10.3,
+   "fim": 10.58,
+   "txt": "sobre"
+  },
+  {
+   "i": 15,
+   "ini": 10.58,
+   "fim": 11.06,
+   "txt": "obesidade,"
+  },
+  {
+   "i": 16,
+   "ini": 11.14,
+   "fim": 11.44,
+   "txt": "reposição"
+  },
+  {
+   "i": 17,
+   "ini": 11.44,
+   "fim": 11.7,
+   "txt": "hormonal"
+  },
+  {
+   "i": 18,
+   "ini": 11.7,
+   "fim": 11.86,
+   "txt": "e"
+  },
+  {
+   "i": 19,
+   "ini": 11.86,
+   "fim": 12.16,
+   "txt": "disfunção"
+  },
+  {
+   "i": 20,
+   "ini": 12.16,
+   "fim": 12.54,
+   "txt": "erétil."
+  },
+  {
+   "i": 21,
+   "ini": 12.64,
+   "fim": 12.96,
+   "txt": "Trouxe"
+  },
+  {
+   "i": 22,
+   "ini": 12.96,
+   "fim": 13.5,
+   "txt": "técnicas"
+  },
+  {
+   "i": 23,
+   "ini": 13.5,
+   "fim": 13.98,
+   "txt": "novas"
+  },
+  {
+   "i": 24,
+   "ini": 13.98,
+   "fim": 14.36,
+   "txt": "aqui"
+  },
+  {
+   "i": 25,
+   "ini": 14.36,
+   "fim": 14.62,
+   "txt": "para"
+  },
+  {
+   "i": 26,
+   "ini": 14.62,
+   "fim": 14.74,
+   "txt": "tratar"
+  },
+  {
+   "i": 27,
+   "ini": 14.74,
+   "fim": 14.9,
+   "txt": "uma"
+  },
+  {
+   "i": 28,
+   "ini": 14.9,
+   "fim": 15.08,
+   "txt": "das"
+  },
+  {
+   "i": 29,
+   "ini": 15.08,
+   "fim": 15.52,
+   "txt": "maiores"
+  },
+  {
+   "i": 30,
+   "ini": 15.52,
+   "fim": 15.78,
+   "txt": "dores"
+  },
+  {
+   "i": 31,
+   "ini": 15.78,
+   "fim": 15.96,
+   "txt": "desse"
+  },
+  {
+   "i": 32,
+   "ini": 15.96,
+   "fim": 16.42,
+   "txt": "paciente,"
+  },
+  {
+   "i": 33,
+   "ini": 16.82,
+   "fim": 16.88,
+   "txt": "que"
+  },
+  {
+   "i": 34,
+   "ini": 16.88,
+   "fim": 17.22,
+   "txt": "é"
+  },
+  {
+   "i": 35,
+   "ini": 17.22,
+   "fim": 17.4,
+   "txt": "a"
+  },
+  {
+   "i": 36,
+   "ini": 17.4,
+   "fim": 17.74,
+   "txt": "disfunção"
+  },
+  {
+   "i": 37,
+   "ini": 17.74,
+   "fim": 18.0,
+   "txt": "erétil"
+  },
+  {
+   "i": 38,
+   "ini": 18.0,
+   "fim": 18.14,
+   "txt": "nos"
+  },
+  {
+   "i": 39,
+   "ini": 18.14,
+   "fim": 18.46,
+   "txt": "pacientes"
+  },
+  {
+   "i": 40,
+   "ini": 18.46,
+   "fim": 18.86,
+   "txt": "obesos."
+  },
+  {
+   "i": 41,
+   "ini": 19.1,
+   "fim": 19.14,
+   "txt": "E"
+  },
+  {
+   "i": 42,
+   "ini": 19.14,
+   "fim": 19.22,
+   "txt": "a"
+  },
+  {
+   "i": 43,
+   "ini": 19.22,
+   "fim": 19.38,
+   "txt": "maioria"
+  },
+  {
+   "i": 44,
+   "ini": 19.38,
+   "fim": 19.66,
+   "txt": "dos"
+  },
+  {
+   "i": 45,
+   "ini": 19.66,
+   "fim": 20.0,
+   "txt": "médicos"
+  },
+  {
+   "i": 46,
+   "ini": 20.0,
+   "fim": 20.12,
+   "txt": "que"
+  },
+  {
+   "i": 47,
+   "ini": 20.12,
+   "fim": 20.2,
+   "txt": "estavam"
+  },
+  {
+   "i": 48,
+   "ini": 20.2,
+   "fim": 20.58,
+   "txt": "aqui"
+  },
+  {
+   "i": 49,
+   "ini": 20.58,
+   "fim": 21.02,
+   "txt": "sofrem"
+  },
+  {
+   "i": 50,
+   "ini": 21.02,
+   "fim": 21.32,
+   "txt": "muito"
+  },
+  {
+   "i": 51,
+   "ini": 21.32,
+   "fim": 21.48,
+   "txt": "no"
+  },
+  {
+   "i": 52,
+   "ini": 21.48,
+   "fim": 21.88,
+   "txt": "tratamento"
+  },
+  {
+   "i": 53,
+   "ini": 21.88,
+   "fim": 22.24,
+   "txt": "da"
+  },
+  {
+   "i": 54,
+   "ini": 22.24,
+   "fim": 22.58,
+   "txt": "disfunção"
+  },
+  {
+   "i": 55,
+   "ini": 22.58,
+   "fim": 22.8,
+   "txt": "erétil"
+  },
+  {
+   "i": 56,
+   "ini": 22.8,
+   "fim": 23.04,
+   "txt": "do"
+  },
+  {
+   "i": 57,
+   "ini": 23.04,
+   "fim": 23.46,
+   "txt": "paciente."
+  },
+  {
+   "i": 58,
+   "ini": 23.6,
+   "fim": 23.86,
+   "txt": "Então"
+  },
+  {
+   "i": 59,
+   "ini": 23.86,
+   "fim": 24.14,
+   "txt": "hoje"
+  },
+  {
+   "i": 60,
+   "ini": 24.14,
+   "fim": 24.3,
+   "txt": "eles"
+  },
+  {
+   "i": 61,
+   "ini": 24.3,
+   "fim": 24.58,
+   "txt": "tiveram"
+  },
+  {
+   "i": 62,
+   "ini": 24.58,
+   "fim": 24.84,
+   "txt": "acesso"
+  },
+  {
+   "i": 63,
+   "ini": 24.84,
+   "fim": 25.02,
+   "txt": "às"
+  },
+  {
+   "i": 64,
+   "ini": 25.02,
+   "fim": 25.34,
+   "txt": "técnicas"
+  },
+  {
+   "i": 65,
+   "ini": 25.34,
+   "fim": 25.76,
+   "txt": "mais"
+  },
+  {
+   "i": 66,
+   "ini": 25.76,
+   "fim": 26.4,
+   "txt": "modernas"
+  },
+  {
+   "i": 67,
+   "ini": 26.4,
+   "fim": 26.64,
+   "txt": "de"
+  },
+  {
+   "i": 68,
+   "ini": 26.64,
+   "fim": 27.12,
+   "txt": "tratamento"
+  },
+  {
+   "i": 69,
+   "ini": 27.12,
+   "fim": 27.28,
+   "txt": "da"
+  },
+  {
+   "i": 70,
+   "ini": 27.28,
+   "fim": 27.68,
+   "txt": "disfunção"
+  },
+  {
+   "i": 71,
+   "ini": 27.68,
+   "fim": 27.68,
+   "txt": "de"
+  },
+  {
+   "i": 72,
+   "ini": 27.68,
+   "fim": 27.72,
+   "txt": "dissunção"
+  },
+  {
+   "i": 73,
+   "ini": 27.72,
+   "fim": 28.74,
+   "txt": "erétil."
+  },
+  {
+   "i": 74,
+   "ini": 31.7,
+   "fim": 32.0,
+   "txt": "Então"
+  },
+  {
+   "i": 75,
+   "ini": 32.0,
+   "fim": 32.18,
+   "txt": "hoje"
+  },
+  {
+   "i": 76,
+   "ini": 32.18,
+   "fim": 32.18,
+   "txt": "a"
+  },
+  {
+   "i": 77,
+   "ini": 32.18,
+   "fim": 32.3,
+   "txt": "gente"
+  },
+  {
+   "i": 78,
+   "ini": 32.3,
+   "fim": 32.48,
+   "txt": "tiver"
+  },
+  {
+   "i": 79,
+   "ini": 32.48,
+   "fim": 32.74,
+   "txt": "aqui"
+  },
+  {
+   "i": 80,
+   "ini": 32.74,
+   "fim": 32.88,
+   "txt": "as"
+  },
+  {
+   "i": 81,
+   "ini": 32.88,
+   "fim": 33.28,
+   "txt": "técnicas"
+  },
+  {
+   "i": 82,
+   "ini": 33.28,
+   "fim": 33.84,
+   "txt": "mais"
+  },
+  {
+   "i": 83,
+   "ini": 33.84,
+   "fim": 34.26,
+   "txt": "modernas"
+  },
+  {
+   "i": 84,
+   "ini": 34.26,
+   "fim": 34.48,
+   "txt": "que"
+  },
+  {
+   "i": 85,
+   "ini": 34.48,
+   "fim": 34.76,
+   "txt": "tem"
+  },
+  {
+   "i": 86,
+   "ini": 34.76,
+   "fim": 35.12,
+   "txt": "para"
+  },
+  {
+   "i": 87,
+   "ini": 35.74,
+   "fim": 36.34,
+   "txt": "associar."
+  },
+  {
+   "i": 88,
+   "ini": 37.48,
+   "fim": 37.72,
+   "txt": "Então"
+  },
+  {
+   "i": 89,
+   "ini": 37.72,
+   "fim": 38.08,
+   "txt": "hoje"
+  },
+  {
+   "i": 90,
+   "ini": 38.08,
+   "fim": 38.42,
+   "txt": "aqui"
+  },
+  {
+   "i": 91,
+   "ini": 38.42,
+   "fim": 38.62,
+   "txt": "a"
+  },
+  {
+   "i": 92,
+   "ini": 38.62,
+   "fim": 38.62,
+   "txt": "gente"
+  },
+  {
+   "i": 93,
+   "ini": 38.62,
+   "fim": 38.82,
+   "txt": "tiver"
+  },
+  {
+   "i": 94,
+   "ini": 38.82,
+   "fim": 39.1,
+   "txt": "acesso"
+  },
+  {
+   "i": 95,
+   "ini": 39.1,
+   "fim": 39.24,
+   "txt": "às"
+  },
+  {
+   "i": 96,
+   "ini": 39.24,
+   "fim": 39.56,
+   "txt": "técnicas"
+  },
+  {
+   "i": 97,
+   "ini": 39.56,
+   "fim": 39.88,
+   "txt": "mais"
+  },
+  {
+   "i": 98,
+   "ini": 39.88,
+   "fim": 40.16,
+   "txt": "modernas"
+  },
+  {
+   "i": 99,
+   "ini": 40.16,
+   "fim": 40.46,
+   "txt": "que"
+  },
+  {
+   "i": 100,
+   "ini": 40.46,
+   "fim": 40.82,
+   "txt": "existem"
+  },
+  {
+   "i": 101,
+   "ini": 40.82,
+   "fim": 41.18,
+   "txt": "no"
+  },
+  {
+   "i": 102,
+   "ini": 41.18,
+   "fim": 41.54,
+   "txt": "tratamento"
+  },
+  {
+   "i": 103,
+   "ini": 41.54,
+   "fim": 41.74,
+   "txt": "da"
+  },
+  {
+   "i": 104,
+   "ini": 41.74,
+   "fim": 42.02,
+   "txt": "dissunção"
+  },
+  {
+   "i": 105,
+   "ini": 42.02,
+   "fim": 42.3,
+   "txt": "erétil"
+  },
+  {
+   "i": 106,
+   "ini": 42.3,
+   "fim": 42.48,
+   "txt": "para"
+  },
+  {
+   "i": 107,
+   "ini": 42.48,
+   "fim": 42.88,
+   "txt": "poder"
+  },
+  {
+   "i": 108,
+   "ini": 42.88,
+   "fim": 43.98,
+   "txt": "associar"
+  },
+  {
+   "i": 109,
+   "ini": 43.98,
+   "fim": 44.2,
+   "txt": "no"
+  },
+  {
+   "i": 110,
+   "ini": 44.2,
+   "fim": 44.56,
+   "txt": "tratamento"
+  },
+  {
+   "i": 111,
+   "ini": 44.56,
+   "fim": 44.82,
+   "txt": "do"
+  },
+  {
+   "i": 112,
+   "ini": 44.82,
+   "fim": 45.24,
+   "txt": "paciente"
+  },
+  {
+   "i": 113,
+   "ini": 45.24,
+   "fim": 45.74,
+   "txt": "obeso"
+  },
+  {
+   "i": 114,
+   "ini": 45.74,
+   "fim": 46.2,
+   "txt": "e"
+  },
+  {
+   "i": 115,
+   "ini": 46.2,
+   "fim": 46.5,
+   "txt": "deixar"
+  },
+  {
+   "i": 116,
+   "ini": 46.5,
+   "fim": 46.7,
+   "txt": "o"
+  },
+  {
+   "i": 117,
+   "ini": 46.7,
+   "fim": 47.04,
+   "txt": "paciente"
+  },
+  {
+   "i": 118,
+   "ini": 47.04,
+   "fim": 47.66,
+   "txt": "com"
+  },
+  {
+   "i": 119,
+   "ini": 47.66,
+   "fim": 47.8,
+   "txt": "um"
+  },
+  {
+   "i": 120,
+   "ini": 47.8,
+   "fim": 48.62,
+   "txt": "sorrisão."
+  },
+  {
+   "i": 121,
+   "ini": 49.46,
+   "fim": 49.96,
+   "txt": "E"
+  },
+  {
+   "i": 122,
+   "ini": 49.96,
+   "fim": 50.1,
+   "txt": "deixar"
+  },
+  {
+   "i": 123,
+   "ini": 50.1,
+   "fim": 50.24,
+   "txt": "o"
+  },
+  {
+   "i": 124,
+   "ini": 50.24,
+   "fim": 50.46,
+   "txt": "paciente"
+  },
+  {
+   "i": 125,
+   "ini": 50.46,
+   "fim": 50.62,
+   "txt": "com"
+  },
+  {
+   "i": 126,
+   "ini": 50.62,
+   "fim": 50.64,
+   "txt": "um"
+  },
+  {
+   "i": 127,
+   "ini": 50.64,
+   "fim": 50.9,
+   "txt": "sorrisão"
+  },
+  {
+   "i": 128,
+   "ini": 50.9,
+   "fim": 51.46,
+   "txt": "maravilhoso."
+  },
+  {
+   "i": 129,
+   "ini": 51.5,
+   "fim": 51.72,
+   "txt": "Vai"
+  },
+  {
+   "i": 130,
+   "ini": 51.72,
+   "fim": 52.16,
+   "txt": "estar"
+  },
+  {
+   "i": 131,
+   "ini": 52.16,
+   "fim": 52.76,
+   "txt": "fininho"
+  },
+  {
+   "i": 132,
+   "ini": 52.76,
+   "fim": 53.02,
+   "txt": "e"
+  },
+  {
+   "i": 133,
+   "ini": 53.02,
+   "fim": 53.16,
+   "txt": "com"
+  },
+  {
+   "i": 134,
+   "ini": 53.16,
+   "fim": 54.14,
+   "txt": "a"
+  },
+  {
+   "i": 135,
+   "ini": 54.14,
+   "fim": 54.32,
+   "txt": "E"
+  },
+  {
+   "i": 136,
+   "ini": 54.32,
+   "fim": 54.44,
+   "txt": "bate"
+  },
+  {
+   "i": 137,
+   "ini": 54.44,
+   "fim": 54.6,
+   "txt": "em"
+  },
+  {
+   "i": 138,
+   "ini": 54.6,
+   "fim": 54.72,
+   "txt": "pé."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 1.08,
+   "fim": 10.58,
+   "txt": "Fala pessoal, acabamos de terminar aqui a palestra no CORE, meu assunto hoje foi sobre"
+  },
+  {
+   "ini": 10.58,
+   "fim": 12.54,
+   "txt": "obesidade, reposição hormonal e disfunção erétil."
+  },
+  {
+   "ini": 12.64,
+   "fim": 17.22,
+   "txt": "Trouxe técnicas novas aqui para tratar uma das maiores dores desse paciente, que é"
+  },
+  {
+   "ini": 17.22,
+   "fim": 18.86,
+   "txt": "a disfunção erétil nos pacientes obesos."
+  },
+  {
+   "ini": 19.1,
+   "fim": 22.58,
+   "txt": "E a maioria dos médicos que estavam aqui sofrem muito no tratamento da disfunção"
+  },
+  {
+   "ini": 22.58,
+   "fim": 23.46,
+   "txt": "erétil do paciente."
+  },
+  {
+   "ini": 23.6,
+   "fim": 27.68,
+   "txt": "Então hoje eles tiveram acesso às técnicas mais modernas de tratamento da disfunção"
+  },
+  {
+   "ini": 27.68,
+   "fim": 35.12,
+   "txt": "de dissunção erétil. Então hoje a gente tiver aqui as técnicas mais modernas que tem para"
+  },
+  {
+   "ini": 35.74,
+   "fim": 41.54,
+   "txt": "associar. Então hoje aqui a gente tiver acesso às técnicas mais modernas que existem no tratamento"
+  },
+  {
+   "ini": 41.54,
+   "fim": 47.04,
+   "txt": "da dissunção erétil para poder associar no tratamento do paciente obeso e deixar o paciente"
+  },
+  {
+   "ini": 47.04,
+   "fim": 54.14,
+   "txt": "com um sorrisão. E deixar o paciente com um sorrisão maravilhoso. Vai estar fininho e com a"
+  },
+  {
+   "ini": 54.14,
+   "fim": 54.72,
+   "txt": "E bate em pé."
+  }
+ ]
+}

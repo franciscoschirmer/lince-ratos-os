@@ -1,0 +1,155 @@
+{
+  "fonte": "F5\\voz\\e02.wav",
+  "duracao": 2.36,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 1.96,
+      "texto": "O que você tem que ter é expertise para isso.",
+      "prob_sem_fala": 0.002,
+      "logprob_medio": -0.083,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 0.0,
+          "fim": 0.08,
+          "probabilidade": 0.789
+        },
+        {
+          "palavra": "que",
+          "inicio": 0.08,
+          "fim": 0.12,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "você",
+          "inicio": 0.12,
+          "fim": 0.22,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tem",
+          "inicio": 0.22,
+          "fim": 0.4,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 0.4,
+          "fim": 0.46,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ter",
+          "inicio": 0.46,
+          "fim": 0.66,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 0.66,
+          "fim": 0.88,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "expertise",
+          "inicio": 0.88,
+          "fim": 1.32,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "para",
+          "inicio": 1.32,
+          "fim": 1.72,
+          "probabilidade": 0.702
+        },
+        {
+          "palavra": "isso.",
+          "inicio": 1.72,
+          "fim": 1.96,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "O",
+      "inicio": 0.0,
+      "fim": 0.08,
+      "probabilidade": 0.789
+    },
+    {
+      "palavra": "que",
+      "inicio": 0.08,
+      "fim": 0.12,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "você",
+      "inicio": 0.12,
+      "fim": 0.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tem",
+      "inicio": 0.22,
+      "fim": 0.4,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 0.4,
+      "fim": 0.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ter",
+      "inicio": 0.46,
+      "fim": 0.66,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 0.66,
+      "fim": 0.88,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "expertise",
+      "inicio": 0.88,
+      "fim": 1.32,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "para",
+      "inicio": 1.32,
+      "fim": 1.72,
+      "probabilidade": 0.702
+    },
+    {
+      "palavra": "isso.",
+      "inicio": 1.72,
+      "fim": 1.96,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.72,
+      "texto": "O que você tem que ter é expertise para"
+    },
+    {
+      "inicio": 1.72,
+      "fim": 1.96,
+      "texto": "isso."
+    }
+  ]
+}

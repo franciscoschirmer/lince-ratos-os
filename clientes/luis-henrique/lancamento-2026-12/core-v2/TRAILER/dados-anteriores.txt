@@ -1,0 +1,64 @@
+# pm01v4 · duração antiga 64.785 s
+
+## fala p01.wav (antiga t=0.000, dur=6.000) → TRAILER\voz\p01.wav
+   Quem@0.10 de@0.26 vocês@0.58 deseja@0.88 ter@1.46 algum@2.14 aumento@2.82 do@3.78 paciente@4.20 masculino@4.80 no@5.28 seu@5.40 consultório?@5.48
+
+## fala p02.wav (antiga t=6.500, dur=6.680) → TRAILER\voz\p02.wav
+   Está@0.06 tendo@0.18 um@0.38 mercado@0.62 que@1.04 está@1.24 crescendo@1.30 muito,@1.74 que@2.28 é@2.74 a@2.80 saúde@2.88 masculina.@3.10 Os@3.64 homens@3.86 estão@4.04 cada@4.24 vez@4.70 procurando@4.90 mais@5.36 tratamento.@5.86
+
+## fala p03.wav (antiga t=13.330, dur=6.240) → TRAILER\voz\p03.wav
+   Nos@0.02 últimos@0.12 seis@0.32 anos@0.56 teve@1.58 um@1.98 aumento@2.10 de@2.28 95%@2.38 na@3.36 procura@3.94 por@4.44 procedimentos@4.58 estéticos@5.08 do@5.66 homem.@5.92
+
+## fala p04.wav (antiga t=19.720, dur=6.580) → TRAILER\voz\p04.wav
+   Teve@0.08 um@0.24 faturamento@0.50 de@1.64 45@1.74 mil,@2.12 sendo@2.48 que@2.64 teve@2.74 de@2.92 custo@3.06 cerca@3.50 de@3.94 3.500@4.08 reais.@4.56 Então,@5.08 ficou@5.20 41.700.@5.36
+
+## fala p05.wav (antiga t=26.550, dur=3.200) → TRAILER\voz\p05.wav
+   E@0.10 não@0.50 é@0.68 apenas@0.86 o@1.26 procedimento,@1.38 é@2.06 criar@2.14 um@2.38 ecossistema.@2.50
+
+## fala p07.wav (antiga t=37.365, dur=3.300) → TRAILER\voz\p07.wav
+   Então,@0.10 são@0.26 procedimentos@0.46 que@0.96 vão@1.12 transformar@1.56 o@2.30 seu@2.68 consultório.@2.82
+
+## fala p08.wav (antiga t=40.915, dur=8.740) → TRAILER\voz\p08.wav
+   A@0.00 potência@1.14 médica@1.46 é@1.84 uma@2.16 formação,@2.68 uma@4.30 aceleração@4.58 de@5.10 resultados@5.20 na@5.58 saúde@6.12 sexual@6.66 masculina@7.18 e@7.72 na@7.88 estética@7.96 íntima@8.36
+
+## fala p09.wav (antiga t=49.855, dur=6.480) → TRAILER\voz\p09.wav
+   Pra@0.00 poder@0.58 fazer@0.92 você@1.16 se@1.42 tornar@1.62 o@1.90 doutor@2.16 potência@2.54 da@3.08 sua@3.22 região.@3.38 É@3.84 como@3.90 eu@4.02 sou@4.12 conhecido@4.18 lá@4.74 na@5.30 região,@5.40 o@5.80 doutor@5.82 potência,@6.04
+
+## shots antigos (referência dos arquivos)
+   A001_08281934_C734.mp4  in=3.0  t=0.0  dur=1.2  grade=cor
+   A001_08281750_C673.mp4  in=0.0  t=1.2  dur=1.2  grade=cor
+   A001_08281752_C678.mp4  in=0.0  t=2.4  dur=1.1  grade=pb
+   A001_08281809_C700.mp4  in=0.0  t=3.5  dur=1.3  grade=pb
+   A001_08281934_C734.mp4  in=8.0  t=4.8  dur=1.7  grade=cor
+   A001_08281801_C687.mp4  in=0.0  t=6.5  dur=2.2  grade=cor
+   A001_08281804_C690.mp4  in=0.3  t=8.7  dur=4.63  grade=cor
+   A001_08281806_C694.mp4  in=1.0  t=13.33  dur=1.8  grade=pb
+   A001_08281805_C692.mp4  in=8.0  t=15.13  dur=1.6  grade=pb
+   A001_08281805_C691.mp4  in=18.0  t=16.73  dur=1.5  grade=cor
+   A001_08281806_C694.mp4  in=4.0  t=18.23  dur=1.49  grade=pb
+   A001_08281807_C697.mp4  in=9.6  t=19.72  dur=3.0  grade=cor
+   A001_08281818_C701.mp4  in=0.0  t=22.72  dur=1.9  grade=cor
+   A001_08281807_C697.mp4  in=14.0  t=24.62  dur=1.93  grade=cor
+   A001_08281818_C701.mp4  in=2.0  t=26.55  dur=1.6  grade=cor
+   A001_08281818_C701.mp4  in=3.6  t=28.15  dur=0.9  grade=cor
+   IMG_1512.mp4  in=0.0  t=30.3  dur=2.3  grade=pb
+   IMG_1512.mp4  in=2.3  t=32.6  dur=1.615  grade=pb
+   IMG_1512.mp4  in=6.5  t=34.215  dur=3.0  grade=pb2cor
+   A001_08281929_C729.mp4  in=0.0  t=37.215  dur=2.0  grade=cor
+   A001_08281934_C734.mp4  in=20.0  t=39.215  dur=1.7  grade=cor
+   A001_08281912_C713.mp4  in=0.6  t=40.915  dur=1.94  grade=cor
+   A001_08281913_C716.mp4  in=2.0  t=42.855  dur=5.6  grade=cor
+   A001_08281913_C716.mp4  in=8.0  t=48.455  dur=1.4  grade=cor
+   A001_08281934_C734.mp4  in=20.4  t=49.855  dur=1.7  grade=cor
+   A001_08281913_C715.mp4  in=0.0  t=51.555  dur=1.8  grade=cor
+   A001_08281913_C716.mp4  in=5.5  t=53.355  dur=2.32  grade=cor
+   A001_08281912_C713.mp4  in=4.0  t=55.675  dur=1.76  grade=cor
+   A001_08281937_C736.mp4  in=5.0  t=57.435  dur=1.2  grade=cor
+   A001_08281802_C689.mp4  in=2.0  t=58.635  dur=1.6  grade=cor
+
+## textos antigos
+    {'tipo': 'contador', 't': 15.66, 'dur': 4.11, 'de': 0, 'ate': 95, 'prefixo': '+', 'sufixo': '%', 'rotulo': 'na procura por procedimentos\nestéticos masculinos', 'nota': 'últimos 6 anos · fonte: SBCP', 'seta': True}
+    {'tipo': 'dinheiro', 't': 21.36, 'dur': 5.19, 'linhas': [{'rotulo': 'FATURAMENTO', 'valor': 45000, 'sinal': '', 't': 21.36, 'cor': 'branco'}, {'rotulo': 'CUSTO', 'valor': 3500, 'sinal': '– ', 't': 23.75, 'cor': 'cinza'}, {'rotulo': 'LÍQUIDO', 'valor': 41700, 'sinal': '+ ', 't': 25.029999999999998, 'cor': 'ouro', 'destaque': True}]}
+    {'tipo': 'cartao', 'texto': 'ECOSSISTEMA', 't': 29.05, 'dur': 0.72}
+    {'tipo': 'lp', 't': 42.855, 'dur': 5.6, 'src': 'pm01v4/lp_scroll.jpg', 'img_w': 1075, 'img_h': 9000, 'scroll_ate': 6200}
+    {'tipo': 'grande', 't': 55.575, 'dur': 1.86, 'linhas': ['o doutor', 'potência', 'da sua região']}

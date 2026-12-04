@@ -13,7 +13,7 @@ const env = !fs.existsSync(envFile) ? {} : Object.fromEntries(fs.readFileSync(en
 const TOKEN = process.env.CLICKUP_API_TOKEN || env.CLICKUP_API_TOKEN;
 const WS = '90132863446', API = 'https://api.clickup.com/api/v2';
 const LISTAS = { '901325858184': 'Calendário Editorial', '901325858587': 'Lince & Co. (Cliente 00)', '901325858360': 'Peças de Design' };
-const P = { Pamela: 284651027, Mateus: 118126212, Francisco: 158419961, Giovanna: 284462463 };
+const P = { Pamela: 284651027, Mateus: 118126212, Francisco: 158419961, Giovanna: 284462463, Admin: 266535331 };
 const CAMPO_CLIENTE = '35443fa6-1e27-466f-9a6b-a2d132237079';
 const falha = m => { console.error('ERRO: ' + String(m).split(TOKEN || '\u0000').join('***')); process.exit(1); };
 if (!TOKEN) falha('CLICKUP_API_TOKEN ausente (nem variável de ambiente, nem .env)');
@@ -61,6 +61,8 @@ const repassadoVictor = comentarios => comentarios.some(c => c.user === P.Franci
 function atribuir(t, tipo, comentarios, chegouRevisao) {
   const ids = new Set([...(t.watchers || []), ...(t.assignees || [])].map(x => x.id));
   const pam = ids.has(P.Pamela), mat = ids.has(P.Mateus) || comentarios.some(c => c.user === P.Mateus);
+  // Admin Lince & Co como responsável = Victor (decisão do Francisco, 2026-10-30); o comentário segue como reserva
+  if (!DESIGN.has(tipo) && (t.assignees || []).some(a => a.id === P.Admin)) return ['Victor', 'responsavel'];
   if (!DESIGN.has(tipo) && repassadoVictor(comentarios)) return ['Victor', 'repassado'];
   if (pam && !mat && !VIDEO.has(tipo)) return ['Pamela', 'watcher'];
   if (mat && !pam && !DESIGN.has(tipo)) return ['Mateus', ids.has(P.Mateus) ? 'watcher' : 'comentario'];

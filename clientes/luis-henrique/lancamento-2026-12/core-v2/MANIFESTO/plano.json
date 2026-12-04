@@ -1,0 +1,823 @@
+{
+ "nome": "Manifesto · Ecossistema",
+ "versao": 2,
+ "saida": "MANIFESTO-ecossistema-v1.mp4",
+ "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+ "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+ "planos": [
+  {
+   "arquivo": "A001_08281750_C673.mov",
+   "src": 1.2,
+   "ini": 0.0,
+   "fim": 2.4,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281752_C679.mov",
+   "src": 2.4,
+   "ini": 2.4,
+   "fim": 5.6,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281805_C692.mov",
+   "src": 30.5,
+   "ini": 5.6,
+   "fim": 8.4,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281752_C679.mov",
+   "src": 12.2,
+   "ini": 8.4,
+   "fim": 12.4,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "recorte": "auto"
+  },
+  {
+   "arquivo": "IMG_1464.MOV",
+   "src": 5.0,
+   "ini": 12.4,
+   "fim": 14.9,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "IMG_1457.MOV",
+   "src": 0.2,
+   "ini": 14.9,
+   "fim": 17.0,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "IMG_1461.MOV",
+   "src": 13.5,
+   "ini": 17.0,
+   "fim": 19.0,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281805_C691.mov",
+   "src": 8.5,
+   "ini": 19.0,
+   "fim": 21.6,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281806_C694.mov",
+   "src": 8.4,
+   "ini": 21.6,
+   "fim": 24.3,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281806_C693.mov",
+   "src": 1.0,
+   "ini": 24.3,
+   "fim": 25.9,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 25.9,
+   "fim": 26.4
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 3.0,
+   "ini": 26.4,
+   "fim": 29.4,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "vel": 2
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 4.5,
+   "ini": 29.4,
+   "fim": 32.4,
+   "grade": "pb",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "vel": 2
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 7.4,
+   "ini": 32.4,
+   "fim": 35.4,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281929_C729.mov",
+   "src": 2.6,
+   "ini": 35.4,
+   "fim": 38.2,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281931_C733.mov",
+   "src": 9.5,
+   "ini": 38.2,
+   "fim": 40.0,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281937_C736.mov",
+   "src": 0.3,
+   "ini": 40.0,
+   "fim": 43.7,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281937_C736.mov",
+   "src": 7.0,
+   "ini": 43.7,
+   "fim": 46.7,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "falas": [
+  {
+   "arquivo": "voz/m01.wav",
+   "ini": 1.6,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/m02.wav",
+   "ini": 8.6,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/m03.wav",
+   "ini": 19.2,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/m04.wav",
+   "ini": 26.5,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p07.wav",
+   "ini": 36.5,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p09.wav",
+   "ini": 40.0,
+   "db": 0
+  }
+ ],
+ "legendas": [
+  {
+   "ini": 1.6,
+   "fim": 2.33,
+   "txt": "O homem está cada vez"
+  },
+  {
+   "ini": 2.34,
+   "fim": 3.07,
+   "txt": "{procurando} mais"
+  },
+  {
+   "ini": 3.08,
+   "fim": 3.76,
+   "txt": "a sua {saúde}"
+  },
+  {
+   "ini": 3.78,
+   "fim": 5.26,
+   "txt": "a saúde {estética}"
+  },
+  {
+   "ini": 5.28,
+   "fim": 7.48,
+   "txt": "a saúde de uma"
+  },
+  {
+   "ini": 7.5,
+   "fim": 8.0,
+   "txt": "forma geral"
+  },
+  {
+   "ini": 8.6,
+   "fim": 9.9,
+   "txt": "Imagine ter um"
+  },
+  {
+   "ini": 9.92,
+   "fim": 11.16,
+   "txt": "{aumento} desse público"
+  },
+  {
+   "ini": 11.18,
+   "fim": 12.04,
+   "txt": "que você não tem"
+  },
+  {
+   "ini": 12.06,
+   "fim": 13.26,
+   "txt": "normalmente no"
+  },
+  {
+   "ini": 13.28,
+   "fim": 14.66,
+   "txt": "{consultório} e"
+  },
+  {
+   "ini": 14.68,
+   "fim": 15.78,
+   "txt": "além desse público"
+  },
+  {
+   "ini": 15.8,
+   "fim": 16.5,
+   "txt": "ter uma {esteira}"
+  },
+  {
+   "ini": 16.52,
+   "fim": 17.18,
+   "txt": "de {procedimentos}"
+  },
+  {
+   "ini": 17.2,
+   "fim": 18.6,
+   "txt": "pra realizar com eles"
+  },
+  {
+   "ini": 19.2,
+   "fim": 19.76,
+   "txt": "Então o paciente"
+  },
+  {
+   "ini": 19.78,
+   "fim": 21.04,
+   "txt": "{roda} aqui no seu"
+  },
+  {
+   "ini": 21.06,
+   "fim": 22.48,
+   "txt": "consultório"
+  },
+  {
+   "ini": 22.5,
+   "fim": 23.38,
+   "txt": "{emagrece}"
+  },
+  {
+   "ini": 23.4,
+   "fim": 24.46,
+   "txt": "faz a parte {hormonal}"
+  },
+  {
+   "ini": 24.48,
+   "fim": 25.6,
+   "txt": "faz um {procedimento}"
+  },
+  {
+   "ini": 26.5,
+   "fim": 27.5,
+   "txt": "Mas é criar um"
+  },
+  {
+   "ini": 27.52,
+   "fim": 29.14,
+   "txt": "{ecossistema} nesse"
+  },
+  {
+   "ini": 29.16,
+   "fim": 30.94,
+   "txt": "seu consultório"
+  },
+  {
+   "ini": 30.96,
+   "fim": 31.76,
+   "txt": "onde o paciente"
+  },
+  {
+   "ini": 31.78,
+   "fim": 33.2,
+   "txt": "{chega} por um procedimento"
+  },
+  {
+   "ini": 33.98,
+   "fim": 35.26,
+   "txt": "causa uma {fidelização}"
+  },
+  {
+   "ini": 35.28,
+   "fim": 36.3,
+   "txt": "ele traz {recorrência}"
+  },
+  {
+   "ini": 36.5,
+   "fim": 37.56,
+   "txt": "Então, são {procedimentos}"
+  },
+  {
+   "ini": 37.58,
+   "fim": 38.8,
+   "txt": "que vão {transformar}"
+  },
+  {
+   "ini": 38.82,
+   "fim": 39.8,
+   "txt": "o seu consultório"
+  },
+  {
+   "ini": 40.11,
+   "fim": 41.3,
+   "txt": "Pra poder fazer você"
+  },
+  {
+   "ini": 41.31,
+   "fim": 42.45,
+   "txt": "se tornar o doutor"
+  },
+  {
+   "ini": 42.47,
+   "fim": 43.6,
+   "txt": "{potência} da sua região"
+  },
+  {
+   "ini": 43.73,
+   "fim": 44.67,
+   "txt": "É como eu sou {conhecido}"
+  },
+  {
+   "ini": 44.69,
+   "fim": 45.67,
+   "txt": "lá na região"
+  },
+  {
+   "ini": 45.69,
+   "fim": 46.4,
+   "txt": "o doutor {potência}"
+  }
+ ],
+ "textos": {
+  "total": 50.7,
+  "lockups": [
+   {
+    "ini": 1.9,
+    "fim": 5.6,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "O homem está",
+        1.68
+       ],
+       [
+        "cada vez",
+        2.08
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "procurando",
+      "t": 2.34,
+      "tamanho": 176,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "mais a sua saúde",
+        2.76
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 8.7,
+    "fim": 12.4,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "Imagine ter",
+        8.62
+       ],
+       [
+        "um aumento",
+        9.92
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "desse público",
+      "t": 10.54,
+      "tamanho": 150,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "que você não tem",
+        11.18
+       ],
+       [
+        "normalmente",
+        12.06
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 14.95,
+    "fim": 19.0,
+    "x": 80,
+    "y": 700,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "além desse público",
+        14.98
+       ],
+       [
+        "ter uma",
+        15.8
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "esteira",
+      "t": 16.04,
+      "tamanho": 200,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "de procedimentos",
+        16.52
+       ],
+       [
+        "pra realizar com eles",
+        17.2
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 22.45,
+    "fim": 25.9,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "emagrece",
+        22.5
+       ],
+       [
+        "· hormonal",
+        23.9
+       ],
+       [
+        "· procedimento",
+        25.06
+       ]
+      ],
+      "css": "font-size:64px"
+     }
+    ]
+   },
+   {
+    "ini": 26.6,
+    "fim": 32.4,
+    "x": 80,
+    "y": 760,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "é criar um",
+        26.72
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "ecossistema",
+      "t": 27.52,
+      "tamanho": 160,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "nesse seu consultório",
+        28.48
+       ]
+      ],
+      "css": "margin-top:4px"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "onde o paciente chega",
+        30.96
+       ],
+       [
+        "por um procedimento",
+        32.1
+       ]
+      ],
+      "css": "margin-top:24px"
+     }
+    ]
+   },
+   {
+    "ini": 32.5,
+    "fim": 36.4,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "causa uma",
+        33.98
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "fidelização",
+      "t": 34.66,
+      "tamanho": 130,
+      "cor": "#FFFFFF"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "ele traz",
+        35.28
+       ],
+       [
+        "recorrência",
+        35.66
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 40.05,
+    "fim": 43.68,
+    "x": 80,
+    "y": 700,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "pra poder fazer você",
+        40.11
+       ],
+       [
+        "se tornar",
+        41.309999999999995
+       ]
+      ]
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "o doutor",
+        41.97
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "potência",
+      "t": 42.47,
+      "tamanho": 230,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "da sua região",
+        43.01
+       ]
+      ],
+      "alinhar": "direita",
+      "css": "width:660px;margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 43.69,
+    "fim": 46.7,
+    "x": 80,
+    "y": 960,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "É como",
+        43.73
+       ],
+       [
+        "eu sou",
+        43.93
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "conhecido",
+      "t": 44.07,
+      "tamanho": 150
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "lá na região,",
+        44.69
+       ],
+       [
+        "o doutor",
+        45.69
+       ],
+       [
+        "potência",
+        45.91
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   }
+  ],
+  "atras": [
+   {
+    "ini": 8.4,
+    "fim": 12.4,
+    "texto": "PÚBLICO",
+    "tamanho": 150,
+    "cor": "#DDB15B",
+    "y": 330,
+    "atraso": 2.4
+   }
+  ],
+  "cartela": {
+   "ini": 46.7,
+   "fim": 50.7
+  }
+ },
+ "cartela": {
+  "ini": 46.7,
+  "fim": 50.7
+ },
+ "ambiente": [
+  {
+   "arquivo": "A001_08281750_C673.mov",
+   "stream": 1,
+   "src": 1.2,
+   "ini": 0.0,
+   "fim": 2.4,
+   "db": -22
+  }
+ ],
+ "trilha": {
+  "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-587.mp3",
+  "bater_em": 32.4,
+  "db": -9,
+  "duck_db": -9,
+  "silencio": [
+   [
+    25.9,
+    26.4
+   ]
+  ],
+  "fade_out": 1.5
+ },
+ "sfx": [
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+   "fim_em": 32.4,
+   "db": -12
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+   "bater_em": 32.4,
+   "db": -6
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+   "t": 26.4,
+   "db": -9,
+   "dur": 1.8
+  }
+ ]
+}

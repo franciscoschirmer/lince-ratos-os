@@ -1,0 +1,143 @@
+{
+  "fonte": "F7\\voz\\t1.wav",
+  "duracao": 2.72,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 2.26,
+      "texto": "Aumento pendente pode gerar de 10 a 20 mil.",
+      "prob_sem_fala": 0.071,
+      "logprob_medio": -0.124,
+      "palavras": [
+        {
+          "palavra": "Aumento",
+          "inicio": 0.0,
+          "fim": 0.44,
+          "probabilidade": 0.912
+        },
+        {
+          "palavra": "pendente",
+          "inicio": 0.44,
+          "fim": 0.66,
+          "probabilidade": 0.601
+        },
+        {
+          "palavra": "pode",
+          "inicio": 0.66,
+          "fim": 0.8,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "gerar",
+          "inicio": 0.8,
+          "fim": 1.04,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "de",
+          "inicio": 1.04,
+          "fim": 1.12,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "10",
+          "inicio": 1.12,
+          "fim": 1.44,
+          "probabilidade": 0.972
+        },
+        {
+          "palavra": "a",
+          "inicio": 1.44,
+          "fim": 1.72,
+          "probabilidade": 0.955
+        },
+        {
+          "palavra": "20",
+          "inicio": 1.72,
+          "fim": 1.96,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "mil.",
+          "inicio": 1.96,
+          "fim": 2.26,
+          "probabilidade": 0.999
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Aumento",
+      "inicio": 0.0,
+      "fim": 0.44,
+      "probabilidade": 0.912
+    },
+    {
+      "palavra": "pendente",
+      "inicio": 0.44,
+      "fim": 0.66,
+      "probabilidade": 0.601
+    },
+    {
+      "palavra": "pode",
+      "inicio": 0.66,
+      "fim": 0.8,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "gerar",
+      "inicio": 0.8,
+      "fim": 1.04,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "de",
+      "inicio": 1.04,
+      "fim": 1.12,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "10",
+      "inicio": 1.12,
+      "fim": 1.44,
+      "probabilidade": 0.972
+    },
+    {
+      "palavra": "a",
+      "inicio": 1.44,
+      "fim": 1.72,
+      "probabilidade": 0.955
+    },
+    {
+      "palavra": "20",
+      "inicio": 1.72,
+      "fim": 1.96,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "mil.",
+      "inicio": 1.96,
+      "fim": 2.26,
+      "probabilidade": 0.999
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.96,
+      "texto": "Aumento pendente pode gerar de 10 a 20"
+    },
+    {
+      "inicio": 1.96,
+      "fim": 2.26,
+      "texto": "mil."
+    }
+  ]
+}

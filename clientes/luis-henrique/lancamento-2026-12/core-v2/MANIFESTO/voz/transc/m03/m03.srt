@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:01,860
+Então o paciente roda aqui no seu
+
+2
+00:00:01,860 --> 00:00:04,700
+consultório, emagrece, faz a parte
+
+3
+00:00:04,700 --> 00:00:06,300
+hormonal, faz um procedimento.

@@ -1,0 +1,242 @@
+{
+  "fonte": "NUMEROS\\voz\\n3.wav",
+  "duracao": 4.84,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 1.28,
+      "texto": "E esse aqui, quarta-feira também.",
+      "prob_sem_fala": 0.052,
+      "logprob_medio": -0.18,
+      "palavras": [
+        {
+          "palavra": "E",
+          "inicio": 0.0,
+          "fim": 0.26,
+          "probabilidade": 0.621
+        },
+        {
+          "palavra": "esse",
+          "inicio": 0.26,
+          "fim": 0.42,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "aqui,",
+          "inicio": 0.42,
+          "fim": 0.56,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "quarta",
+          "inicio": 0.58,
+          "fim": 0.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "-feira",
+          "inicio": 0.84,
+          "fim": 1.1,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "também.",
+          "inicio": 1.1,
+          "fim": 1.28,
+          "probabilidade": 0.947
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 1.44,
+      "fim": 4.82,
+      "texto": "Um aumento peniano junto com asectomia sem agulha no costo.",
+      "prob_sem_fala": 0.052,
+      "logprob_medio": -0.18,
+      "palavras": [
+        {
+          "palavra": "Um",
+          "inicio": 1.44,
+          "fim": 1.82,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 1.82,
+          "fim": 2.1,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "peniano",
+          "inicio": 2.1,
+          "fim": 2.52,
+          "probabilidade": 0.959
+        },
+        {
+          "palavra": "junto",
+          "inicio": 2.52,
+          "fim": 2.84,
+          "probabilidade": 0.873
+        },
+        {
+          "palavra": "com",
+          "inicio": 2.84,
+          "fim": 3.12,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "asectomia",
+          "inicio": 3.12,
+          "fim": 3.86,
+          "probabilidade": 0.82
+        },
+        {
+          "palavra": "sem",
+          "inicio": 3.86,
+          "fim": 4.04,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "agulha",
+          "inicio": 4.04,
+          "fim": 4.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "no",
+          "inicio": 4.42,
+          "fim": 4.5,
+          "probabilidade": 0.948
+        },
+        {
+          "palavra": "costo.",
+          "inicio": 4.5,
+          "fim": 4.82,
+          "probabilidade": 0.62
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "E",
+      "inicio": 0.0,
+      "fim": 0.26,
+      "probabilidade": 0.621
+    },
+    {
+      "palavra": "esse",
+      "inicio": 0.26,
+      "fim": 0.42,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "aqui,",
+      "inicio": 0.42,
+      "fim": 0.56,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "quarta",
+      "inicio": 0.58,
+      "fim": 0.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "-feira",
+      "inicio": 0.84,
+      "fim": 1.1,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "também.",
+      "inicio": 1.1,
+      "fim": 1.28,
+      "probabilidade": 0.947
+    },
+    {
+      "palavra": "Um",
+      "inicio": 1.44,
+      "fim": 1.82,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 1.82,
+      "fim": 2.1,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "peniano",
+      "inicio": 2.1,
+      "fim": 2.52,
+      "probabilidade": 0.959
+    },
+    {
+      "palavra": "junto",
+      "inicio": 2.52,
+      "fim": 2.84,
+      "probabilidade": 0.873
+    },
+    {
+      "palavra": "com",
+      "inicio": 2.84,
+      "fim": 3.12,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "asectomia",
+      "inicio": 3.12,
+      "fim": 3.86,
+      "probabilidade": 0.82
+    },
+    {
+      "palavra": "sem",
+      "inicio": 3.86,
+      "fim": 4.04,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "agulha",
+      "inicio": 4.04,
+      "fim": 4.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "no",
+      "inicio": 4.42,
+      "fim": 4.5,
+      "probabilidade": 0.948
+    },
+    {
+      "palavra": "costo.",
+      "inicio": 4.5,
+      "fim": 4.82,
+      "probabilidade": 0.62
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.28,
+      "texto": "E esse aqui, quarta -feira também."
+    },
+    {
+      "inicio": 1.44,
+      "fim": 4.04,
+      "texto": "Um aumento peniano junto com asectomia sem"
+    },
+    {
+      "inicio": 4.04,
+      "fim": 4.82,
+      "texto": "agulha no costo."
+    }
+  ]
+}

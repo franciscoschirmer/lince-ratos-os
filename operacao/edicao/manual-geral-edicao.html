@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Manual Geral de Edição · Lince & Co</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  :root { --tinta:#1F1712; --esp:#2E211A; --creme:#F5EFE3; --card:#EDE4D3; --bronze:#9A7F55; --bordo:#620D11; --cinza:#6E655C; --linha:#D6CBB6; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, sans-serif; color: var(--tinta); font-size: 10.2pt; line-height: 1.5; margin: 0; background: #fff; }
+  h1,h2,h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; color: var(--esp); line-height: 1.15; }
+  h2 { font-size: 22pt; margin: 0 0 4mm; padding-top: 2mm; border-top: 1px solid var(--linha); }
+  h3 { font-size: 14pt; margin: 5mm 0 2mm; }
+  .sec { page-break-before: always; }
+  .num { color: var(--bronze); margin-right: 3mm; }
+  p { margin: 0 0 2.5mm; }
+  ul { margin: 0 0 3mm; padding-left: 5mm; }
+  li { margin-bottom: 1.2mm; }
+  b { font-weight: 600; }
+  .capa { height: 255mm; background: var(--esp); color: var(--creme); padding: 30mm 22mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .capa h1 { color: var(--creme); font-size: 44pt; margin: 0; font-weight: 400; }
+  .capa .selo { font-family: 'Cormorant Garamond', serif; letter-spacing: .35em; font-size: 12pt; color: #D6C294; }
+  .capa .sub { font-size: 12pt; color: #D6CBB6; max-width: 120mm; margin-top: 8mm; }
+  .capa .meta { font-size: 9pt; color: #988E84; }
+  .regra { background: var(--card); border-left: 3px solid var(--bordo); padding: 3mm 4mm; margin: 3mm 0 4mm; }
+  .regra b { color: var(--bordo); }
+  .nao { background: #F7EDEC; border-left: 3px solid var(--bordo); padding: 3mm 4mm; margin: 3mm 0; }
+  .dado { font-size: 8.6pt; color: var(--cinza); }
+  .figs { display: flex; gap: 3mm; margin: 3mm 0 4mm; flex-wrap: wrap; }
+  .fig { width: 31mm; }
+  .fig img { width: 31mm; height: 55mm; object-fit: cover; display: block; border: 1px solid var(--linha); }
+  .fig span { display: block; font-size: 7.6pt; color: var(--cinza); line-height: 1.3; margin-top: 1mm; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9pt; }
+  th, td { text-align: left; vertical-align: top; padding: 1.6mm 2mm; border-bottom: 1px solid var(--linha); }
+  th { font-weight: 600; background: var(--card); }
+  .linha-tempo { display: flex; margin: 3mm 0 4mm; font-size: 8.4pt; }
+  .linha-tempo div { flex: 1; padding: 2.5mm; border: 1px solid var(--linha); margin-right: -1px; }
+  .linha-tempo div b { display: block; color: var(--bordo); font-size: 9pt; }
+  .check { list-style: none; padding-left: 0; }
+  .check { font-size: 9.2pt; line-height: 1.4; }
+  .check li { padding-left: 7mm; position: relative; margin-bottom: 1.1mm; }
+  .grupo { margin-top: 3mm !important; }
+  .check li:before { content: ""; position: absolute; left: 0; top: 1mm; width: 3.4mm; height: 3.4mm; border: 1.2px solid var(--esp); }
+  .tag { font-size: 7.5pt; font-weight: 600; color: #fff; background: var(--bordo); padding: .3mm 1.5mm; margin-right: 1.5mm; letter-spacing: .03em; }
+  .tag.s { background: var(--bronze); }
+  .grupo { font-family: 'Cormorant Garamond', serif; font-size: 13pt; margin: 4mm 0 1.5mm; color: var(--esp); }
+  .duas { display: flex; gap: 6mm; } .duas > div { flex: 1; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="selo">LINCE &amp; CO</div>
+  <div>
+    <h1>Manual Geral<br>de Edição</h1>
+    <div class="sub">Como a casa edita Reels: headline, inserções, legenda, textos, ritmo e fechamento. Vale pra todo cliente. O que muda de cliente pra cliente (fonte, cor, LUT, trilha) está no manual por cliente.</div>
+  </div>
+  <div class="meta">Versão 1 · 04/12/2026 · Coordenação de projetos<br>
+  Base: 30 vídeos aprovados e postados de 11 clientes (medidos quadro a quadro e cruzados com a fala), o Manual de Edição por cliente, o Checklist de Edição Viciante e os pedidos de ajuste das revisões no ClickUp.</div>
+</div>
+
+<!-- 0 -->
+<div class="sec">
+<h2><span class="num">00</span>Como usar este manual</h2>
+<p>Cada vídeo tem três fontes de orientação. Quando elas discordam, vale a mais específica.</p>
+<table>
+<tr><th style="width:28%">Camada</th><th>O que diz</th><th style="width:26%">Onde está</th></tr>
+<tr><td><b>1. Briefing do vídeo</b></td><td>Roteiro, minutagem, take obrigatório, headline definida, dado a provar, inserção pedida. Manda sobre tudo.</td><td>Descrição da tarefa no ClickUp</td></tr>
+<tr><td><b>2. Manual do cliente</b></td><td>Fontes, tamanhos, cor da marca, LUT, ruído, vinheta, trilha, transição, logo, finalização, projeto Premiere de referência.</td><td>Manual de Edição (Google Docs) e pasta de projetos Premiere</td></tr>
+<tr><td><b>3. Este manual</b></td><td>O jeito Lince de editar: estrutura, headline, inserções, legenda, textos, ritmo, som, fechamento, checklist.</td><td>Aqui</td></tr>
+</table>
+<p>Antes de abrir o projeto: leia o briefing inteiro, assista ao bruto inteiro e abra dois ou três vídeos já postados do cliente no Instagram dele. O vídeo novo precisa parecer da mesma série.</p>
+
+<h3>O que é a edição Lince, em uma frase</h3>
+<div class="regra">Um médico falando com clareza, e a tela <b>mostrando aquilo que ele está dizendo</b>, no segundo em que ele diz. Elegante, legível, sem enfeite.</div>
+<ul>
+<li><b>Conteúdo construído, não fala legendada.</b> Se o vídeo parece só cortado e legendado, ele não está pronto.</li>
+<li><b>Credibilidade antes de viralidade.</b> O cliente é médico ou marca premium. Retenção sim, cara de "edição de internet" não.</li>
+<li><b>Cada elemento tem função.</b> Inserção prova, explica ou mostra. Texto destaca. Som marca movimento. O que não tem função sai.</li>
+<li><b>Mesmos princípios, expressão de cada cliente.</b> A estrutura é a mesma pra todos. Fonte, cor e trilha são do cliente.</li>
+</ul>
+</div>
+
+<!-- 1 -->
+<div class="sec">
+<h2><span class="num">01</span>Anatomia de um Reels da casa</h2>
+<p>É assim que a maior parte dos vídeos aprovados está montada (talking head e caixinha de perguntas, que são a maioria da produção):</p>
+<div class="linha-tempo">
+  <div><b>0 s · Abertura</b>Tela dividida desde o primeiro quadro: inserção que mostra o tema + pessoa falando. Headline sobre a divisa.</div>
+  <div><b>2 a 6 s · Headline sai</b>Headline sai junto com a primeira inserção. A legenda entra. Primeira troca visual já aconteceu.</div>
+  <div><b>Corpo</b>Talking head com zoom alternado a cada 2 a 5 s. Inserção toda vez que a fala cita algo que dá pra mostrar. 1 a 4 textos dinâmicos nas frases de impacto.</div>
+  <div><b>Final</b>Termina na última fala (corte seco ou fade). Cartão de logo só pros clientes que têm finalização.</div>
+</div>
+<div class="figs">
+  <div class="fig"><img src="img/headline-tarja-gabi.jpg"><span>0 s: inserção literal (arroz e feijão) em cima, headline na divisa, médica embaixo.</span></div>
+  <div class="fig"><img src="img/insercao-literal-karinna.jpg"><span>Corpo: "ferida que não cicatriza" e a ferida aparece. Legenda sobe pra divisa.</span></div>
+  <div class="fig"><img src="img/dinamico-karinna.jpg"><span>Texto dinâmico: palavra-chave gigante no lugar da legenda.</span></div>
+  <div class="fig"><img src="img/telacheia-prova-lh.jpg"><span>Prova em tela cheia: o laudo que ele está citando.</span></div>
+</div>
+<p class="dado">Medido nos 30 vídeos: 14 de 25 vídeos falados abrem com tela dividida já no primeiro quadro. Em todos os talking heads há troca visual (corte, zoom ou inserção) em 2 a 8 s.</p>
+</div>
+
+<!-- 2 -->
+<div class="sec">
+<h2><span class="num">02</span>Headline</h2>
+<p>A headline é a pergunta ou a promessa do vídeo escrita na tela. É o que faz a pessoa parar o scroll. Ela vem pronta no briefing; se não vier, sai da primeira frase forte do roteiro ou da pergunta da caixinha.</p>
+<div class="regra"><b>Regra:</b> a headline está na tela <b>no primeiro quadro</b>, fica de 3 a 6 s, ocupa de 60 a 90% da largura e se lê sem esforço no celular.</div>
+<h3>Como ela é</h3>
+<ul>
+<li><b>Posição:</b> sobre a linha da divisa da tela dividida (o padrão) ou na metade de cima quando não tem divisa. Nunca embaixo, onde ficam os botões do Instagram e a legenda do post.</li>
+<li><b>Texto:</b> pergunta de dúvida, medo ou desejo do paciente, na linguagem do paciente. "Arroz e feijão são os melhores alimentos?", "Posso adiar a cirurgia de próstata?". Não é título de aula.</li>
+<li><b>Escrita:</b> frase normal, com maiúscula no começo e acento certo. Não é caixa alta inteira (nenhum dos 30 vídeos usa).</li>
+<li><b>Dois estilos da casa</b>, e o manual do cliente diz qual usar:
+  <ul>
+  <li><b>Tarja:</b> 1 ou 2 linhas em caixas na cor da marca (texto branco), às vezes alternando com uma caixa clara. Gabi, Luis Henrique, Átria, Urocenter (vídeos de equipe).</li>
+  <li><b>Tipográfica:</b> só texto branco, sem caixa, misturando fonte fina e fonte de destaque (serifa itálica ou negrito) na palavra principal. Urocenter Novembro Azul, Cristiano, Átria, Otorrinos.</li>
+  </ul></li>
+<li><b>Tamanho:</b> grande. "Tá muito minúscula" é o ajuste mais repetido nas revisões. Se precisar apertar os olhos, está pequena.</li>
+<li><b>Legenda some</b> enquanto a headline está na tela. As duas juntas é informação demais.</li>
+<li><b>A headline bate com a fala.</b> Se a pessoa diz 8%, a headline não diz 10 kg.</li>
+</ul>
+<div class="figs">
+  <div class="fig"><img src="img/headline-tarja-gabi.jpg"><span>Tarja em duas cores da marca.</span></div>
+  <div class="fig"><img src="img/headline-lh.jpg"><span>Tarja em duas linhas, inserção em cima.</span></div>
+  <div class="fig"><img src="img/headline-atria.jpg"><span>Tarja sobre a divisa, inserção 3D literal.</span></div>
+  <div class="fig"><img src="img/headline-duas-fontes-uro.jpg"><span>Tipográfica: fina + serifa itálica na palavra-chave.</span></div>
+</div>
+<p><b>Sem headline gráfica</b> só quando o manual do cliente diz (Maysa: o gancho é a primeira frase falada; caixinha da Cristiano: o adesivo da pergunta faz o papel).</p>
+</div>
+
+<!-- 3 -->
+<div class="sec">
+<h2><span class="num">03</span>Inserções</h2>
+<p>Inserção é tudo que entra no lugar ou ao lado da pessoa: vídeo, foto, print, animação, material do cliente. É o ponto que mais separa um vídeo aprovado de um reprovado.</p>
+<div class="regra"><b>Regra de ouro:</b> a inserção mostra <b>o que está sendo dito naquele segundo</b>. Falou "ferida no lábio", aparece a ferida no lábio. Falou "servi no Exército", aparece a foto dele fardado. Falou "tem estudos", aparece o estudo.</div>
+
+<h3>Literal, ilustrativa, abstrata</h3>
+<table>
+<tr><th style="width:20%">Tipo</th><th>O que é</th><th style="width:26%">Nos vídeos aprovados</th></tr>
+<tr><td><b>Literal</b></td><td>Mostra exatamente a coisa, pessoa ou lugar citado. Ex.: "Kate Hudson" e a Kate aparece; "LH de 50" e o laudo aparece.</td><td>32 de 60 inserções. É a primeira escolha.</td></tr>
+<tr><td><b>Ilustrativa</b></td><td>Mostra o conceito de forma concreta quando não há o objeto. Ex.: "priorizar proteína" e entra um prato com carne; "quebra de gordura" e entra uma fita métrica.</td><td>26 de 60. Vale quando a literal não existe.</td></tr>
+<tr><td><b>Abstrata</b></td><td>Imagem de clima, sem relação direta com a fala (molécula girando, pessoa genérica sorrindo).</td><td>2 de 60. Praticamente não existe na casa. Evitar.</td></tr>
+</table>
+
+<h3>De onde vem a imagem, em ordem de preferência</h3>
+<ol>
+<li><b>Material do próprio cliente:</b> takes do consultório, da equipe, procedimentos, fotos antigas, exames, laudos, a pasta do Drive dele. Sempre olhar o Drive antes de ir pro banco.</li>
+<li><b>Prova real:</b> estudo científico, notícia, foto da pessoa citada, lugar citado, documento.</li>
+<li><b>Anatomia e procedimento em 3D:</b> órgão, cateter, agulha, cirurgia. Muito usado em médico (Átria, Urocenter).</li>
+<li><b>Banco de vídeo</b> (Envato, Pinterest): pra ilustrativa. Escolher o que não tem cara de banco.</li>
+<li><b>Imagem de IA:</b> quando não existe a imagem certa (ex.: implante dentário específico). Só se ficar bonita e correta; imagem tecnicamente errada é pior que nenhuma.</li>
+</ol>
+<div class="figs">
+  <div class="fig"><img src="img/insercao-cliente-uro.jpg"><span>Material do cliente: "servi um ano no Exército".</span></div>
+  <div class="fig"><img src="img/insercao-estudo-cristiano.jpg"><span>Colagem: estudo ao fundo, médico recortado na frente ("tem estudos").</span></div>
+  <div class="fig"><img src="img/insercao-3d-atria.jpg"><span>3D literal: "obstrução da uretra".</span></div>
+  <div class="fig"><img src="img/telacheia-noticia-maysa.jpg"><span>Pessoa citada em tela cheia.</span></div>
+</div>
+</div>
+
+<div class="sec">
+<h3 style="margin-top:0">Formato: tela dividida ou tela cheia</h3>
+<table>
+<tr><th style="width:22%">Formato</th><th>Quando usar</th></tr>
+<tr><td><b>Tela dividida</b> (padrão)</td><td>A inserção ocupa a metade de cima e a pessoa fica embaixo. É o formato de 7 em cada 10 inserções. Mantém o rosto na tela e a conexão com quem fala. A legenda sobe pra linha da divisa. A inserção embaixo aparece em alguns clientes (Luis Henrique, Urocenter): siga o manual do cliente.</td></tr>
+<tr><td><b>Tela cheia</b></td><td>Prova que precisa ser lida ou vista inteira (laudo, exame, print, foto da pessoa citada) e pancadas curtas de impacto (1,5 a 4 s), quase sempre com a palavra-chave grande por cima.</td></tr>
+<tr><td><b>Colagem / recorte</b></td><td>Print de estudo ou notícia ao fundo com o médico recortado na frente. Também pode ser o fundo removido e a inserção atrás dele (vídeos da Vic, com fundo claro).</td></tr>
+</table>
+
+<h3>Quantas e quando</h3>
+<ul>
+<li><b>Todo vídeo falado tem inserção.</b> "O vídeo não tem nenhuma inserção de tela dividida, todos precisam ter" é ajuste recorrente.</li>
+<li><b>Piso:</b> a abertura + toda vez que a fala cita algo que dá pra mostrar (sintoma, órgão, alimento, exame, lugar, pessoa, número, estudo). Na prática, de 3 a 6 por minuto num talking head.</li>
+<li><b>Duração:</b> 1,5 a 5 s cada. Entra na palavra e sai quando a ideia acaba.</li>
+<li><b>Onde concentrar:</b> abertura, listas de sintomas ou passos, momento de prova. Mas não deixar a segunda metade inteira sem nada: nos aprovados, o vídeo costuma esvaziar depois da metade, e esse é o ponto a melhorar.</li>
+<li><b>Mais é melhor só se tiver função.</b> Não usar tudo que tem no Drive; escolher o que sustenta a fala.</li>
+</ul>
+
+<h3>Escolha da imagem</h3>
+<ul>
+<li>Sóbria e bonita, na mesma temperatura de cor do vídeo. Nada de sangue, imagem agressiva, cor berrante dominando ou mão feia em primeiro plano.</li>
+<li>Correta. Se a fala é sobre injeção, não aparece comprimido. Se é sobre implante, não aparece faceta.</li>
+<li>Sem marca d'água, sem legenda de outro idioma queimada, sem logo de concorrente.</li>
+<li>Não repetir sempre os mesmos takes no mesmo cliente.</li>
+<li>Preto e branco só com motivo (lembrança, flashback).</li>
+</ul>
+
+<div class="nao"><b>Quando NÃO inserir:</b> quando a pessoa está mostrando algo na tela (computador, exame, objeto), o que ela mostra é a imagem. Quando o roteiro ou a minutagem define outra ordem (ex.: primeiro ela fala, depois entra a cirurgia). Quando a inserção quebra o ambiente (vídeo que começa no hospital não pula pra um take sentado no consultório). Quando já tem texto dinâmico pesado no mesmo momento: inserção + texto + legenda é poluição.</div>
+</div>
+
+<!-- 4 -->
+<div class="sec">
+<h2><span class="num">04</span>Legenda</h2>
+<div class="regra"><b>Regra:</b> legenda branca, sem fundo, de 1 a 3 palavras por vez, no meio da tela, escrita exatamente como a pessoa fala e sem erro.</div>
+<ul>
+<li><b>Posição:</b> entre a altura do peito e o centro (cerca de 50 a 63% da altura). Na tela dividida, sobe pra linha da divisa. Nunca em cima da boca, nunca na faixa de baixo dos botões do Instagram.</li>
+<li><b>Blocos curtos:</b> 1 a 3 palavras, bloco inteiro de uma vez. Alguns clientes usam 1 palavra em caixinha escura (Átria, Cristiano) ou karaokê palavra a palavra (Maysa): manual do cliente.</li>
+<li><b>Fonte, tamanho e espaçamento:</b> os do manual do cliente. Caixa alta só onde o manual do cliente manda.</li>
+<li><b>Maiúscula no começo de toda frase.</b> Ajuste repetido nas revisões.</li>
+<li><b>Ortografia e termos técnicos certos.</b> Conferir nome de doença, procedimento, remédio e nome próprio (crioablação, radioembolização, ítrio, Gabriela). Transcrição automática erra termo médico quase sempre: revisar palavra por palavra.</li>
+<li><b>Bate com o áudio.</b> Legenda que não corresponde à fala ou ao trecho cortado volta.</li>
+<li><b>Contraste:</b> em fundo claro, sombra suave; nunca tarja, pílula ou palavra acendendo em cor.</li>
+</ul>
+<div class="figs">
+  <div class="fig"><img src="img/insercao-literal-karinna.jpg"><span>Na tela dividida, a legenda fica na divisa.</span></div>
+  <div class="fig"><img src="img/legenda-maysa.jpg"><span>Maysa: karaokê + assinatura com CRM (regra dela).</span></div>
+  <div class="fig"><img src="img/caixinha-cristiano.jpg"><span>Cristiano: 1 palavra em caixinha + adesivo da caixinha fixo.</span></div>
+</div>
+
+<h2 style="margin-top:6mm"><span class="num">05</span>Textos dinâmicos</h2>
+<p>Texto dinâmico é a palavra ou frase grande, fora da legenda, que marca o momento mais importante.</p>
+<ul>
+<li><b>Quantos:</b> de 1 a 4 por vídeo. Nas frases de impacto, números, viradas, nomes de procedimento. Não em todo bloco.</li>
+<li><b>Como:</b> a palavra-chave gigante na fonte de destaque do cliente (serifa itálica ou negrito), entrando no lugar da legenda, às vezes com o resto da frase pequeno em cima ("mas eu não vou olhar só para a cor / <i>deles</i>"). Variações aprovadas: palavra translúcida grande ao fundo, duas palavras uma de cada lado da pessoa ("cirurgia" / "ablação térmica"), número grande ("40 KILOS").</li>
+<li><b>Com efeito sonoro</b> de entrada (click ou whoosh), discreto.</li>
+<li>Elegante: o texto dinâmico não pode deixar o vídeo com cara de template.</li>
+</ul>
+</div>
+
+<!-- 6 -->
+<div class="sec">
+<h2><span class="num">06</span>Ritmo e cortes</h2>
+<div class="regra"><b>Regra:</b> nunca mais de 3 s na mesma imagem sem alguma mudança e nunca mais de 5 s sem um estímulo novo. A mudança pode ser corte, zoom, inserção, texto ou som.</div>
+<ul>
+<li><b>Limpar a fala:</b> tirar silêncio, "é...", respiração, repetição, frase que a pessoa errou e corrigiu (fica só a versão certa), "oi, gente" sem função.</li>
+<li><b>Zoom alternado:</b> o recurso que segura o talking head. Alterna plano aberto e plano fechado a cada corte (ex.: 1.00, 1.10, 1.00, aproximação lenta, 1.00). Não passar de cerca de 1.2: a pessoa sai do quadro e a imagem perde definição.</li>
+<li><b>Primeiros 3 s:</b> já tem que acontecer uma transformação visual (headline + inserção + primeira troca).</li>
+<li><b>Dinamismo não é frenesi.</b> Alternar trechos rápidos com pausas que têm intenção. Corte sempre em fronteira de frase.</li>
+<li><b>Continuidade:</b> manter o ambiente e a ordem do roteiro. Corte de extração tem que fazer sentido sozinho: começo, desenvolvimento e conclusão.</li>
+</ul>
+
+<h2 style="margin-top:6mm"><span class="num">07</span>Som</h2>
+<ul>
+<li><b>Voz primeiro:</b> limpa, sem eco, nivelada. "Voz muito ecoada" volta.</li>
+<li><b>Trilha</b> do tom do vídeo, bem abaixo da voz (cerca de 19 dB), com ducking. Onde vem a trilha (banco ou música em alta) está no manual do cliente.</li>
+<li><b>Efeitos sonoros com função:</b> click na palavra que aparece, whoosh na entrada de inserção, riser antes da revelação, impact na virada principal, zoom sonoro na aproximação. Sem efeito o vídeo "parece que só legendou e cortou"; com efeito em todo corte, vira ruído.</li>
+<li>Fechamento da música intencional, com fade-out quando precisa.</li>
+</ul>
+
+<h2 style="margin-top:6mm"><span class="num">08</span>Cor e acabamento</h2>
+<ul>
+<li>Cada cliente tem sua receita (LUT, ruído, vinheta, temperatura) no manual do cliente e na camada de ajuste do projeto Premiere. Copiar do projeto, não reinventar.</li>
+<li>Em médico, puxar pro quente para tirar o ar de hospital. Pele natural, nada saturado demais.</li>
+<li>Cor de marca (tarja, destaque) exatamente a do manual do cliente. Cor errada volta ("esse tom de vermelho não usamos mais, é bordô").</li>
+<li>Logo fixa no canto só nos clientes que usam (Átria, Karinna, Urocenter em campanha).</li>
+</ul>
+</div>
+
+<!-- 9 -->
+<div class="sec">
+<h2><span class="num">09</span>Fechamento</h2>
+<ul>
+<li><b>Padrão:</b> o vídeo termina na última fala, com corte seco ou fade pro preto. 26 dos 30 vídeos aprovados terminam sem cartão.</li>
+<li><b>CTA é falado</b>, não vira cartão ("me conta nos comentários", "agende pelo link da bio").</li>
+<li><b>Cartão de finalização com logo</b> (1,5 a 5 s) só pros clientes que têm a finalização no projeto: Átria, Urocenter, Hospital Piltcher, Aragão Law. Em campanha (Novembro Azul), usar a finalização da campanha.</li>
+<li>O vídeo precisa ter <b>payoff</b>: a resposta da pergunta da headline aparece antes do fim. Corte que termina "no ar" volta.</li>
+</ul>
+
+<h2 style="margin-top:6mm"><span class="num">10</span>Cada formato, como se edita</h2>
+<table>
+<tr><th style="width:23%">Formato</th><th>Como a casa edita</th></tr>
+<tr><td><b>Talking head / roteiro</b></td><td>Tudo deste manual: headline no quadro 1, tela dividida na abertura, zoom alternado, inserção literal a cada citação, 1 a 4 textos dinâmicos.</td></tr>
+<tr><td><b>Caixinha de perguntas</b></td><td>A pergunta vira a headline na abertura (sobre a inserção). Depois, o adesivo nativo da caixinha fica no topo até o fim e não se cobre. Mesmo ritmo e inserções do talking head.</td></tr>
+<tr><td><b>Entrevista / equipe</b></td><td>Abre com cartão de nome (nome em serifa, especialidade, CRM/RQE quando houver) e a pergunta da entrevista em texto. Zoom alternado. Inserção com material da própria pessoa (foto paramentada, atendimento).</td></tr>
+<tr><td><b>Takes sem fala</b> (lugar, POV, data)</td><td>Uma frase fixa curta na tela (centro ou topo), takes literais do lugar ou da equipe trocando a cada 0,5 a 5 s no ritmo da música. Logo no fim quando é institucional.</td></tr>
+<tr><td><b>Depoimento de paciente</b></td><td>Headline com a frase dela entre aspas + pergunta. Cortar as hesitações, manter a naturalidade. Inserção de prova quando houver.</td></tr>
+<tr><td><b>React de notícia / celebridade</b></td><td>A notícia ou a pessoa entra em tela cheia logo no começo, depois tela dividida com o print. Tradução em português se a fonte for em inglês.</td></tr>
+<tr><td><b>Trend</b></td><td>Segue a trend (áudio, corte), mas com a fonte e a cor do cliente. Pedir a referência no briefing.</td></tr>
+</table>
+<div class="figs">
+  <div class="fig"><img src="img/entrevista-otorrinos.jpg"><span>Entrevista: cartão de nome + pergunta.</span></div>
+  <div class="fig"><img src="img/takes-piltcher.jpg"><span>Takes: frase fixa no topo (POV).</span></div>
+  <div class="fig"><img src="img/takes-fazenda.jpg"><span>Takes: frase curta com duas fontes.</span></div>
+</div>
+</div>
+
+<!-- 11 -->
+<div class="sec">
+<h2><span class="num">11</span>O que já reprovou vídeo</h2>
+<p>Pedidos de ajuste reais das revisões. Cada um custou uma volta. Não repetir.</p>
+<table>
+<tr><th style="width:24%">Tema</th><th>O que voltou</th></tr>
+<tr><td>Inserção</td><td>Vídeo sem nenhuma inserção. Pouca inserção ("quando ele fala que foi vereador, deveria passar imagens dessa época"). Banco quando havia material do cliente no Drive. Imagem tecnicamente errada (comprimido no lugar de injeção, faceta no lugar de implante).</td></tr>
+<tr><td>Ordem e roteiro</td><td>Inserção cobrindo a fala em que a pessoa mostrava imagens no computador. Cirurgia entrando antes da fala, contra o roteiro. Take de outro ambiente no meio.</td></tr>
+<tr><td>Headline</td><td>Pequena demais. Fonte difícil de ler (tem que ser branca e maior). Sem acento ("cancer"). Palavra trocada ("pedra" em vez de "cálculo"). Headline que não bate com a fala.</td></tr>
+<tr><td>Legenda</td><td>Frase começando com minúscula. Termo técnico errado (crioplação, radiomobilização). Nome errado (Gabriele). Legenda que não bate com o que é dito. Legenda de outro cliente.</td></tr>
+<tr><td>Corte</td><td>Repetição não cortada. Erro e correção da fala mantidos ("muitas vezes... algumas vezes"). Corte sem conclusão ("não entendi o vídeo"). Final com a pessoa segurando o celular.</td></tr>
+<tr><td>Visual</td><td>Cor fora da marca. Preto e branco sem motivo. Inserção com cor berrante + texto dinâmico em cima (poluído, longe da sobriedade do perfil).</td></tr>
+<tr><td>Entrega</td><td>Versão atualizada fora do Drive. Link do vídeo editado faltando na tarefa.</td></tr>
+</table>
+</div>
+
+<!-- 12 -->
+<div class="sec">
+<h2><span class="num">12</span>Checklist antes de enviar</h2>
+<p>Todo vídeo passa por aqui antes de ir pra revisão. Item que não foi cumprido: escreva o motivo no comentário da tarefa. <span class="tag">CRÍTICO</span> reprova sozinho. <span class="tag s">PADRÃO</span> é o acabamento da casa.</p>
+<div class="duas">
+<div>
+<div class="grupo">Antes de montar</div>
+<ul class="check">
+<li><span class="tag">CRÍTICO</span>Li o briefing inteiro e sei a headline, os takes obrigatórios e a ordem do roteiro.</li>
+<li><span class="tag">CRÍTICO</span>Abri o manual do cliente e o projeto Premiere dele (fonte, cor, LUT, trilha, finalização).</li>
+<li><span class="tag s">PADRÃO</span>Assisti ao bruto inteiro e a 2 ou 3 vídeos postados do cliente.</li>
+<li><span class="tag s">PADRÃO</span>Olhei o Drive do cliente atrás de material próprio antes do banco.</li>
+</ul>
+<div class="grupo">Abertura e headline</div>
+<ul class="check">
+<li><span class="tag">CRÍTICO</span>Headline na tela no primeiro quadro, grande, legível, acentuada, batendo com a fala.</li>
+<li><span class="tag">CRÍTICO</span>Primeiro quadro já tem fala, ação ou expressão. Sem respiro morto, sem "oi, gente".</li>
+<li><span class="tag s">PADRÃO</span>Tela dividida com inserção do tema na abertura.</li>
+<li><span class="tag s">PADRÃO</span>Legenda escondida enquanto a headline está na tela.</li>
+</ul>
+<div class="grupo">Inserções</div>
+<ul class="check">
+<li><span class="tag">CRÍTICO</span>O vídeo tem inserções, inclusive na segunda metade.</li>
+<li><span class="tag">CRÍTICO</span>Cada inserção mostra o que está sendo dito naquele segundo.</li>
+<li><span class="tag">CRÍTICO</span>Dado, estudo, exame ou pessoa citada tem prova visual real.</li>
+<li><span class="tag">CRÍTICO</span>Imagem correta, sóbria, sem marca d'água, sem cor berrante.</li>
+<li><span class="tag s">PADRÃO</span>Tela dividida como padrão; tela cheia pra prova e impacto.</li>
+<li><span class="tag s">PADRÃO</span>Não cobri o que a pessoa está mostrando nem quebrei o ambiente.</li>
+</ul>
+</div>
+<div>
+<div class="grupo">Legenda e textos</div>
+<ul class="check">
+<li><span class="tag">CRÍTICO</span>Revisei a legenda palavra por palavra: ortografia, termos técnicos, nomes.</li>
+<li><span class="tag">CRÍTICO</span>Toda frase começa com maiúscula. Legenda bate com o áudio.</li>
+<li><span class="tag">CRÍTICO</span>Nada sobre rosto, boca ou botões do Instagram.</li>
+<li><span class="tag s">PADRÃO</span>Fonte, tamanho e cor do manual do cliente. Na tela dividida, legenda na divisa.</li>
+<li><span class="tag s">PADRÃO</span>1 a 4 textos dinâmicos nos momentos de impacto.</li>
+</ul>
+<div class="grupo">Ritmo e som</div>
+<ul class="check">
+<li><span class="tag">CRÍTICO</span>Nenhum trecho com mais de 5 s sem mudança visual.</li>
+<li><span class="tag">CRÍTICO</span>Silêncios, repetições, erros e vícios cortados.</li>
+<li><span class="tag s">PADRÃO</span>Zoom alternado nos cortes, sem passar de cerca de 1.2.</li>
+<li><span class="tag">CRÍTICO</span>Voz limpa, sem eco, nivelada.</li>
+<li><span class="tag s">PADRÃO</span>Trilha do tom do vídeo, abaixo da voz. Efeitos sonoros com função.</li>
+</ul>
+<div class="grupo">Fechamento e entrega</div>
+<ul class="check">
+<li><span class="tag">CRÍTICO</span>O vídeo responde à headline (tem payoff) e termina bem.</li>
+<li><span class="tag s">PADRÃO</span>Finalização do cliente, se ele tiver.</li>
+<li><span class="tag">CRÍTICO</span>Cor e identidade do cliente. Parece da mesma série dos vídeos postados.</li>
+<li><span class="tag">CRÍTICO</span>Exportei 1080×1920, 9:16, 30 fps, H.264, e assisti ao arquivo exportado inteiro.</li>
+<li><span class="tag">CRÍTICO</span>Arquivo no Drive com o nome "Lince&amp;Co - Cliente - REELS NN - Título" e link na tarefa.</li>
+</ul>
+</div>
+</div>
+<div class="regra" style="margin-top:4mm"><b>Pergunta final:</b> se eu tirar o som, o vídeo ainda conta a história pelo que aparece na tela? Se a resposta for não, faltam inserções e textos.</div>
+</div>
+
+</body>
+</html>

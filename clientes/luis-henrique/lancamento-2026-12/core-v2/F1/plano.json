@@ -1,0 +1,64 @@
+{
+  "nome": "F1 · ecossistema",
+  "versao": 1,
+  "saida": "F1-ecossistema-v1.mp4",
+  "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+  "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+
+  "planos": [
+    {"arquivo": "A001_08281806_C694.mov", "src": 6.0, "ini": 0.0, "fim": 1.5, "grade": "pb", "zoom": [1.0, 1.0]},
+    {"arquivo": "A001_08281929_C729.mov", "src": 6.5, "ini": 1.5, "fim": 5.4, "grade": "cor", "zoom": [1.0, 1.0]},
+    {"preto": true, "ini": 5.4, "fim": 5.9},
+    {"arquivo": "A001_08281929_C729.mov", "src": 10.5, "ini": 5.9, "fim": 10.2, "grade": "cor", "zoom": [1.0, 1.0], "fade_out": 0.3}
+  ],
+
+  "falas": [
+    {"arquivo": "voz/p05.wav", "ini": 1.65, "db": 0},
+    {"arquivo": "voz/p07.wav", "ini": 6.00, "db": 0}
+  ],
+
+  "legendas": [
+    {"ini": 1.75, "fim": 2.90, "txt": "E não é apenas"},
+    {"ini": 2.91, "fim": 3.70, "txt": "o procedimento,"},
+    {"ini": 3.71, "fim": 4.85, "txt": "é criar um {ecossistema}"},
+    {"ini": 6.10, "fim": 7.10, "txt": "Então, são procedimentos"},
+    {"ini": 7.12, "fim": 8.25, "txt": "que vão {transformar}"},
+    {"ini": 8.30, "fim": 9.30, "txt": "o seu consultório"}
+  ],
+
+  "textos": {
+    "total": 12.7,
+    "lockups": [
+      {"ini": 2.05, "fim": 5.6, "x": 80, "y": 680, "largura": 940,
+       "linhas": [
+         {"tipo": "pequeno", "palavras": [["não é apenas", 2.15], ["o procedimento", 3.03]]},
+         {"tipo": "pequeno", "palavras": [["é criar um", 3.79]]},
+         {"tipo": "serif", "texto": "ecossistema", "t": 4.15, "tamanho": 196, "cor": "#C9A96E"}
+       ]},
+      {"ini": 6.95, "fim": 10.2, "x": 80, "y": 980, "largura": 940,
+       "linhas": [
+         {"tipo": "pequeno", "palavras": [["que vão", 7.12]]},
+         {"tipo": "serif", "texto": "transformar", "t": 7.56, "tamanho": 176, "cor": "#FFFFFF"},
+         {"tipo": "pequeno", "palavras": [["o seu consultório", 8.30]], "css": "margin-top:4px"}
+       ]}
+    ],
+    "cartela": {"ini": 10.2, "fim": 12.7}
+  },
+
+  "cartela": {"ini": 10.2, "fim": 12.7},
+
+  "ambiente": [
+    {"arquivo": "A001_08281806_C694.mov", "stream": 1, "src": 6.0, "ini": 0.0, "fim": 1.5, "db": -22}
+  ],
+
+  "trilha": {
+    "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-188.mp3",
+    "bater_em": 1.5, "db": -9, "duck_db": -9, "silencio": [[5.4, 5.9]], "fade_out": 1.2
+  },
+
+  "sfx": [
+    {"arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav", "fim_em": 1.5, "db": -12},
+    {"arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3", "bater_em": 1.5, "db": -6},
+    {"arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav", "t": 5.9, "db": -10, "dur": 1.8}
+  ]
+}

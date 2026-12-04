@@ -1,0 +1,250 @@
+{
+ "duracao": 14.34,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 0.04,
+   "txt": "Está"
+  },
+  {
+   "i": 1,
+   "ini": 0.04,
+   "fim": 0.28,
+   "txt": "tendo"
+  },
+  {
+   "i": 2,
+   "ini": 0.28,
+   "fim": 0.32,
+   "txt": "um"
+  },
+  {
+   "i": 3,
+   "ini": 0.32,
+   "fim": 0.82,
+   "txt": "mercado"
+  },
+  {
+   "i": 4,
+   "ini": 0.82,
+   "fim": 1.08,
+   "txt": "que"
+  },
+  {
+   "i": 5,
+   "ini": 1.08,
+   "fim": 1.12,
+   "txt": "está"
+  },
+  {
+   "i": 6,
+   "ini": 1.12,
+   "fim": 1.6,
+   "txt": "crescendo"
+  },
+  {
+   "i": 7,
+   "ini": 1.6,
+   "fim": 1.96,
+   "txt": "muito,"
+  },
+  {
+   "i": 8,
+   "ini": 2.1,
+   "fim": 2.74,
+   "txt": "que"
+  },
+  {
+   "i": 9,
+   "ini": 2.74,
+   "fim": 2.82,
+   "txt": "é"
+  },
+  {
+   "i": 10,
+   "ini": 2.82,
+   "fim": 2.88,
+   "txt": "a"
+  },
+  {
+   "i": 11,
+   "ini": 2.88,
+   "fim": 3.1,
+   "txt": "saúde"
+  },
+  {
+   "i": 12,
+   "ini": 3.1,
+   "fim": 3.64,
+   "txt": "masculina."
+  },
+  {
+   "i": 13,
+   "ini": 3.68,
+   "fim": 3.84,
+   "txt": "Os"
+  },
+  {
+   "i": 14,
+   "ini": 3.84,
+   "fim": 4.04,
+   "txt": "homens"
+  },
+  {
+   "i": 15,
+   "ini": 4.04,
+   "fim": 4.2,
+   "txt": "estão"
+  },
+  {
+   "i": 16,
+   "ini": 4.2,
+   "fim": 4.64,
+   "txt": "cada"
+  },
+  {
+   "i": 17,
+   "ini": 4.64,
+   "fim": 4.84,
+   "txt": "vez"
+  },
+  {
+   "i": 18,
+   "ini": 4.84,
+   "fim": 5.34,
+   "txt": "procurando"
+  },
+  {
+   "i": 19,
+   "ini": 5.34,
+   "fim": 5.66,
+   "txt": "mais"
+  },
+  {
+   "i": 20,
+   "ini": 5.66,
+   "fim": 6.62,
+   "txt": "tratamento."
+  },
+  {
+   "i": 21,
+   "ini": 6.74,
+   "fim": 7.22,
+   "txt": "Nos"
+  },
+  {
+   "i": 22,
+   "ini": 7.22,
+   "fim": 7.42,
+   "txt": "últimos"
+  },
+  {
+   "i": 23,
+   "ini": 7.42,
+   "fim": 7.66,
+   "txt": "seis"
+  },
+  {
+   "i": 24,
+   "ini": 7.66,
+   "fim": 8.0,
+   "txt": "anos,"
+  },
+  {
+   "i": 25,
+   "ini": 8.04,
+   "fim": 8.6,
+   "txt": "teve"
+  },
+  {
+   "i": 26,
+   "ini": 8.6,
+   "fim": 8.72,
+   "txt": "um"
+  },
+  {
+   "i": 27,
+   "ini": 8.72,
+   "fim": 8.92,
+   "txt": "aumento"
+  },
+  {
+   "i": 28,
+   "ini": 8.92,
+   "fim": 9.04,
+   "txt": "de"
+  },
+  {
+   "i": 29,
+   "ini": 9.04,
+   "fim": 9.5,
+   "txt": "95"
+  },
+  {
+   "i": 30,
+   "ini": 9.5,
+   "fim": 9.92,
+   "txt": "%"
+  },
+  {
+   "i": 31,
+   "ini": 9.92,
+   "fim": 10.54,
+   "txt": "na"
+  },
+  {
+   "i": 32,
+   "ini": 10.54,
+   "fim": 11.14,
+   "txt": "procura"
+  },
+  {
+   "i": 33,
+   "ini": 11.14,
+   "fim": 11.24,
+   "txt": "por"
+  },
+  {
+   "i": 34,
+   "ini": 11.24,
+   "fim": 11.64,
+   "txt": "procedimentos"
+  },
+  {
+   "i": 35,
+   "ini": 11.64,
+   "fim": 12.26,
+   "txt": "estéticos"
+  },
+  {
+   "i": 36,
+   "ini": 12.26,
+   "fim": 13.06,
+   "txt": "do"
+  },
+  {
+   "i": 37,
+   "ini": 13.06,
+   "fim": 13.06,
+   "txt": "homem."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.64,
+   "txt": "Está tendo um mercado que está crescendo muito, que é a saúde masculina."
+  },
+  {
+   "ini": 3.68,
+   "fim": 6.62,
+   "txt": "Os homens estão cada vez procurando mais tratamento."
+  },
+  {
+   "ini": 6.74,
+   "fim": 13.06,
+   "txt": "Nos últimos seis anos, teve um aumento de 95% na procura por procedimentos estéticos do homem."
+  }
+ ]
+}

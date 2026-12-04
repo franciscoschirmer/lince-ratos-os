@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+      #root { position: relative; width: 100%; height: 100%; }
+      .lockup { position: absolute; left: 0; top: 0; width: 1080px; }
+      .linha { display: block; white-space: nowrap; line-height: 1.05; text-shadow: 0 2px 10px rgba(0,0,0,0.55), 0 0 30px rgba(0,0,0,0.25); }
+      .pequeno { font-family: "Inter", sans-serif; font-weight: 500; font-size: 60px; color: #fff; letter-spacing: -0.01em; }
+      .pequeno .m { display: inline-block; overflow: hidden; vertical-align: bottom; margin-right: 0.28em; padding: 0.06em 0 0.02em; }
+      .pequeno .w { display: inline-block; opacity: 0; will-change: transform, opacity; }
+      .serif { font-family: "Playfair Display", serif; font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+      .bold { font-family: "Inter", sans-serif; font-weight: 700; letter-spacing: -0.03em; }
+      .grande { display: inline-block; opacity: 0; transform-origin: 0% 70%; will-change: transform, filter, opacity, letter-spacing; }
+      .lockup .bloco { will-change: transform, opacity; }
+      .atras { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; letter-spacing: -0.02em; line-height: 1; }
+      .atras .g { display: inline-block; opacity: 0; transform-origin: 50% 50%; }
+      #cartela { position: absolute; inset: 0; background: #000; font-family: "Inter", sans-serif; color: #fff; text-align: center; }
+      #cartela .el { position: absolute; left: 0; width: 1080px; opacity: 0; }
+      #cartela .marca { top: 520px; font-size: 32px; font-weight: 500; letter-spacing: 0.42em; color: #D0D0CE; padding-left: 0.42em; }
+      #cartela .nome { top: 582px; font-size: 30px; font-weight: 400; color: #D0D0CE; }
+      #cartela .fio { top: 720px; left: 480px; width: 120px; height: 2px; background: #DDB15B; transform-origin: 50% 50%; }
+      #cartela .workshop { top: 790px; font-size: 150px; font-weight: 700; letter-spacing: 0.01em; line-height: 1; }
+      #cartela .aovivo { top: 962px; font-size: 44px; font-weight: 500; letter-spacing: 0.42em; padding-left: 0.42em; }
+      #cartela .data { top: 1070px; font-family: "Playfair Display", serif; font-style: italic; font-weight: 700; font-size: 118px; color: #DDB15B; line-height: 1; }
+      #cartela .cta { top: 1290px; font-size: 34px; font-weight: 400; letter-spacing: 0.06em; color: #D0D0CE; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="atras" data-start="0" data-duration="16.700" data-fps="30" data-width="1080" data-height="1920">
+      <div id="at0" class="clip atras" data-start="1.500" data-duration="2.900" data-track-index="0" style="top:300px;font-size:170px;color:#DDB15B"><span id="at0-g" class="g">R$ 20 MIL</span></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#at0-g", { opacity: 0, scale: 1.18, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.160, ease: "power3.out" }, 3.320);
+      window.__timelines["atras"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

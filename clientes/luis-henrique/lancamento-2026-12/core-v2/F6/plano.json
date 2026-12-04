@@ -1,0 +1,405 @@
+{
+  "nome": "F6 · o homem que faz o pagamento",
+  "versao": 1,
+  "saida": "F6-o-homem-que-faz-o-pagamento-v1.mp4",
+  "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+  "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+  "planos": [
+    {
+      "arquivo": "IMG_1457.MOV",
+      "src": 0.3,
+      "ini": 0.0,
+      "fim": 1.5,
+      "grade": "pb",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281759_C685.mov",
+      "src": 2.0,
+      "ini": 1.5,
+      "fim": 4.0,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281758_C683.mov",
+      "src": 0.4,
+      "ini": 4.0,
+      "fim": 6.15,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "preto": true,
+      "ini": 6.15,
+      "fim": 6.65
+    },
+    {
+      "arquivo": "A001_08281907_C702.mov",
+      "src": 5.2,
+      "ini": 6.65,
+      "fim": 9.4,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "recorte": "auto"
+    },
+    {
+      "arquivo": "A001_08281934_C734.mov",
+      "src": 8.0,
+      "ini": 9.4,
+      "fim": 12.0,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281929_C729.mov",
+      "src": 12.2,
+      "ini": 12.0,
+      "fim": 14.0,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "falas": [
+    {
+      "arquivo": "voz/pg1a.wav",
+      "ini": 1.6,
+      "db": 0
+    },
+    {
+      "arquivo": "voz/pg1b.wav",
+      "ini": 6.75,
+      "db": 0
+    }
+  ],
+  "legendas": [
+    {
+      "ini": 1.6,
+      "fim": 2.08,
+      "txt": "E mulheres"
+    },
+    {
+      "ini": 2.1,
+      "fim": 3.1,
+      "txt": "que desejam ter"
+    },
+    {
+      "ini": 3.12,
+      "fim": 4.22,
+      "txt": "o aumento do"
+    },
+    {
+      "ini": 4.24,
+      "fim": 5.14,
+      "txt": "público {masculino}"
+    },
+    {
+      "ini": 5.16,
+      "fim": 5.95,
+      "txt": "no seu consultório"
+    },
+    {
+      "ini": 6.87,
+      "fim": 7.21,
+      "txt": "e muitas vezes"
+    },
+    {
+      "ini": 7.23,
+      "fim": 7.69,
+      "txt": "é {o homem}"
+    },
+    {
+      "ini": 7.71,
+      "fim": 8.45,
+      "txt": "que faz o"
+    },
+    {
+      "ini": 8.47,
+      "fim": 9.35,
+      "txt": "{pagamento} ali e tudo"
+    },
+    {
+      "ini": 9.45,
+      "fim": 9.91,
+      "txt": "quem sabe"
+    },
+    {
+      "ini": 9.93,
+      "fim": 10.63,
+      "txt": "se atraindo"
+    },
+    {
+      "ini": 10.65,
+      "fim": 11.17,
+      "txt": "esse {marido}"
+    },
+    {
+      "ini": 11.19,
+      "fim": 12.07,
+      "txt": "pro seu consultório"
+    },
+    {
+      "ini": 12.09,
+      "fim": 12.93,
+      "txt": "aumenta o seu"
+    },
+    {
+      "ini": 12.95,
+      "fim": 13.75,
+      "txt": "{faturamento} também"
+    }
+  ],
+  "textos": {
+    "total": 16.5,
+    "lockups": [
+      {
+        "ini": 1.7,
+        "fim": 6.15,
+        "x": 80,
+        "y": 640,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "mulheres",
+                1.76
+              ],
+              [
+                "que desejam",
+                2.1
+              ]
+            ]
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "ter o aumento",
+                2.92
+              ],
+              [
+                "do público",
+                4.24
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "masculino",
+            "t": 4.56,
+            "tamanho": 140,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "no seu consultório",
+                5.16
+              ]
+            ],
+            "css": "margin-top:4px"
+          }
+        ]
+      },
+      {
+        "ini": 6.75,
+        "fim": 9.4,
+        "x": 80,
+        "y": 700,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "muitas vezes é",
+                6.97
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "o homem",
+            "t": 7.39,
+            "tamanho": 160,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "que faz",
+                7.71
+              ],
+              [
+                "o pagamento",
+                8.33
+              ]
+            ],
+            "css": "margin-top:4px"
+          }
+        ]
+      },
+      {
+        "ini": 9.45,
+        "fim": 12.0,
+        "x": 80,
+        "y": 620,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "quem sabe,",
+                9.45
+              ],
+              [
+                "se atraindo",
+                9.93
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "esse marido",
+            "t": 10.65,
+            "tamanho": 130,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "pro seu consultório",
+                11.19
+              ]
+            ],
+            "css": "margin-top:4px"
+          }
+        ]
+      },
+      {
+        "ini": 12.05,
+        "fim": 13.95,
+        "x": 80,
+        "y": 760,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "aumenta",
+                12.09
+              ],
+              [
+                "o seu",
+                12.79
+              ]
+            ]
+          },
+          {
+            "tipo": "serif",
+            "texto": "faturamento",
+            "t": 12.95,
+            "tamanho": 170,
+            "cor": "#C9A96E"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "também",
+                13.39
+              ]
+            ],
+            "alinhar": "direita",
+            "css": "width:760px;margin-top:4px"
+          }
+        ]
+      }
+    ],
+    "atras": [
+      {
+        "ini": 6.65,
+        "fim": 9.4,
+        "texto": "O HOMEM",
+        "tamanho": 160,
+        "cor": "#DDB15B",
+        "y": 230,
+        "atraso": 0.74
+      }
+    ],
+    "cartela": {
+      "ini": 14.0,
+      "fim": 16.5
+    }
+  },
+  "cartela": {
+    "ini": 14.0,
+    "fim": 16.5
+  },
+  "ambiente": [
+    {
+      "arquivo": "IMG_1457.MOV",
+      "stream": 0,
+      "src": 0.3,
+      "ini": 0.0,
+      "fim": 1.5,
+      "db": -22
+    }
+  ],
+  "trilha": {
+    "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-270.mp3",
+    "bater_em": 1.5,
+    "db": -9,
+    "duck_db": -9,
+    "silencio": [
+      [
+        6.15,
+        6.65
+      ]
+    ],
+    "fade_out": 1.2
+  },
+  "sfx": [
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+      "fim_em": 1.5,
+      "db": -12
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+      "bater_em": 1.5,
+      "db": -6
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+      "t": 6.65,
+      "db": -9,
+      "dur": 1.8
+    }
+  ]
+}

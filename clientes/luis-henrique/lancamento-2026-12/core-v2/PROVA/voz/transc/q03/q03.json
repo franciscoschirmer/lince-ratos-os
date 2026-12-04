@@ -1,0 +1,191 @@
+{
+  "fonte": "PROVA\\voz\\q03.wav",
+  "duracao": 3.83,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 3.36,
+      "texto": "Então, pode tirar uma foto aqui desse slide, que é como eu faço.",
+      "prob_sem_fala": 0.002,
+      "logprob_medio": -0.202,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 0.0,
+          "fim": 0.1,
+          "probabilidade": 0.91
+        },
+        {
+          "palavra": "pode",
+          "inicio": 0.1,
+          "fim": 0.26,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "tirar",
+          "inicio": 0.26,
+          "fim": 0.46,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "uma",
+          "inicio": 0.46,
+          "fim": 0.7,
+          "probabilidade": 0.624
+        },
+        {
+          "palavra": "foto",
+          "inicio": 0.7,
+          "fim": 1.38,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 1.38,
+          "fim": 1.54,
+          "probabilidade": 0.954
+        },
+        {
+          "palavra": "desse",
+          "inicio": 1.54,
+          "fim": 1.76,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "slide,",
+          "inicio": 1.76,
+          "fim": 2.72,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "que",
+          "inicio": 2.76,
+          "fim": 2.9,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "é",
+          "inicio": 2.9,
+          "fim": 2.94,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "como",
+          "inicio": 2.94,
+          "fim": 3.12,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "eu",
+          "inicio": 3.12,
+          "fim": 3.18,
+          "probabilidade": 0.748
+        },
+        {
+          "palavra": "faço.",
+          "inicio": 3.18,
+          "fim": 3.36,
+          "probabilidade": 0.847
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Então,",
+      "inicio": 0.0,
+      "fim": 0.1,
+      "probabilidade": 0.91
+    },
+    {
+      "palavra": "pode",
+      "inicio": 0.1,
+      "fim": 0.26,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "tirar",
+      "inicio": 0.26,
+      "fim": 0.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "uma",
+      "inicio": 0.46,
+      "fim": 0.7,
+      "probabilidade": 0.624
+    },
+    {
+      "palavra": "foto",
+      "inicio": 0.7,
+      "fim": 1.38,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 1.38,
+      "fim": 1.54,
+      "probabilidade": 0.954
+    },
+    {
+      "palavra": "desse",
+      "inicio": 1.54,
+      "fim": 1.76,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "slide,",
+      "inicio": 1.76,
+      "fim": 2.72,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.76,
+      "fim": 2.9,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "é",
+      "inicio": 2.9,
+      "fim": 2.94,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "como",
+      "inicio": 2.94,
+      "fim": 3.12,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "eu",
+      "inicio": 3.12,
+      "fim": 3.18,
+      "probabilidade": 0.748
+    },
+    {
+      "palavra": "faço.",
+      "inicio": 3.18,
+      "fim": 3.36,
+      "probabilidade": 0.847
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.76,
+      "texto": "Então, pode tirar uma foto aqui desse"
+    },
+    {
+      "inicio": 1.76,
+      "fim": 3.36,
+      "texto": "slide, que é como eu faço."
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "fonte": "F4\\voz\\f04.wav",
+  "duracao": 10.13,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.08,
+      "fim": 5.82,
+      "texto": "O paciente que você investiga, o cara está com disfunção erétil e a disfunção erétil é de causa orgânica,",
+      "prob_sem_fala": 0.004,
+      "logprob_medio": -0.126,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 0.08,
+          "fim": 0.38,
+          "probabilidade": 0.866
+        },
+        {
+          "palavra": "paciente",
+          "inicio": 0.38,
+          "fim": 0.9,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 0.9,
+          "fim": 1.0,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "você",
+          "inicio": 1.0,
+          "fim": 1.26,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "investiga,",
+          "inicio": 1.26,
+          "fim": 1.94,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "o",
+          "inicio": 1.98,
+          "fim": 2.0,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "cara",
+          "inicio": 2.0,
+          "fim": 2.12,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "está",
+          "inicio": 2.12,
+          "fim": 2.26,
+          "probabilidade": 0.601
+        },
+        {
+          "palavra": "com",
+          "inicio": 2.26,
+          "fim": 2.42,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "disfunção",
+          "inicio": 2.42,
+          "fim": 2.74,
+          "probabilidade": 0.919
+        },
+        {
+          "palavra": "erétil",
+          "inicio": 2.74,
+          "fim": 3.12,
+          "probabilidade": 0.735
+        },
+        {
+          "palavra": "e",
+          "inicio": 3.12,
+          "fim": 3.74,
+          "probabilidade": 0.462
+        },
+        {
+          "palavra": "a",
+          "inicio": 3.74,
+          "fim": 3.9,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "disfunção",
+          "inicio": 3.9,
+          "fim": 4.26,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "erétil",
+          "inicio": 4.26,
+          "fim": 4.66,
+          "probabilidade": 0.904
+        },
+        {
+          "palavra": "é",
+          "inicio": 4.66,
+          "fim": 4.76,
+          "probabilidade": 0.971
+        },
+        {
+          "palavra": "de",
+          "inicio": 4.76,
+          "fim": 4.88,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "causa",
+          "inicio": 4.88,
+          "fim": 5.04,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "orgânica,",
+          "inicio": 5.04,
+          "fim": 5.82,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 6.22,
+      "fim": 9.76,
+      "texto": "você pode estar evitando o cara ter um infarto daqui a dois a três anos.",
+      "prob_sem_fala": 0.004,
+      "logprob_medio": -0.126,
+      "palavras": [
+        {
+          "palavra": "você",
+          "inicio": 6.22,
+          "fim": 6.54,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "pode",
+          "inicio": 6.54,
+          "fim": 6.86,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "estar",
+          "inicio": 6.86,
+          "fim": 7.54,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "evitando",
+          "inicio": 7.54,
+          "fim": 7.9,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 7.9,
+          "fim": 7.98,
+          "probabilidade": 0.942
+        },
+        {
+          "palavra": "cara",
+          "inicio": 7.98,
+          "fim": 8.12,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ter",
+          "inicio": 8.12,
+          "fim": 8.28,
+          "probabilidade": 0.93
+        },
+        {
+          "palavra": "um",
+          "inicio": 8.28,
+          "fim": 8.4,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "infarto",
+          "inicio": 8.4,
+          "fim": 8.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "daqui",
+          "inicio": 8.82,
+          "fim": 8.98,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 8.98,
+          "fim": 9.12,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "dois",
+          "inicio": 9.12,
+          "fim": 9.3,
+          "probabilidade": 0.872
+        },
+        {
+          "palavra": "a",
+          "inicio": 9.3,
+          "fim": 9.38,
+          "probabilidade": 0.814
+        },
+        {
+          "palavra": "três",
+          "inicio": 9.38,
+          "fim": 9.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "anos.",
+          "inicio": 9.54,
+          "fim": 9.76,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "O",
+      "inicio": 0.08,
+      "fim": 0.38,
+      "probabilidade": 0.866
+    },
+    {
+      "palavra": "paciente",
+      "inicio": 0.38,
+      "fim": 0.9,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 0.9,
+      "fim": 1.0,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "você",
+      "inicio": 1.0,
+      "fim": 1.26,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "investiga,",
+      "inicio": 1.26,
+      "fim": 1.94,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "o",
+      "inicio": 1.98,
+      "fim": 2.0,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "cara",
+      "inicio": 2.0,
+      "fim": 2.12,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "está",
+      "inicio": 2.12,
+      "fim": 2.26,
+      "probabilidade": 0.601
+    },
+    {
+      "palavra": "com",
+      "inicio": 2.26,
+      "fim": 2.42,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "disfunção",
+      "inicio": 2.42,
+      "fim": 2.74,
+      "probabilidade": 0.919
+    },
+    {
+      "palavra": "erétil",
+      "inicio": 2.74,
+      "fim": 3.12,
+      "probabilidade": 0.735
+    },
+    {
+      "palavra": "e",
+      "inicio": 3.12,
+      "fim": 3.74,
+      "probabilidade": 0.462
+    },
+    {
+      "palavra": "a",
+      "inicio": 3.74,
+      "fim": 3.9,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "disfunção",
+      "inicio": 3.9,
+      "fim": 4.26,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "erétil",
+      "inicio": 4.26,
+      "fim": 4.66,
+      "probabilidade": 0.904
+    },
+    {
+      "palavra": "é",
+      "inicio": 4.66,
+      "fim": 4.76,
+      "probabilidade": 0.971
+    },
+    {
+      "palavra": "de",
+      "inicio": 4.76,
+      "fim": 4.88,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "causa",
+      "inicio": 4.88,
+      "fim": 5.04,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "orgânica,",
+      "inicio": 5.04,
+      "fim": 5.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "você",
+      "inicio": 6.22,
+      "fim": 6.54,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "pode",
+      "inicio": 6.54,
+      "fim": 6.86,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "estar",
+      "inicio": 6.86,
+      "fim": 7.54,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "evitando",
+      "inicio": 7.54,
+      "fim": 7.9,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 7.9,
+      "fim": 7.98,
+      "probabilidade": 0.942
+    },
+    {
+      "palavra": "cara",
+      "inicio": 7.98,
+      "fim": 8.12,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ter",
+      "inicio": 8.12,
+      "fim": 8.28,
+      "probabilidade": 0.93
+    },
+    {
+      "palavra": "um",
+      "inicio": 8.28,
+      "fim": 8.4,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "infarto",
+      "inicio": 8.4,
+      "fim": 8.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "daqui",
+      "inicio": 8.82,
+      "fim": 8.98,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 8.98,
+      "fim": 9.12,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "dois",
+      "inicio": 9.12,
+      "fim": 9.3,
+      "probabilidade": 0.872
+    },
+    {
+      "palavra": "a",
+      "inicio": 9.3,
+      "fim": 9.38,
+      "probabilidade": 0.814
+    },
+    {
+      "palavra": "três",
+      "inicio": 9.38,
+      "fim": 9.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "anos.",
+      "inicio": 9.54,
+      "fim": 9.76,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.08,
+      "fim": 2.26,
+      "texto": "O paciente que você investiga, o cara está"
+    },
+    {
+      "inicio": 2.26,
+      "fim": 4.66,
+      "texto": "com disfunção erétil e a disfunção erétil"
+    },
+    {
+      "inicio": 4.66,
+      "fim": 7.54,
+      "texto": "é de causa orgânica, você pode estar"
+    },
+    {
+      "inicio": 7.54,
+      "fim": 9.12,
+      "texto": "evitando o cara ter um infarto daqui a"
+    },
+    {
+      "inicio": 9.12,
+      "fim": 9.76,
+      "texto": "dois a três anos."
+    }
+  ]
+}

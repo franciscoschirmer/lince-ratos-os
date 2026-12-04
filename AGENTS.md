@@ -60,6 +60,7 @@ diário de outra origem, avisa se o `agora.md` está velho.
 | recado deixado por um robô ou por outra pessoa | `_memoria/recados/` |
 | de um contato ou fornecedor recorrente (não é cliente, não é time) | `_contexto/pessoas/<nome>.md` |
 | de um projeto ou cliente, pra trabalhar nele | a pasta dele: `AGENTS.md` + `contexto.md` + `andamento.md` |
+| editar vídeo, fazer motion, transcrever, legendar (Remotion, HyperFrames, Whisper) | `estudio/AGENTS.md` (regras de produção) e `estudio/README.md` (como rodar) |
 | o que foi combinado no WhatsApp com a Vic, as lideranças ou a Átria | `operacao/conversas/` (limpas, fora do git) |
 | que modelos e scripts o kit traz (perfis, skills prontas, catálogos, ponte) | `sistema/templates/` e `sistema/scripts/` |
 
@@ -166,5 +167,6 @@ no fim", e a sessão nunca morre sem essa oferta. Não oferecer em sessão trivi
 - `clientes/` · uma pasta por médico/cliente (o `/novo-projeto` cria), com contexto, andamento, atas e pendências. Toda pasta de cliente leva a subpasta `conteudos/` pros conteúdos daquele médico
   - `clientes/fazenda-do-rosa/` · Fazenda do Rosa (pousada e casamentos na Praia do Rosa): contexto, andamento, Black 2026, transcrições e extrações gravadas
 - `operacao/` · capacidade de produção, projeção de prazos, rituais internos (Planning, retro, MAP), processos e automações
+- `estudio/` · estúdio de edição e motion (Remotion, HyperFrames, Whisper local, ferramentas de áudio e corte). Brutos em `originais/`, exportações em `renders/`, mídia pesada fora do git. Regras em `estudio/AGENTS.md`
 - `trafego/` · análises e criativos de Meta Ads que não são de um cliente só (benchmarks, modelos, testes)
 - `comercial/` · propostas, LPs e novos produtos da esteira (com a Victoria)

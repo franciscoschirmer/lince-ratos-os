@@ -1,0 +1,138 @@
+{
+ "fontes": "../../../../../.claude/skills/edicao-takes/fontes",
+ "dourado": "C9A96E",
+ "cards": [
+  {
+   "id": "w1",
+   "tipo": "rotulo",
+   "rotulo": "No seu consultório",
+   "texto": "Saúde sexual\nmasculina",
+   "x": 40,
+   "y": 300,
+   "ini": 5.29,
+   "fim": 10.3,
+   "w": 426,
+   "h": 237
+  },
+  {
+   "id": "w2",
+   "tipo": "grande",
+   "grande": "?",
+   "texto": "Um caso que você\nainda não domina",
+   "direita": 40,
+   "y": 330,
+   "ini": 7.32,
+   "fim": 10.5,
+   "w": 372,
+   "h": 319,
+   "x": 668
+  },
+  {
+   "id": "w3",
+   "tipo": "rotulo",
+   "rotulo": "Mentoria",
+   "texto": "POTÊNCIA\nMÉDICA",
+   "px": 52,
+   "x": 40,
+   "y": 300,
+   "ini": 10.57,
+   "fim": 14.8,
+   "w": 432,
+   "h": 270
+  },
+  {
+   "id": "w4",
+   "tipo": "check",
+   "texto": "Observar procedimentos",
+   "px": 30,
+   "x": 40,
+   "y": 820,
+   "ini": 16.79,
+   "fim": 22.6,
+   "w": 600,
+   "h": 116
+  },
+  {
+   "id": "w5",
+   "tipo": "check",
+   "texto": "Treinar na prática",
+   "px": 30,
+   "x": 40,
+   "y": 940,
+   "ini": 18.12,
+   "fim": 22.6,
+   "w": 480,
+   "h": 116
+  },
+  {
+   "id": "w6",
+   "tipo": "check",
+   "texto": "Conversar comigo",
+   "px": 30,
+   "x": 40,
+   "y": 1060,
+   "ini": 20.93,
+   "fim": 22.6,
+   "w": 480,
+   "h": 116
+  },
+  {
+   "id": "w7",
+   "tipo": "perfil",
+   "nome": "Dr. Luis Henrique Nunes",
+   "sub": "acesso direto às suas dúvidas",
+   "foto": "avatar.jpg",
+   "centro": true,
+   "y": 180,
+   "ini": 22.77,
+   "fim": 28.0,
+   "w": 646,
+   "h": 147,
+   "x": 217
+  },
+  {
+   "id": "w8",
+   "tipo": "chips",
+   "itens": [
+    "Prática",
+    "Treinamento",
+    "Acompanhamento"
+   ],
+   "centro": true,
+   "y": 900,
+   "ini": 35.64,
+   "fim": 39.3,
+   "w": 997,
+   "h": 110,
+   "x": 41
+  },
+  {
+   "id": "w9",
+   "tipo": "data",
+   "rotulo": "Aula ao vivo",
+   "grande": "07",
+   "sub": "dezembro · 20h",
+   "direita": 40,
+   "y": 300,
+   "ini": 39.97,
+   "fim": 47.33,
+   "w": 396,
+   "h": 396,
+   "x": 644
+  },
+  {
+   "id": "w10",
+   "tipo": "selo",
+   "texto": "Workshop ao vivo ·",
+   "destaque": "Potência Médica",
+   "centro": true,
+   "y": 180,
+   "ini": 43.41,
+   "fim": 47.33,
+   "w": 733,
+   "h": 100,
+   "x": 173
+  }
+ ],
+ "escala": 1.32
+}

@@ -1,0 +1,278 @@
+{
+  "nome": "F2 · doutor potência",
+  "versao": 3,
+  "saida": "F2-doutor-potencia-v3.mp4",
+  "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+  "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+  "planos": [
+    {
+      "arquivo": "A001_08281804_C690.mov",
+      "src": 0.0,
+      "ini": 0.0,
+      "fim": 1.6,
+      "grade": "pb",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281912_C713.mov",
+      "src": 1.0,
+      "ini": 1.6,
+      "fim": 5.6,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "preto": true,
+      "ini": 5.6,
+      "fim": 6.1
+    },
+    {
+      "arquivo": "A001_08281912_C713.mov",
+      "src": 5.4,
+      "ini": 6.1,
+      "fim": 8.3,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281913_C715.mov",
+      "src": 0.2,
+      "ini": 8.3,
+      "fim": 10.4,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "recorte": "work/recorte_04.webm"
+    }
+  ],
+  "falas": [
+    {
+      "arquivo": "voz/p09a.wav",
+      "ini": 1.75,
+      "db": 0
+    },
+    {
+      "arquivo": "voz/p09b.wav",
+      "ini": 6.3,
+      "db": 0
+    }
+  ],
+  "legendas": [
+    {
+      "ini": 1.75,
+      "fim": 3.15,
+      "txt": "Pra poder fazer você"
+    },
+    {
+      "ini": 3.17,
+      "fim": 4.27,
+      "txt": "se tornar o doutor"
+    },
+    {
+      "ini": 4.29,
+      "fim": 5.55,
+      "txt": "{potência} da sua região"
+    },
+    {
+      "ini": 6.32,
+      "fim": 7.2,
+      "txt": "É como eu sou {conhecido}"
+    },
+    {
+      "ini": 7.22,
+      "fim": 8.22,
+      "txt": "lá na região"
+    }
+  ],
+  "textos": {
+    "total": 13.0,
+    "lockups": [
+      {
+        "ini": 3.3,
+        "fim": 5.6,
+        "x": 80,
+        "y": 640,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "se tornar",
+                3.37
+              ],
+              [
+                "o doutor",
+                3.65
+              ]
+            ]
+          },
+          {
+            "tipo": "serif",
+            "texto": "potência",
+            "t": 4.29,
+            "tamanho": 226,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "da sua região",
+                4.83
+              ]
+            ],
+            "alinhar": "direita",
+            "css": "width:640px;margin-top:4px"
+          }
+        ]
+      },
+      {
+        "ini": 6.25,
+        "fim": 8.28,
+        "x": 80,
+        "y": 880,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "É como",
+                6.32
+              ],
+              [
+                "eu sou",
+                6.47
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "conhecido",
+            "t": 6.66,
+            "tamanho": 164,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "lá na região",
+                7.22
+              ]
+            ],
+            "css": "margin-top:4px"
+          }
+        ]
+      },
+      {
+        "ini": 8.25,
+        "fim": 10.4,
+        "x": 80,
+        "y": 1060,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "o doutor",
+                8.28
+              ]
+            ]
+          },
+          {
+            "tipo": "serif",
+            "texto": "potência",
+            "t": 8.52,
+            "tamanho": 236,
+            "cor": "#C9A96E"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "da sua região",
+                8.95
+              ]
+            ],
+            "alinhar": "direita",
+            "css": "width:660px;margin-top:4px"
+          }
+        ]
+      }
+    ],
+    "atras": [
+      {
+        "ini": 8.3,
+        "fim": 10.4,
+        "texto": "POTÊNCIA",
+        "tamanho": 196,
+        "cor": "#DDB15B",
+        "y": 300,
+        "atraso": 0.22
+      }
+    ],
+    "cartela": {
+      "ini": 10.4,
+      "fim": 13.0
+    }
+  },
+  "cartela": {
+    "ini": 10.4,
+    "fim": 13.0
+  },
+  "ambiente": [
+    {
+      "arquivo": "A001_08281804_C690.mov",
+      "stream": 1,
+      "src": 0.0,
+      "ini": 0.0,
+      "fim": 1.6,
+      "db": -22
+    }
+  ],
+  "trilha": {
+    "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-565.mp3",
+    "bater_em": 1.6,
+    "db": -9,
+    "duck_db": -9,
+    "silencio": [
+      [
+        5.6,
+        6.1
+      ]
+    ],
+    "fade_out": 1.2
+  },
+  "sfx": [
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+      "fim_em": 1.6,
+      "db": -12
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+      "bater_em": 1.6,
+      "db": -6
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+      "t": 6.1,
+      "db": -9,
+      "dur": 1.8
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Montserrat", sans-serif; color: var(--ink, #fff); }
+    /* área segura: nada acima de 168 px nem abaixo de 1330 px (UI dos apps em 9:16) */
+    #abertura-titulo {
+      position: absolute; left: 120px; right: 200px; top: 560px;
+      font-size: 112px; font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; text-align: left;
+    }
+    #abertura-titulo .palavra { display: inline-block; margin-right: 0.25em; }
+    #abertura-titulo .destaque { color: var(--acento, #ffd166); }
+    #abertura-barra { position: absolute; left: 120px; top: 1000px; height: 18px; width: 900px; border-radius: 9px; overflow: visible; }
+    #abertura-barra .barra-fill { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 9px; background: var(--acento, #ffd166); transform-origin: 0 50%; }
+    #abertura-bolinha { position: absolute; left: 120px; top: 1080px; width: 140px; height: 140px; }
+    #abertura-bolinha .bola { position: absolute; inset: 0; border-radius: 50%; background: var(--ink, #fff); }
+    #abertura-quadro { position: absolute; right: 120px; top: 1080px; width: 180px; height: 180px; border-radius: 24px; object-fit: cover; }
+    #abertura-rotulo { position: absolute; left: 120px; top: 1236px; font-size: 32px; font-weight: 500; opacity: 0.75; letter-spacing: 0.02em; }
+  </style>
+  <div data-hf-id="hf-bvet" id="root" data-composition-id="abertura" data-width="1080" data-height="1920">
+    <h1 data-hf-id="hf-80ed" id="abertura-titulo" class="clip" data-start="0.1" data-duration="2.4" data-track-index="0">
+      <span data-hf-id="hf-sbpw" class="palavra">Estúdio</span><span data-hf-id="hf-47zd" class="palavra">de</span><span data-hf-id="hf-5itw" class="palavra destaque">Motion</span><span data-hf-id="hf-i4l4" class="palavra">pronto</span>
+    </h1>
+    <div data-hf-id="hf-odug" id="abertura-barra" class="clip" data-start="0" data-duration="2.5" data-track-index="1" data-layout-ignore=""><div data-hf-id="hf-99xi" class="barra-fill"></div></div>
+    <div data-hf-id="hf-oq5a" id="abertura-bolinha" class="clip" data-start="1.0" data-duration="1.5" data-track-index="2" data-layout-ignore=""><div data-hf-id="hf-zqvg" class="bola"></div></div>
+    <img data-hf-id="hf-pvjh" id="abertura-quadro" class="clip" data-start="1.0" data-duration="1.5" data-track-index="3" src="assets/quadro-teste.png" alt="">
+    <div data-hf-id="hf-upj4" id="abertura-rotulo" class="clip" data-start="1.1" data-duration="1.4" data-track-index="4">imagem local</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // título: palavra a palavra, blur -> nítido, 67 ms de distância (whoosh na raiz em 0.133)
+    tl.fromTo("#abertura-titulo .palavra", { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.067 }, 0.1);
+    // a barra já está no frame 0 (thumbnail nunca vazio) e cresce pra largura total
+    tl.fromTo("#abertura-barra .barra-fill", { scaleX: 0.3 }, { scaleX: 1, duration: 0.7, ease: "expo.out" }, 0.6);
+    // bolinha entra com mola premium (pop na raiz em 1.033) e desliza pela barra
+    tl.fromTo("#abertura-bolinha .bola", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 1.0);
+    tl.to("#abertura-bolinha .bola", { x: 520, duration: 0.9, ease: "power2.inOut" }, 1.35);
+    tl.fromTo("#abertura-quadro", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out" }, 1.0);
+    tl.fromTo("#abertura-rotulo", { opacity: 0 }, { opacity: 0.75, duration: 0.25, ease: "power2.out" }, 1.1);
+    // saída da cena (transição "blur swap" pra cena 2, que entra em 2.5): tudo embaça e some
+    tl.to(["#abertura-titulo .palavra", "#abertura-barra .barra-fill", "#abertura-bolinha .bola", "#abertura-quadro", "#abertura-rotulo"],
+      { opacity: 0, filter: "blur(10px)", duration: 0.18, ease: "power3.in" }, 2.3);
+    window.__timelines["abertura"] = tl;
+  </script>
+</template>

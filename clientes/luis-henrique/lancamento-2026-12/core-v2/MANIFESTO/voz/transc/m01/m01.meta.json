@@ -1,0 +1,20 @@
+{
+  "fonte": "MANIFESTO\\voz\\m01.wav",
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 6.64,
+  "tempo_carga_s": 64.8,
+  "tempo_transcricao_s": 211.2,
+  "velocidade": "0.0x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "MANIFESTO\\voz\\transc\\m01\\m01.txt",
+    "MANIFESTO\\voz\\transc\\m01\\m01.srt",
+    "MANIFESTO\\voz\\transc\\m01\\m01.vtt",
+    "MANIFESTO\\voz\\transc\\m01\\m01.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

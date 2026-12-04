@@ -1,0 +1,1334 @@
+{
+ "duracao": 90.63,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 0.68,
+   "txt": "O"
+  },
+  {
+   "i": 1,
+   "ini": 0.68,
+   "fim": 0.86,
+   "txt": "medo"
+  },
+  {
+   "i": 2,
+   "ini": 0.86,
+   "fim": 1.06,
+   "txt": "número"
+  },
+  {
+   "i": 3,
+   "ini": 1.06,
+   "fim": 1.52,
+   "txt": "um"
+  },
+  {
+   "i": 4,
+   "ini": 1.52,
+   "fim": 1.8,
+   "txt": "de"
+  },
+  {
+   "i": 5,
+   "ini": 1.8,
+   "fim": 1.94,
+   "txt": "quem"
+  },
+  {
+   "i": 6,
+   "ini": 1.94,
+   "fim": 2.5,
+   "txt": "precisa"
+  },
+  {
+   "i": 7,
+   "ini": 2.5,
+   "fim": 3.36,
+   "txt": "colocar"
+  },
+  {
+   "i": 8,
+   "ini": 3.36,
+   "fim": 3.7,
+   "txt": "o"
+  },
+  {
+   "i": 9,
+   "ini": 3.7,
+   "fim": 4.2,
+   "txt": "implante."
+  },
+  {
+   "i": 10,
+   "ini": 4.6,
+   "fim": 4.9,
+   "txt": "Você"
+  },
+  {
+   "i": 11,
+   "ini": 4.9,
+   "fim": 5.18,
+   "txt": "precisa"
+  },
+  {
+   "i": 12,
+   "ini": 5.18,
+   "fim": 5.56,
+   "txt": "colocar"
+  },
+  {
+   "i": 13,
+   "ini": 5.56,
+   "fim": 5.72,
+   "txt": "o"
+  },
+  {
+   "i": 14,
+   "ini": 5.72,
+   "fim": 6.02,
+   "txt": "implante"
+  },
+  {
+   "i": 15,
+   "ini": 6.02,
+   "fim": 6.66,
+   "txt": "dentário,"
+  },
+  {
+   "i": 16,
+   "ini": 6.78,
+   "fim": 6.96,
+   "txt": "mas"
+  },
+  {
+   "i": 17,
+   "ini": 6.96,
+   "fim": 7.62,
+   "txt": "só"
+  },
+  {
+   "i": 18,
+   "ini": 7.62,
+   "fim": 7.76,
+   "txt": "de"
+  },
+  {
+   "i": 19,
+   "ini": 7.76,
+   "fim": 8.04,
+   "txt": "pensar"
+  },
+  {
+   "i": 20,
+   "ini": 8.04,
+   "fim": 8.18,
+   "txt": "na"
+  },
+  {
+   "i": 21,
+   "ini": 8.18,
+   "fim": 8.68,
+   "txt": "cirurgia,"
+  },
+  {
+   "i": 22,
+   "ini": 8.9,
+   "fim": 9.14,
+   "txt": "já"
+  },
+  {
+   "i": 23,
+   "ini": 9.14,
+   "fim": 9.38,
+   "txt": "fica"
+  },
+  {
+   "i": 24,
+   "ini": 9.38,
+   "fim": 10.1,
+   "txt": "preencivo,"
+  },
+  {
+   "i": 25,
+   "ini": 10.44,
+   "fim": 10.58,
+   "txt": "eu"
+  },
+  {
+   "i": 26,
+   "ini": 10.58,
+   "fim": 11.14,
+   "txt": "escuto"
+  },
+  {
+   "i": 27,
+   "ini": 11.14,
+   "fim": 11.46,
+   "txt": "isso"
+  },
+  {
+   "i": 28,
+   "ini": 11.46,
+   "fim": 11.66,
+   "txt": "com"
+  },
+  {
+   "i": 29,
+   "ini": 11.66,
+   "fim": 11.82,
+   "txt": "muita"
+  },
+  {
+   "i": 30,
+   "ini": 11.82,
+   "fim": 12.34,
+   "txt": "frequência"
+  },
+  {
+   "i": 31,
+   "ini": 12.34,
+   "fim": 12.5,
+   "txt": "no"
+  },
+  {
+   "i": 32,
+   "ini": 12.5,
+   "fim": 13.1,
+   "txt": "consultório."
+  },
+  {
+   "i": 33,
+   "ini": 13.36,
+   "fim": 13.58,
+   "txt": "E"
+  },
+  {
+   "i": 34,
+   "ini": 13.58,
+   "fim": 13.76,
+   "txt": "sabe"
+  },
+  {
+   "i": 35,
+   "ini": 13.76,
+   "fim": 13.9,
+   "txt": "o"
+  },
+  {
+   "i": 36,
+   "ini": 13.9,
+   "fim": 13.92,
+   "txt": "que"
+  },
+  {
+   "i": 37,
+   "ini": 13.92,
+   "fim": 14.0,
+   "txt": "eu"
+  },
+  {
+   "i": 38,
+   "ini": 14.0,
+   "fim": 14.48,
+   "txt": "percebo?"
+  },
+  {
+   "i": 39,
+   "ini": 14.82,
+   "fim": 15.18,
+   "txt": "Muitas"
+  },
+  {
+   "i": 40,
+   "ini": 15.18,
+   "fim": 15.5,
+   "txt": "vezes"
+  },
+  {
+   "i": 41,
+   "ini": 15.5,
+   "fim": 15.76,
+   "txt": "o"
+  },
+  {
+   "i": 42,
+   "ini": 15.76,
+   "fim": 15.88,
+   "txt": "maior"
+  },
+  {
+   "i": 43,
+   "ini": 15.88,
+   "fim": 16.16,
+   "txt": "medo"
+  },
+  {
+   "i": 44,
+   "ini": 16.16,
+   "fim": 16.32,
+   "txt": "não"
+  },
+  {
+   "i": 45,
+   "ini": 16.32,
+   "fim": 16.4,
+   "txt": "é"
+  },
+  {
+   "i": 46,
+   "ini": 16.4,
+   "fim": 16.5,
+   "txt": "do"
+  },
+  {
+   "i": 47,
+   "ini": 16.5,
+   "fim": 16.86,
+   "txt": "implante"
+  },
+  {
+   "i": 48,
+   "ini": 16.86,
+   "fim": 17.08,
+   "txt": "em"
+  },
+  {
+   "i": 49,
+   "ini": 17.08,
+   "fim": 17.3,
+   "txt": "si,"
+  },
+  {
+   "i": 50,
+   "ini": 17.8,
+   "fim": 18.0,
+   "txt": "é"
+  },
+  {
+   "i": 51,
+   "ini": 18.0,
+   "fim": 18.1,
+   "txt": "de"
+  },
+  {
+   "i": 52,
+   "ini": 18.1,
+   "fim": 18.22,
+   "txt": "não"
+  },
+  {
+   "i": 53,
+   "ini": 18.22,
+   "fim": 18.48,
+   "txt": "saber"
+  },
+  {
+   "i": 54,
+   "ini": 18.48,
+   "fim": 18.72,
+   "txt": "exatamente"
+  },
+  {
+   "i": 55,
+   "ini": 18.72,
+   "fim": 19.18,
+   "txt": "o"
+  },
+  {
+   "i": 56,
+   "ini": 19.18,
+   "fim": 19.24,
+   "txt": "que"
+  },
+  {
+   "i": 57,
+   "ini": 19.24,
+   "fim": 19.62,
+   "txt": "vai"
+  },
+  {
+   "i": 58,
+   "ini": 19.62,
+   "fim": 20.22,
+   "txt": "acontecer."
+  },
+  {
+   "i": 59,
+   "ini": 20.72,
+   "fim": 20.82,
+   "txt": "Eu"
+  },
+  {
+   "i": 60,
+   "ini": 20.82,
+   "fim": 20.92,
+   "txt": "sou"
+  },
+  {
+   "i": 61,
+   "ini": 20.92,
+   "fim": 21.24,
+   "txt": "Karina"
+  },
+  {
+   "i": 62,
+   "ini": 21.24,
+   "fim": 21.56,
+   "txt": "Morim,"
+  },
+  {
+   "i": 63,
+   "ini": 21.58,
+   "fim": 22.24,
+   "txt": "dentista,"
+  },
+  {
+   "i": 64,
+   "ini": 22.32,
+   "fim": 22.56,
+   "txt": "implanta"
+  },
+  {
+   "i": 65,
+   "ini": 22.56,
+   "fim": 23.0,
+   "txt": "notícia"
+  },
+  {
+   "i": 66,
+   "ini": 23.0,
+   "fim": 23.14,
+   "txt": "no"
+  },
+  {
+   "i": 67,
+   "ini": 23.14,
+   "fim": 23.4,
+   "txt": "Brooklyn,"
+  },
+  {
+   "i": 68,
+   "ini": 23.6,
+   "fim": 23.7,
+   "txt": "São"
+  },
+  {
+   "i": 69,
+   "ini": 23.7,
+   "fim": 24.1,
+   "txt": "Paulo."
+  },
+  {
+   "i": 70,
+   "ini": 24.8,
+   "fim": 25.26,
+   "txt": "Hoje,"
+  },
+  {
+   "i": 71,
+   "ini": 25.54,
+   "fim": 25.58,
+   "txt": "com"
+  },
+  {
+   "i": 72,
+   "ini": 25.58,
+   "fim": 25.7,
+   "txt": "o"
+  },
+  {
+   "i": 73,
+   "ini": 25.7,
+   "fim": 26.16,
+   "txt": "planejamento"
+  },
+  {
+   "i": 74,
+   "ini": 26.16,
+   "fim": 26.7,
+   "txt": "digital"
+  },
+  {
+   "i": 75,
+   "ini": 26.7,
+   "fim": 26.82,
+   "txt": "final,"
+  },
+  {
+   "i": 76,
+   "ini": 27.06,
+   "fim": 27.58,
+   "txt": "conseguimos"
+  },
+  {
+   "i": 77,
+   "ini": 27.58,
+   "fim": 28.0,
+   "txt": "estudar"
+  },
+  {
+   "i": 78,
+   "ini": 28.0,
+   "fim": 29.08,
+   "txt": "detalhadamente"
+  },
+  {
+   "i": 79,
+   "ini": 29.08,
+   "fim": 29.26,
+   "txt": "a"
+  },
+  {
+   "i": 80,
+   "ini": 29.26,
+   "fim": 29.52,
+   "txt": "região"
+  },
+  {
+   "i": 81,
+   "ini": 29.52,
+   "fim": 29.7,
+   "txt": "onde"
+  },
+  {
+   "i": 82,
+   "ini": 29.7,
+   "fim": 29.74,
+   "txt": "o"
+  },
+  {
+   "i": 83,
+   "ini": 29.74,
+   "fim": 30.04,
+   "txt": "implante"
+  },
+  {
+   "i": 84,
+   "ini": 30.04,
+   "fim": 30.26,
+   "txt": "será"
+  },
+  {
+   "i": 85,
+   "ini": 30.26,
+   "fim": 30.88,
+   "txt": "instalado,"
+  },
+  {
+   "i": 86,
+   "ini": 31.18,
+   "fim": 31.72,
+   "txt": "avaliar"
+  },
+  {
+   "i": 87,
+   "ini": 31.72,
+   "fim": 31.82,
+   "txt": "as"
+  },
+  {
+   "i": 88,
+   "ini": 31.82,
+   "fim": 32.12,
+   "txt": "condições"
+  },
+  {
+   "i": 89,
+   "ini": 32.12,
+   "fim": 32.88,
+   "txt": "ósseas"
+  },
+  {
+   "i": 90,
+   "ini": 32.88,
+   "fim": 33.3,
+   "txt": "e"
+  },
+  {
+   "i": 91,
+   "ini": 33.3,
+   "fim": 33.8,
+   "txt": "definir"
+  },
+  {
+   "i": 92,
+   "ini": 33.8,
+   "fim": 33.92,
+   "txt": "a"
+  },
+  {
+   "i": 93,
+   "ini": 33.92,
+   "fim": 34.36,
+   "txt": "abordagem"
+  },
+  {
+   "i": 94,
+   "ini": 34.36,
+   "fim": 34.6,
+   "txt": "mais"
+  },
+  {
+   "i": 95,
+   "ini": 34.6,
+   "fim": 35.18,
+   "txt": "adequada"
+  },
+  {
+   "i": 96,
+   "ini": 35.18,
+   "fim": 35.36,
+   "txt": "para"
+  },
+  {
+   "i": 97,
+   "ini": 35.36,
+   "fim": 35.56,
+   "txt": "cada"
+  },
+  {
+   "i": 98,
+   "ini": 35.56,
+   "fim": 36.06,
+   "txt": "caso."
+  },
+  {
+   "i": 99,
+   "ini": 36.86,
+   "fim": 37.18,
+   "txt": "Tudo"
+  },
+  {
+   "i": 100,
+   "ini": 37.18,
+   "fim": 37.7,
+   "txt": "isso"
+  },
+  {
+   "i": 101,
+   "ini": 37.7,
+   "fim": 38.24,
+   "txt": "antes"
+  },
+  {
+   "i": 102,
+   "ini": 38.24,
+   "fim": 38.64,
+   "txt": "mesmo"
+  },
+  {
+   "i": 103,
+   "ini": 38.64,
+   "fim": 38.76,
+   "txt": "de"
+  },
+  {
+   "i": 104,
+   "ini": 38.76,
+   "fim": 39.18,
+   "txt": "começar"
+  },
+  {
+   "i": 105,
+   "ini": 39.18,
+   "fim": 39.34,
+   "txt": "o"
+  },
+  {
+   "i": 106,
+   "ini": 39.34,
+   "fim": 39.88,
+   "txt": "procedimento."
+  },
+  {
+   "i": 107,
+   "ini": 40.76,
+   "fim": 40.92,
+   "txt": "A"
+  },
+  {
+   "i": 108,
+   "ini": 40.92,
+   "fim": 41.5,
+   "txt": "cirurgia"
+  },
+  {
+   "i": 109,
+   "ini": 41.5,
+   "fim": 41.62,
+   "txt": "é"
+  },
+  {
+   "i": 110,
+   "ini": 41.62,
+   "fim": 42.1,
+   "txt": "realizada"
+  },
+  {
+   "i": 111,
+   "ini": 42.1,
+   "fim": 42.28,
+   "txt": "com"
+  },
+  {
+   "i": 112,
+   "ini": 42.28,
+   "fim": 42.86,
+   "txt": "anestesia"
+  },
+  {
+   "i": 113,
+   "ini": 42.86,
+   "fim": 43.52,
+   "txt": "adequada"
+  },
+  {
+   "i": 114,
+   "ini": 43.52,
+   "fim": 43.94,
+   "txt": "e"
+  },
+  {
+   "i": 115,
+   "ini": 43.94,
+   "fim": 44.54,
+   "txt": "cuidados"
+  },
+  {
+   "i": 116,
+   "ini": 44.54,
+   "fim": 45.8,
+   "txt": "individualizados"
+  },
+  {
+   "i": 117,
+   "ini": 45.8,
+   "fim": 46.08,
+   "txt": "para"
+  },
+  {
+   "i": 118,
+   "ini": 46.08,
+   "fim": 46.82,
+   "txt": "proporcionar"
+  },
+  {
+   "i": 119,
+   "ini": 46.82,
+   "fim": 46.94,
+   "txt": "o"
+  },
+  {
+   "i": 120,
+   "ini": 46.94,
+   "fim": 47.56,
+   "txt": "máximo"
+  },
+  {
+   "i": 121,
+   "ini": 47.56,
+   "fim": 47.78,
+   "txt": "de"
+  },
+  {
+   "i": 122,
+   "ini": 47.78,
+   "fim": 48.32,
+   "txt": "conforto"
+  },
+  {
+   "i": 123,
+   "ini": 48.32,
+   "fim": 48.44,
+   "txt": "e"
+  },
+  {
+   "i": 124,
+   "ini": 48.44,
+   "fim": 48.8,
+   "txt": "segurança."
+  },
+  {
+   "i": 125,
+   "ini": 49.62,
+   "fim": 49.86,
+   "txt": "E"
+  },
+  {
+   "i": 126,
+   "ini": 49.86,
+   "fim": 50.1,
+   "txt": "tem"
+  },
+  {
+   "i": 127,
+   "ini": 50.1,
+   "fim": 50.28,
+   "txt": "uma"
+  },
+  {
+   "i": 128,
+   "ini": 50.28,
+   "fim": 50.64,
+   "txt": "coisa"
+  },
+  {
+   "i": 129,
+   "ini": 50.64,
+   "fim": 50.8,
+   "txt": "que"
+  },
+  {
+   "i": 130,
+   "ini": 50.8,
+   "fim": 51.4,
+   "txt": "considera"
+  },
+  {
+   "i": 131,
+   "ini": 51.4,
+   "fim": 53.14,
+   "txt": "fundamental."
+  },
+  {
+   "i": 132,
+   "ini": 53.14,
+   "fim": 53.76,
+   "txt": "o"
+  },
+  {
+   "i": 133,
+   "ini": 53.76,
+   "fim": 54.9,
+   "txt": "paciente"
+  },
+  {
+   "i": 134,
+   "ini": 54.9,
+   "fim": 55.24,
+   "txt": "precisa"
+  },
+  {
+   "i": 135,
+   "ini": 55.24,
+   "fim": 55.82,
+   "txt": "entender"
+  },
+  {
+   "i": 136,
+   "ini": 55.82,
+   "fim": 55.94,
+   "txt": "o"
+  },
+  {
+   "i": 137,
+   "ini": 55.94,
+   "fim": 56.0,
+   "txt": "que"
+  },
+  {
+   "i": 138,
+   "ini": 56.0,
+   "fim": 56.2,
+   "txt": "será"
+  },
+  {
+   "i": 139,
+   "ini": 56.2,
+   "fim": 56.62,
+   "txt": "feito,"
+  },
+  {
+   "i": 140,
+   "ini": 56.84,
+   "fim": 57.36,
+   "txt": "porque"
+  },
+  {
+   "i": 141,
+   "ini": 57.36,
+   "fim": 57.72,
+   "txt": "será"
+  },
+  {
+   "i": 142,
+   "ini": 57.72,
+   "fim": 58.22,
+   "txt": "feito"
+  },
+  {
+   "i": 143,
+   "ini": 58.22,
+   "fim": 58.42,
+   "txt": "e"
+  },
+  {
+   "i": 144,
+   "ini": 58.42,
+   "fim": 58.52,
+   "txt": "o"
+  },
+  {
+   "i": 145,
+   "ini": 58.52,
+   "fim": 58.6,
+   "txt": "que"
+  },
+  {
+   "i": 146,
+   "ini": 58.6,
+   "fim": 59.18,
+   "txt": "esperar"
+  },
+  {
+   "i": 147,
+   "ini": 59.18,
+   "fim": 59.56,
+   "txt": "de"
+  },
+  {
+   "i": 148,
+   "ini": 59.56,
+   "fim": 59.78,
+   "txt": "cada"
+  },
+  {
+   "i": 149,
+   "ini": 59.78,
+   "fim": 60.3,
+   "txt": "etapa."
+  },
+  {
+   "i": 150,
+   "ini": 60.94,
+   "fim": 61.24,
+   "txt": "Porque"
+  },
+  {
+   "i": 151,
+   "ini": 61.24,
+   "fim": 61.86,
+   "txt": "confiança"
+  },
+  {
+   "i": 152,
+   "ini": 61.86,
+   "fim": 62.02,
+   "txt": "não"
+  },
+  {
+   "i": 153,
+   "ini": 62.02,
+   "fim": 62.18,
+   "txt": "vem"
+  },
+  {
+   "i": 154,
+   "ini": 62.18,
+   "fim": 62.5,
+   "txt": "apenas"
+  },
+  {
+   "i": 155,
+   "ini": 62.5,
+   "fim": 62.7,
+   "txt": "da"
+  },
+  {
+   "i": 156,
+   "ini": 62.7,
+   "fim": 63.4,
+   "txt": "tecnologia,"
+  },
+  {
+   "i": 157,
+   "ini": 64.0,
+   "fim": 64.16,
+   "txt": "ela"
+  },
+  {
+   "i": 158,
+   "ini": 64.16,
+   "fim": 64.32,
+   "txt": "vem"
+  },
+  {
+   "i": 159,
+   "ini": 64.32,
+   "fim": 64.56,
+   "txt": "também"
+  },
+  {
+   "i": 160,
+   "ini": 64.56,
+   "fim": 64.68,
+   "txt": "na"
+  },
+  {
+   "i": 161,
+   "ini": 64.68,
+   "fim": 65.12,
+   "txt": "experiência"
+  },
+  {
+   "i": 162,
+   "ini": 65.12,
+   "fim": 65.56,
+   "txt": "de"
+  },
+  {
+   "i": 163,
+   "ini": 65.56,
+   "fim": 65.74,
+   "txt": "quem"
+  },
+  {
+   "i": 164,
+   "ini": 65.74,
+   "fim": 65.94,
+   "txt": "está"
+  },
+  {
+   "i": 165,
+   "ini": 65.94,
+   "fim": 66.56,
+   "txt": "conduzindo"
+  },
+  {
+   "i": 166,
+   "ini": 66.56,
+   "fim": 66.68,
+   "txt": "o"
+  },
+  {
+   "i": 167,
+   "ini": 66.68,
+   "fim": 67.2,
+   "txt": "tratamento."
+  },
+  {
+   "i": 168,
+   "ini": 72.76,
+   "fim": 73.44,
+   "txt": "Se"
+  },
+  {
+   "i": 169,
+   "ini": 73.44,
+   "fim": 74.12,
+   "txt": "você"
+  },
+  {
+   "i": 170,
+   "ini": 74.12,
+   "fim": 74.52,
+   "txt": "precisa"
+  },
+  {
+   "i": 171,
+   "ini": 74.52,
+   "fim": 75.04,
+   "txt": "colocar"
+  },
+  {
+   "i": 172,
+   "ini": 75.04,
+   "fim": 75.26,
+   "txt": "o"
+  },
+  {
+   "i": 173,
+   "ini": 75.26,
+   "fim": 75.86,
+   "txt": "implante,"
+  },
+  {
+   "i": 174,
+   "ini": 76.2,
+   "fim": 76.38,
+   "txt": "mas"
+  },
+  {
+   "i": 175,
+   "ini": 76.38,
+   "fim": 76.58,
+   "txt": "o"
+  },
+  {
+   "i": 176,
+   "ini": 76.58,
+   "fim": 76.88,
+   "txt": "medo"
+  },
+  {
+   "i": 177,
+   "ini": 76.88,
+   "fim": 77.16,
+   "txt": "está"
+  },
+  {
+   "i": 178,
+   "ini": 77.16,
+   "fim": 77.54,
+   "txt": "fazendo"
+  },
+  {
+   "i": 179,
+   "ini": 77.54,
+   "fim": 77.82,
+   "txt": "você"
+  },
+  {
+   "i": 180,
+   "ini": 77.82,
+   "fim": 78.26,
+   "txt": "adiar"
+  },
+  {
+   "i": 181,
+   "ini": 78.26,
+   "fim": 78.48,
+   "txt": "essa"
+  },
+  {
+   "i": 182,
+   "ini": 78.48,
+   "fim": 79.02,
+   "txt": "decisão,"
+  },
+  {
+   "i": 183,
+   "ini": 79.02,
+   "fim": 80.06,
+   "txt": "Comece"
+  },
+  {
+   "i": 184,
+   "ini": 80.06,
+   "fim": 80.26,
+   "txt": "por"
+  },
+  {
+   "i": 185,
+   "ini": 80.26,
+   "fim": 80.4,
+   "txt": "uma"
+  },
+  {
+   "i": 186,
+   "ini": 80.4,
+   "fim": 80.94,
+   "txt": "avaliação"
+  },
+  {
+   "i": 187,
+   "ini": 80.94,
+   "fim": 81.44,
+   "txt": "completa."
+  },
+  {
+   "i": 188,
+   "ini": 82.06,
+   "fim": 82.58,
+   "txt": "Conhecer"
+  },
+  {
+   "i": 189,
+   "ini": 82.58,
+   "fim": 82.76,
+   "txt": "as"
+  },
+  {
+   "i": 190,
+   "ini": 82.76,
+   "fim": 82.86,
+   "txt": "suas"
+  },
+  {
+   "i": 191,
+   "ini": 82.86,
+   "fim": 83.42,
+   "txt": "opções"
+  },
+  {
+   "i": 192,
+   "ini": 83.42,
+   "fim": 83.62,
+   "txt": "e"
+  },
+  {
+   "i": 193,
+   "ini": 83.62,
+   "fim": 83.98,
+   "txt": "entender"
+  },
+  {
+   "i": 194,
+   "ini": 83.98,
+   "fim": 84.1,
+   "txt": "o"
+  },
+  {
+   "i": 195,
+   "ini": 84.1,
+   "fim": 84.64,
+   "txt": "planejamento"
+  },
+  {
+   "i": 196,
+   "ini": 84.64,
+   "fim": 84.84,
+   "txt": "é"
+  },
+  {
+   "i": 197,
+   "ini": 84.84,
+   "fim": 84.84,
+   "txt": "o"
+  },
+  {
+   "i": 198,
+   "ini": 84.84,
+   "fim": 85.06,
+   "txt": "primeiro"
+  },
+  {
+   "i": 199,
+   "ini": 85.06,
+   "fim": 85.94,
+   "txt": "passo"
+  },
+  {
+   "i": 200,
+   "ini": 85.94,
+   "fim": 86.48,
+   "txt": "para"
+  },
+  {
+   "i": 201,
+   "ini": 86.48,
+   "fim": 86.64,
+   "txt": "se"
+  },
+  {
+   "i": 202,
+   "ini": 86.64,
+   "fim": 87.04,
+   "txt": "sentir"
+  },
+  {
+   "i": 203,
+   "ini": 87.04,
+   "fim": 87.28,
+   "txt": "mais"
+  },
+  {
+   "i": 204,
+   "ini": 87.28,
+   "fim": 87.68,
+   "txt": "seguro."
+  },
+  {
+   "i": 205,
+   "ini": 88.82,
+   "fim": 89.48,
+   "txt": "Conte"
+  },
+  {
+   "i": 206,
+   "ini": 89.48,
+   "fim": 89.7,
+   "txt": "comigo."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.02,
+   "txt": "O medo número um de quem precisa colocar o implante. Você precisa colocar o implante"
+  },
+  {
+   "ini": 6.02,
+   "fim": 11.82,
+   "txt": "dentário, mas só de pensar na cirurgia, já fica preencivo, eu escuto isso com muita"
+  },
+  {
+   "ini": 11.82,
+   "fim": 16.4,
+   "txt": "frequência no consultório. E sabe o que eu percebo? Muitas vezes o maior medo não é"
+  },
+  {
+   "ini": 16.4,
+   "fim": 21.56,
+   "txt": "do implante em si, é de não saber exatamente o que vai acontecer. Eu sou Karina Morim,"
+  },
+  {
+   "ini": 21.58,
+   "fim": 26.7,
+   "txt": "dentista, implanta notícia no Brooklyn, São Paulo. Hoje, com o planejamento digital"
+  },
+  {
+   "ini": 26.7,
+   "fim": 31.72,
+   "txt": "final, conseguimos estudar detalhadamente a região onde o implante será instalado, avaliar"
+  },
+  {
+   "ini": 31.72,
+   "fim": 36.06,
+   "txt": "as condições ósseas e definir a abordagem mais adequada para cada caso."
+  },
+  {
+   "ini": 36.86,
+   "fim": 39.88,
+   "txt": "Tudo isso antes mesmo de começar o procedimento."
+  },
+  {
+   "ini": 40.76,
+   "fim": 46.82,
+   "txt": "A cirurgia é realizada com anestesia adequada e cuidados individualizados para proporcionar"
+  },
+  {
+   "ini": 46.82,
+   "fim": 48.8,
+   "txt": "o máximo de conforto e segurança."
+  },
+  {
+   "ini": 49.62,
+   "fim": 53.14,
+   "txt": "E tem uma coisa que considera fundamental."
+  },
+  {
+   "ini": 53.14,
+   "fim": 60.3,
+   "txt": "o paciente precisa entender o que será feito, porque será feito e o que esperar de cada etapa."
+  },
+  {
+   "ini": 60.94,
+   "fim": 67.2,
+   "txt": "Porque confiança não vem apenas da tecnologia, ela vem também na experiência de quem está conduzindo o tratamento."
+  },
+  {
+   "ini": 72.76,
+   "fim": 79.02,
+   "txt": "Se você precisa colocar o implante, mas o medo está fazendo você adiar essa decisão,"
+  },
+  {
+   "ini": 79.02,
+   "fim": 81.44,
+   "txt": "Comece por uma avaliação completa."
+  },
+  {
+   "ini": 82.06,
+   "fim": 87.68,
+   "txt": "Conhecer as suas opções e entender o planejamento é o primeiro passo para se sentir mais seguro."
+  },
+  {
+   "ini": 88.82,
+   "fim": 89.7,
+   "txt": "Conte comigo."
+  }
+ ]
+}

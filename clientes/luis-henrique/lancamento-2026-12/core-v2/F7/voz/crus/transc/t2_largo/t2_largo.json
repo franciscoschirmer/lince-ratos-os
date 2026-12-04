@@ -1,0 +1,465 @@
+{
+  "fonte": "F7\\voz\\crus\\t2_largo.wav",
+  "duracao": 12.5,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 1.22,
+      "texto": "a 3 mil, o paciente.",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.261,
+      "palavras": [
+        {
+          "palavra": "a",
+          "inicio": 0.0,
+          "fim": 0.12,
+          "probabilidade": 0.924
+        },
+        {
+          "palavra": "3",
+          "inicio": 0.12,
+          "fim": 0.24,
+          "probabilidade": 0.907
+        },
+        {
+          "palavra": "mil,",
+          "inicio": 0.24,
+          "fim": 0.52,
+          "probabilidade": 0.869
+        },
+        {
+          "palavra": "o",
+          "inicio": 0.62,
+          "fim": 0.76,
+          "probabilidade": 0.347
+        },
+        {
+          "palavra": "paciente.",
+          "inicio": 0.76,
+          "fim": 1.22,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 2.28,
+      "fim": 3.46,
+      "texto": "Vasectomia sem agulha,",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.261,
+      "palavras": [
+        {
+          "palavra": "Vasectomia",
+          "inicio": 2.28,
+          "fim": 2.72,
+          "probabilidade": 0.937
+        },
+        {
+          "palavra": "sem",
+          "inicio": 2.72,
+          "fim": 2.94,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "agulha,",
+          "inicio": 2.94,
+          "fim": 3.46,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 3.52,
+      "fim": 5.46,
+      "texto": "você faz no consultório em 15 minutos.",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.261,
+      "palavras": [
+        {
+          "palavra": "você",
+          "inicio": 3.52,
+          "fim": 3.9,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "faz",
+          "inicio": 3.9,
+          "fim": 4.1,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "no",
+          "inicio": 4.1,
+          "fim": 4.24,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "consultório",
+          "inicio": 4.24,
+          "fim": 4.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "em",
+          "inicio": 4.84,
+          "fim": 4.92,
+          "probabilidade": 0.527
+        },
+        {
+          "palavra": "15",
+          "inicio": 4.92,
+          "fim": 5.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "minutos.",
+          "inicio": 5.14,
+          "fim": 5.46,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 7.04,
+      "fim": 7.92,
+      "texto": "Circuncisão grampeador,",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.261,
+      "palavras": [
+        {
+          "palavra": "Circuncisão",
+          "inicio": 7.04,
+          "fim": 7.48,
+          "probabilidade": 0.937
+        },
+        {
+          "palavra": "grampeador,",
+          "inicio": 7.48,
+          "fim": 7.92,
+          "probabilidade": 0.887
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "inicio": 8.12,
+      "fim": 10.22,
+      "texto": "5 a 10 minutos no consultório também, tá?",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.261,
+      "palavras": [
+        {
+          "palavra": "5",
+          "inicio": 8.12,
+          "fim": 8.38,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "a",
+          "inicio": 8.38,
+          "fim": 8.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "10",
+          "inicio": 8.54,
+          "fim": 8.66,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "minutos",
+          "inicio": 8.66,
+          "fim": 8.9,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "no",
+          "inicio": 8.9,
+          "fim": 9.1,
+          "probabilidade": 0.964
+        },
+        {
+          "palavra": "consultório",
+          "inicio": 9.1,
+          "fim": 9.66,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "também,",
+          "inicio": 9.66,
+          "fim": 9.88,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "tá?",
+          "inicio": 10.02,
+          "fim": 10.22,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "inicio": 10.98,
+      "fim": 12.48,
+      "texto": "Então, parte do implante hormonal...",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.261,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 10.98,
+          "fim": 11.42,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "parte",
+          "inicio": 11.44,
+          "fim": 11.78,
+          "probabilidade": 0.807
+        },
+        {
+          "palavra": "do",
+          "inicio": 11.78,
+          "fim": 11.88,
+          "probabilidade": 0.458
+        },
+        {
+          "palavra": "implante",
+          "inicio": 11.88,
+          "fim": 12.06,
+          "probabilidade": 0.889
+        },
+        {
+          "palavra": "hormonal...",
+          "inicio": 12.06,
+          "fim": 12.48,
+          "probabilidade": 0.894
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "a",
+      "inicio": 0.0,
+      "fim": 0.12,
+      "probabilidade": 0.924
+    },
+    {
+      "palavra": "3",
+      "inicio": 0.12,
+      "fim": 0.24,
+      "probabilidade": 0.907
+    },
+    {
+      "palavra": "mil,",
+      "inicio": 0.24,
+      "fim": 0.52,
+      "probabilidade": 0.869
+    },
+    {
+      "palavra": "o",
+      "inicio": 0.62,
+      "fim": 0.76,
+      "probabilidade": 0.347
+    },
+    {
+      "palavra": "paciente.",
+      "inicio": 0.76,
+      "fim": 1.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Vasectomia",
+      "inicio": 2.28,
+      "fim": 2.72,
+      "probabilidade": 0.937
+    },
+    {
+      "palavra": "sem",
+      "inicio": 2.72,
+      "fim": 2.94,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "agulha,",
+      "inicio": 2.94,
+      "fim": 3.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "você",
+      "inicio": 3.52,
+      "fim": 3.9,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "faz",
+      "inicio": 3.9,
+      "fim": 4.1,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "no",
+      "inicio": 4.1,
+      "fim": 4.24,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "consultório",
+      "inicio": 4.24,
+      "fim": 4.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "em",
+      "inicio": 4.84,
+      "fim": 4.92,
+      "probabilidade": 0.527
+    },
+    {
+      "palavra": "15",
+      "inicio": 4.92,
+      "fim": 5.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "minutos.",
+      "inicio": 5.14,
+      "fim": 5.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Circuncisão",
+      "inicio": 7.04,
+      "fim": 7.48,
+      "probabilidade": 0.937
+    },
+    {
+      "palavra": "grampeador,",
+      "inicio": 7.48,
+      "fim": 7.92,
+      "probabilidade": 0.887
+    },
+    {
+      "palavra": "5",
+      "inicio": 8.12,
+      "fim": 8.38,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "a",
+      "inicio": 8.38,
+      "fim": 8.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "10",
+      "inicio": 8.54,
+      "fim": 8.66,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "minutos",
+      "inicio": 8.66,
+      "fim": 8.9,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "no",
+      "inicio": 8.9,
+      "fim": 9.1,
+      "probabilidade": 0.964
+    },
+    {
+      "palavra": "consultório",
+      "inicio": 9.1,
+      "fim": 9.66,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "também,",
+      "inicio": 9.66,
+      "fim": 9.88,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "tá?",
+      "inicio": 10.02,
+      "fim": 10.22,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 10.98,
+      "fim": 11.42,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "parte",
+      "inicio": 11.44,
+      "fim": 11.78,
+      "probabilidade": 0.807
+    },
+    {
+      "palavra": "do",
+      "inicio": 11.78,
+      "fim": 11.88,
+      "probabilidade": 0.458
+    },
+    {
+      "palavra": "implante",
+      "inicio": 11.88,
+      "fim": 12.06,
+      "probabilidade": 0.889
+    },
+    {
+      "palavra": "hormonal...",
+      "inicio": 12.06,
+      "fim": 12.48,
+      "probabilidade": 0.894
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.22,
+      "texto": "a 3 mil, o paciente."
+    },
+    {
+      "inicio": 2.28,
+      "fim": 4.24,
+      "texto": "Vasectomia sem agulha, você faz no"
+    },
+    {
+      "inicio": 4.24,
+      "fim": 5.46,
+      "texto": "consultório em 15 minutos."
+    },
+    {
+      "inicio": 7.04,
+      "fim": 9.1,
+      "texto": "Circuncisão grampeador, 5 a 10 minutos no"
+    },
+    {
+      "inicio": 9.1,
+      "fim": 10.22,
+      "texto": "consultório também, tá?"
+    },
+    {
+      "inicio": 10.98,
+      "fim": 12.48,
+      "texto": "Então, parte do implante hormonal..."
+    }
+  ]
+}

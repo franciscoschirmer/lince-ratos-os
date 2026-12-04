@@ -1,0 +1,20 @@
+{
+  "fonte": "NUMEROS\\voz\\n1.wav",
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 6.31,
+  "tempo_carga_s": 40.6,
+  "tempo_transcricao_s": 112.0,
+  "velocidade": "0.1x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "NUMEROS\\voz\\transc\\n1\\n1.txt",
+    "NUMEROS\\voz\\transc\\n1\\n1.srt",
+    "NUMEROS\\voz\\transc\\n1\\n1.vtt",
+    "NUMEROS\\voz\\transc\\n1\\n1.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

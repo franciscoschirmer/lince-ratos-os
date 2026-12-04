@@ -1,0 +1,20 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\snapgram.io_bge6zv7l7jaq.mp4",
+  "modelo": "medium",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 22.8,
+  "tempo_carga_s": 5.8,
+  "tempo_transcricao_s": 5.2,
+  "velocidade": "4.4x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\snapgram.io_bge6zv7l7jaq\\snapgram.io_bge6zv7l7jaq.txt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\snapgram.io_bge6zv7l7jaq\\snapgram.io_bge6zv7l7jaq.srt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\snapgram.io_bge6zv7l7jaq\\snapgram.io_bge6zv7l7jaq.vtt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\snapgram.io_bge6zv7l7jaq\\snapgram.io_bge6zv7l7jaq.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

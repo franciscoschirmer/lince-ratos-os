@@ -1,0 +1,81 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,Helvetica,66,&H00FFFFFF,&H00FFFFFF,&H70000000,&H70000000,-1,0,0,0,100,100,-1,0,1,2.5,1.5,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.58,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}A gente vai
+Dialogue: 0,0:00:00.58,0:00:01.23,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}dar suporte a
+Dialogue: 0,0:00:01.23,0:00:02.07,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}vídeos longos e
+Dialogue: 0,0:00:02.07,0:00:02.52,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}vídeos na
+Dialogue: 0,0:00:02.52,0:00:03.36,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}horizontal
+Dialogue: 0,0:00:04.08,0:00:05.40,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}Tipo essa conversa
+Dialogue: 0,0:00:05.40,0:00:05.93,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}de uma hora
+Dialogue: 0,0:00:05.93,0:00:06.65,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}pode viver no
+Dialogue: 0,0:00:06.65,0:00:07.34,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}Instagram
+Dialogue: 0,0:00:07.34,0:00:08.18,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}{\c&H20E5F3&}Exato{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.18,0:00:09.16,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}Então pra quem
+Dialogue: 0,0:00:09.16,0:00:09.65,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}não tá vendo
+Dialogue: 0,0:00:09.65,0:00:10.50,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}agora tem um
+Dialogue: 0,0:00:10.50,0:00:11.28,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}vídeo longo lá
+Dialogue: 0,0:00:11.28,0:00:11.71,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}em cima que
+Dialogue: 0,0:00:11.71,0:00:12.38,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}diz A Wiener
+Dialogue: 0,0:00:16.89,0:00:17.02,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}A gente ainda
+Dialogue: 0,0:00:17.02,0:00:17.68,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}não tem muito
+Dialogue: 0,0:00:17.68,0:00:18.44,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}conteúdo
+Dialogue: 0,0:00:19.94,0:00:20.31,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}É um vídeo
+Dialogue: 0,0:00:31.86,0:00:32.70,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}No Explore rola
+Dialogue: 0,0:00:40.42,0:00:40.84,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}que mais nos
+Dialogue: 0,0:00:40.84,0:00:41.85,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}animam são vídeos
+Dialogue: 0,0:00:41.85,0:00:42.66,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}longos que também
+Dialogue: 0,0:00:42.66,0:00:43.90,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}podem aparecer ou
+Dialogue: 0,0:00:43.90,0:00:45.03,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}se apresentar como
+Dialogue: 0,0:00:45.03,0:00:46.42,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}vídeos curtos
+Dialogue: 0,0:00:46.42,0:00:48.08,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}Né Por exemplo
+Dialogue: 0,0:00:48.08,0:00:48.76,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}vocês já fazem
+Dialogue: 0,0:00:48.76,0:00:49.84,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}muito isso fazem
+Dialogue: 0,0:00:49.84,0:00:50.90,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}esses podcasts
+Dialogue: 0,0:00:50.90,0:00:51.63,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}O exemplo mais
+Dialogue: 0,0:00:51.63,0:00:53.56,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}fácil vocês fatiam
+Dialogue: 0,0:00:53.56,0:00:54.50,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}usam plataformas
+Dialogue: 0,0:00:54.50,0:00:55.12,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}como o Instagram
+Dialogue: 0,0:00:55.12,0:00:55.77,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}como topo de
+Dialogue: 0,0:00:55.77,0:00:56.76,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}funil pra dar
+Dialogue: 0,0:00:56.76,0:00:57.80,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}visibilidade
+Dialogue: 0,0:00:58.52,0:00:58.91,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}e aí a
+Dialogue: 0,0:00:58.91,0:00:59.60,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}pessoa vai pra
+Dialogue: 0,0:00:59.60,0:01:00.08,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}um player de
+Dialogue: 0,0:01:00.08,0:01:01.04,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}podcast pro
+Dialogue: 0,0:01:01.04,0:01:01.74,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}YouTube ou pra
+Dialogue: 0,0:01:01.74,0:01:02.77,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}onde for ver
+Dialogue: 0,0:01:02.77,0:01:03.28,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}o conteúdo
+Dialogue: 0,0:01:03.28,0:01:04.06,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}completo
+Dialogue: 0,0:01:04.06,0:01:05.14,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}Tipo digamos que
+Dialogue: 0,0:01:05.14,0:01:05.88,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}você queira usar
+Dialogue: 0,0:01:05.88,0:01:06.38,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}esse vídeo e
+Dialogue: 0,0:01:06.38,0:01:06.89,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}postar no
+Dialogue: 0,0:01:06.89,0:01:07.56,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}Instagram
+Dialogue: 0,0:01:08.70,0:01:09.41,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}A gente tentaria
+Dialogue: 0,0:01:09.41,0:01:10.22,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}fazer ele aparecer
+Dialogue: 0,0:01:10.22,0:01:10.85,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}não só como
+Dialogue: 0,0:01:10.85,0:01:11.86,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}vídeo longo mas
+Dialogue: 0,0:01:11.86,0:01:12.90,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}tentaria te ajudar
+Dialogue: 0,0:01:12.90,0:01:13.96,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}com ferramentas a
+Dialogue: 0,0:01:13.96,0:01:14.52,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}cortar ele em
+Dialogue: 0,0:01:14.52,0:01:15.37,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}clipes pra que
+Dialogue: 0,0:01:15.37,0:01:15.97,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}ele viva como
+Dialogue: 0,0:01:15.97,0:01:16.89,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}pedaços curtos de
+Dialogue: 0,0:01:16.89,0:01:17.44,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}vídeo
+Dialogue: 0,0:01:17.93,0:01:18.65,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}E aí pros
+Dialogue: 0,0:01:18.65,0:01:19.26,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}usuários que
+Dialogue: 0,0:01:19.26,0:01:20.32,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}quiserem mergulhar
+Dialogue: 0,0:01:20.32,0:01:21.10,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}eles podem decidir
+Dialogue: 0,0:01:21.10,0:01:21.79,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}mergulhar e ver
+Dialogue: 0,0:01:21.79,0:01:22.80,Legenda,,0,0,0,,{\an5\pos(540,1385)\blur3}o vídeo inteiro

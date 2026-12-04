@@ -1,0 +1,308 @@
+{
+  "nome": "F7 · R$ 10 a 20 mil · 15 minutos",
+  "versao": 1,
+  "saida": "F7-10-a-20-mil-15-minutos-v1.mp4",
+  "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+  "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+  "planos": [
+    {
+      "arquivo": "A001_08281805_C692.mov",
+      "src": 8.0,
+      "ini": 0.0,
+      "fim": 1.5,
+      "grade": "pb",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281908_C707.mov",
+      "src": 0.0,
+      "ini": 1.5,
+      "fim": 4.4,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "recorte": "auto"
+    },
+    {
+      "preto": true,
+      "ini": 4.4,
+      "fim": 4.9
+    },
+    {
+      "arquivo": "A001_08281913_C716.mov",
+      "src": 10.2,
+      "ini": 4.9,
+      "fim": 7.45,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281907_C702.mov",
+      "src": 9.2,
+      "ini": 7.45,
+      "fim": 10.4,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281929_C729.mov",
+      "src": 5.0,
+      "ini": 10.4,
+      "fim": 14.2,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "falas": [
+    {
+      "arquivo": "voz/t1.wav",
+      "ini": 1.6,
+      "db": 0
+    },
+    {
+      "arquivo": "voz/t2.wav",
+      "ini": 5.0,
+      "db": 0
+    }
+  ],
+  "legendas": [
+    {
+      "ini": 1.6,
+      "fim": 2.24,
+      "txt": "Aumento peniano"
+    },
+    {
+      "ini": 2.26,
+      "fim": 2.7,
+      "txt": "pode gerar de"
+    },
+    {
+      "ini": 2.72,
+      "fim": 3.9,
+      "txt": "{R$ 10 a 20 mil}"
+    },
+    {
+      "ini": 5.5,
+      "fim": 6.95,
+      "txt": "Vasectomia sem agulha"
+    },
+    {
+      "ini": 7.05,
+      "fim": 8.25,
+      "txt": "você faz no consultório"
+    },
+    {
+      "ini": 8.27,
+      "fim": 8.95,
+      "txt": "em {15 minutos}"
+    },
+    {
+      "ini": 10.4,
+      "fim": 11.4,
+      "txt": "Circuncisão com grampeador"
+    },
+    {
+      "ini": 11.57,
+      "fim": 12.35,
+      "txt": "{5 a 10 minutos}"
+    },
+    {
+      "ini": 12.37,
+      "fim": 13.55,
+      "txt": "no consultório também"
+    }
+  ],
+  "textos": {
+    "total": 16.7,
+    "lockups": [
+      {
+        "ini": 1.65,
+        "fim": 4.4,
+        "x": 80,
+        "y": 640,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "aumento peniano",
+                1.68
+              ],
+              [
+                "pode gerar",
+                2.26
+              ],
+              [
+                "de",
+                2.64
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "R$ 10 a 20 mil",
+            "t": 2.72,
+            "tamanho": 130,
+            "cor": "#FFFFFF"
+          }
+        ]
+      },
+      {
+        "ini": 5.45,
+        "fim": 10.35,
+        "x": 80,
+        "y": 740,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "vasectomia",
+                5.5
+              ],
+              [
+                "sem agulha",
+                6.19
+              ]
+            ]
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "você faz",
+                7.05
+              ],
+              [
+                "no consultório em",
+                7.55
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "15 minutos",
+            "t": 8.35,
+            "tamanho": 150,
+            "cor": "#FFFFFF"
+          }
+        ]
+      },
+      {
+        "ini": 10.4,
+        "fim": 14.15,
+        "x": 80,
+        "y": 540,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "circuncisão",
+                10.42
+              ],
+              [
+                "com grampeador",
+                10.95
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "5 a 10 minutos",
+            "t": 11.57,
+            "tamanho": 125,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "no consultório também",
+                12.37
+              ]
+            ],
+            "css": "margin-top:4px"
+          }
+        ]
+      }
+    ],
+    "atras": [
+      {
+        "ini": 1.5,
+        "fim": 4.4,
+        "texto": "R$ 20 MIL",
+        "tamanho": 170,
+        "cor": "#DDB15B",
+        "y": 300,
+        "atraso": 1.82
+      }
+    ],
+    "cartela": {
+      "ini": 14.2,
+      "fim": 16.7
+    }
+  },
+  "cartela": {
+    "ini": 14.2,
+    "fim": 16.7
+  },
+  "ambiente": [
+    {
+      "arquivo": "A001_08281805_C692.mov",
+      "stream": 1,
+      "src": 8.0,
+      "ini": 0.0,
+      "fim": 1.5,
+      "db": -22
+    }
+  ],
+  "trilha": {
+    "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-536.mp3",
+    "bater_em": 1.5,
+    "db": -9,
+    "duck_db": -9,
+    "silencio": [
+      [
+        4.4,
+        4.9
+      ]
+    ],
+    "fade_out": 1.2
+  },
+  "sfx": [
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+      "fim_em": 1.5,
+      "db": -12
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+      "bater_em": 1.5,
+      "db": -6
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+      "t": 4.9,
+      "db": -9,
+      "dur": 1.8
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "fonte": "NUMEROS\\voz\\p04.wav",
+  "duracao": 6.58,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 4.54,
+      "texto": "Teve um faturamento de R$ 45 mil, sendo que teve de custo cerca de R$ 3.500.",
+      "prob_sem_fala": 0.013,
+      "logprob_medio": -0.167,
+      "palavras": [
+        {
+          "palavra": "Teve",
+          "inicio": 0.0,
+          "fim": 0.22,
+          "probabilidade": 0.662
+        },
+        {
+          "palavra": "um",
+          "inicio": 0.22,
+          "fim": 0.28,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "faturamento",
+          "inicio": 0.28,
+          "fim": 1.6,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "de",
+          "inicio": 1.6,
+          "fim": 1.68,
+          "probabilidade": 0.976
+        },
+        {
+          "palavra": "R",
+          "inicio": 1.68,
+          "fim": 1.74,
+          "probabilidade": 0.567
+        },
+        {
+          "palavra": "$",
+          "inicio": 1.74,
+          "fim": 1.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "45",
+          "inicio": 1.82,
+          "fim": 2.0,
+          "probabilidade": 0.876
+        },
+        {
+          "palavra": "mil,",
+          "inicio": 2.0,
+          "fim": 2.26,
+          "probabilidade": 0.748
+        },
+        {
+          "palavra": "sendo",
+          "inicio": 2.34,
+          "fim": 2.58,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "que",
+          "inicio": 2.58,
+          "fim": 2.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "teve",
+          "inicio": 2.7,
+          "fim": 2.86,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 2.86,
+          "fim": 2.98,
+          "probabilidade": 0.74
+        },
+        {
+          "palavra": "custo",
+          "inicio": 2.98,
+          "fim": 3.46,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "cerca",
+          "inicio": 3.46,
+          "fim": 3.88,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "de",
+          "inicio": 3.88,
+          "fim": 4.0,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "R",
+          "inicio": 4.0,
+          "fim": 4.16,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "$",
+          "inicio": 4.16,
+          "fim": 4.22,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "3",
+          "inicio": 4.22,
+          "fim": 4.22,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": ".500.",
+          "inicio": 4.22,
+          "fim": 4.54,
+          "probabilidade": 0.996
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 4.82,
+      "fim": 6.16,
+      "texto": "Então ficou R$ 41.700.",
+      "prob_sem_fala": 0.013,
+      "logprob_medio": -0.167,
+      "palavras": [
+        {
+          "palavra": "Então",
+          "inicio": 4.82,
+          "fim": 5.14,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "ficou",
+          "inicio": 5.14,
+          "fim": 5.3,
+          "probabilidade": 0.682
+        },
+        {
+          "palavra": "R",
+          "inicio": 5.3,
+          "fim": 5.38,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "$",
+          "inicio": 5.38,
+          "fim": 5.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "41",
+          "inicio": 5.54,
+          "fim": 5.72,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": ".700.",
+          "inicio": 5.72,
+          "fim": 6.16,
+          "probabilidade": 0.996
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Teve",
+      "inicio": 0.0,
+      "fim": 0.22,
+      "probabilidade": 0.662
+    },
+    {
+      "palavra": "um",
+      "inicio": 0.22,
+      "fim": 0.28,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "faturamento",
+      "inicio": 0.28,
+      "fim": 1.6,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "de",
+      "inicio": 1.6,
+      "fim": 1.68,
+      "probabilidade": 0.976
+    },
+    {
+      "palavra": "R",
+      "inicio": 1.68,
+      "fim": 1.74,
+      "probabilidade": 0.567
+    },
+    {
+      "palavra": "$",
+      "inicio": 1.74,
+      "fim": 1.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "45",
+      "inicio": 1.82,
+      "fim": 2.0,
+      "probabilidade": 0.876
+    },
+    {
+      "palavra": "mil,",
+      "inicio": 2.0,
+      "fim": 2.26,
+      "probabilidade": 0.748
+    },
+    {
+      "palavra": "sendo",
+      "inicio": 2.34,
+      "fim": 2.58,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.58,
+      "fim": 2.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "teve",
+      "inicio": 2.7,
+      "fim": 2.86,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 2.86,
+      "fim": 2.98,
+      "probabilidade": 0.74
+    },
+    {
+      "palavra": "custo",
+      "inicio": 2.98,
+      "fim": 3.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "cerca",
+      "inicio": 3.46,
+      "fim": 3.88,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "de",
+      "inicio": 3.88,
+      "fim": 4.0,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "R",
+      "inicio": 4.0,
+      "fim": 4.16,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "$",
+      "inicio": 4.16,
+      "fim": 4.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "3",
+      "inicio": 4.22,
+      "fim": 4.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": ".500.",
+      "inicio": 4.22,
+      "fim": 4.54,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "Então",
+      "inicio": 4.82,
+      "fim": 5.14,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "ficou",
+      "inicio": 5.14,
+      "fim": 5.3,
+      "probabilidade": 0.682
+    },
+    {
+      "palavra": "R",
+      "inicio": 5.3,
+      "fim": 5.38,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "$",
+      "inicio": 5.38,
+      "fim": 5.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "41",
+      "inicio": 5.54,
+      "fim": 5.72,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": ".700.",
+      "inicio": 5.72,
+      "fim": 6.16,
+      "probabilidade": 0.996
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.58,
+      "texto": "Teve um faturamento de R $ 45 mil, sendo"
+    },
+    {
+      "inicio": 2.58,
+      "fim": 4.54,
+      "texto": "que teve de custo cerca de R $ 3 .500."
+    },
+    {
+      "inicio": 4.82,
+      "fim": 6.16,
+      "texto": "Então ficou R $ 41 .700."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "fonte": "NUMEROS\\voz\\p05.wav",
+  "duracao": 3.2,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 3.08,
+      "texto": "E não é apenas um procedimento, é criar um ecossistema.",
+      "prob_sem_fala": 0.018,
+      "logprob_medio": -0.18,
+      "palavras": [
+        {
+          "palavra": "E",
+          "inicio": 0.0,
+          "fim": 0.4,
+          "probabilidade": 0.753
+        },
+        {
+          "palavra": "não",
+          "inicio": 0.4,
+          "fim": 0.6,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 0.6,
+          "fim": 0.74,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "apenas",
+          "inicio": 0.74,
+          "fim": 1.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 1.14,
+          "fim": 1.32,
+          "probabilidade": 0.491
+        },
+        {
+          "palavra": "procedimento,",
+          "inicio": 1.32,
+          "fim": 1.88,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "é",
+          "inicio": 1.92,
+          "fim": 2.08,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "criar",
+          "inicio": 2.08,
+          "fim": 2.36,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 2.36,
+          "fim": 2.44,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "ecossistema.",
+          "inicio": 2.44,
+          "fim": 3.08,
+          "probabilidade": 0.974
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "E",
+      "inicio": 0.0,
+      "fim": 0.4,
+      "probabilidade": 0.753
+    },
+    {
+      "palavra": "não",
+      "inicio": 0.4,
+      "fim": 0.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 0.6,
+      "fim": 0.74,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "apenas",
+      "inicio": 0.74,
+      "fim": 1.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 1.14,
+      "fim": 1.32,
+      "probabilidade": 0.491
+    },
+    {
+      "palavra": "procedimento,",
+      "inicio": 1.32,
+      "fim": 1.88,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "é",
+      "inicio": 1.92,
+      "fim": 2.08,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "criar",
+      "inicio": 2.08,
+      "fim": 2.36,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 2.36,
+      "fim": 2.44,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "ecossistema.",
+      "inicio": 2.44,
+      "fim": 3.08,
+      "probabilidade": 0.974
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.44,
+      "texto": "E não é apenas um procedimento, é criar um"
+    },
+    {
+      "inicio": 2.44,
+      "fim": 3.08,
+      "texto": "ecossistema."
+    }
+  ]
+}

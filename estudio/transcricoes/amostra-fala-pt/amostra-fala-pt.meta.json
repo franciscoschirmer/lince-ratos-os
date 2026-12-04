@@ -1,0 +1,20 @@
+{
+  "fonte": "originais\\amostra-fala-pt.mp4",
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 16.0,
+  "tempo_carga_s": 9.3,
+  "tempo_transcricao_s": 2.6,
+  "velocidade": "6.1x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\amostra-fala-pt\\amostra-fala-pt.txt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\amostra-fala-pt\\amostra-fala-pt.srt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\amostra-fala-pt\\amostra-fala-pt.vtt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\amostra-fala-pt\\amostra-fala-pt.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

@@ -1,0 +1,416 @@
+{
+  "fonte": "NUMEROS\\voz\\n2.wav",
+  "duracao": 9.64,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 2.18,
+      "texto": "Esse paciente fez um segundo aumento peniano.",
+      "prob_sem_fala": 0.007,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "Esse",
+          "inicio": 0.0,
+          "fim": 0.3,
+          "probabilidade": 0.921
+        },
+        {
+          "palavra": "paciente",
+          "inicio": 0.3,
+          "fim": 0.8,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "fez",
+          "inicio": 0.8,
+          "fim": 1.16,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "um",
+          "inicio": 1.16,
+          "fim": 1.32,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "segundo",
+          "inicio": 1.32,
+          "fim": 1.64,
+          "probabilidade": 0.961
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 1.64,
+          "fim": 1.86,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "peniano.",
+          "inicio": 1.86,
+          "fim": 2.18,
+          "probabilidade": 0.74
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 2.26,
+      "fim": 5.56,
+      "texto": "Ele tinha feito há três meses atrás e ele aumentou dois centímetros,",
+      "prob_sem_fala": 0.007,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "Ele",
+          "inicio": 2.26,
+          "fim": 2.32,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "tinha",
+          "inicio": 2.32,
+          "fim": 2.42,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "feito",
+          "inicio": 2.42,
+          "fim": 2.62,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "há",
+          "inicio": 2.62,
+          "fim": 2.74,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "três",
+          "inicio": 2.74,
+          "fim": 2.96,
+          "probabilidade": 0.554
+        },
+        {
+          "palavra": "meses",
+          "inicio": 2.96,
+          "fim": 3.62,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "atrás",
+          "inicio": 3.62,
+          "fim": 3.92,
+          "probabilidade": 0.946
+        },
+        {
+          "palavra": "e",
+          "inicio": 3.92,
+          "fim": 4.04,
+          "probabilidade": 0.693
+        },
+        {
+          "palavra": "ele",
+          "inicio": 4.04,
+          "fim": 4.1,
+          "probabilidade": 0.821
+        },
+        {
+          "palavra": "aumentou",
+          "inicio": 4.1,
+          "fim": 5.02,
+          "probabilidade": 0.673
+        },
+        {
+          "palavra": "dois",
+          "inicio": 5.02,
+          "fim": 5.2,
+          "probabilidade": 0.758
+        },
+        {
+          "palavra": "centímetros,",
+          "inicio": 5.2,
+          "fim": 5.56,
+          "probabilidade": 0.986
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 5.62,
+      "fim": 6.32,
+      "texto": "queria um pouquinho mais.",
+      "prob_sem_fala": 0.007,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "queria",
+          "inicio": 5.62,
+          "fim": 5.74,
+          "probabilidade": 0.91
+        },
+        {
+          "palavra": "um",
+          "inicio": 5.74,
+          "fim": 5.88,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "pouquinho",
+          "inicio": 5.88,
+          "fim": 6.08,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "mais.",
+          "inicio": 6.08,
+          "fim": 6.32,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 8.0,
+      "fim": 9.34,
+      "texto": "Aumentou, foi 10 mil reais.",
+      "prob_sem_fala": 0.007,
+      "logprob_medio": -0.213,
+      "palavras": [
+        {
+          "palavra": "Aumentou,",
+          "inicio": 8.0,
+          "fim": 8.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "foi",
+          "inicio": 8.42,
+          "fim": 8.6,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "10",
+          "inicio": 8.6,
+          "fim": 8.92,
+          "probabilidade": 0.637
+        },
+        {
+          "palavra": "mil",
+          "inicio": 8.92,
+          "fim": 9.14,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "reais.",
+          "inicio": 9.14,
+          "fim": 9.34,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Esse",
+      "inicio": 0.0,
+      "fim": 0.3,
+      "probabilidade": 0.921
+    },
+    {
+      "palavra": "paciente",
+      "inicio": 0.3,
+      "fim": 0.8,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "fez",
+      "inicio": 0.8,
+      "fim": 1.16,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "um",
+      "inicio": 1.16,
+      "fim": 1.32,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "segundo",
+      "inicio": 1.32,
+      "fim": 1.64,
+      "probabilidade": 0.961
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 1.64,
+      "fim": 1.86,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "peniano.",
+      "inicio": 1.86,
+      "fim": 2.18,
+      "probabilidade": 0.74
+    },
+    {
+      "palavra": "Ele",
+      "inicio": 2.26,
+      "fim": 2.32,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "tinha",
+      "inicio": 2.32,
+      "fim": 2.42,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "feito",
+      "inicio": 2.42,
+      "fim": 2.62,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "há",
+      "inicio": 2.62,
+      "fim": 2.74,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "três",
+      "inicio": 2.74,
+      "fim": 2.96,
+      "probabilidade": 0.554
+    },
+    {
+      "palavra": "meses",
+      "inicio": 2.96,
+      "fim": 3.62,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "atrás",
+      "inicio": 3.62,
+      "fim": 3.92,
+      "probabilidade": 0.946
+    },
+    {
+      "palavra": "e",
+      "inicio": 3.92,
+      "fim": 4.04,
+      "probabilidade": 0.693
+    },
+    {
+      "palavra": "ele",
+      "inicio": 4.04,
+      "fim": 4.1,
+      "probabilidade": 0.821
+    },
+    {
+      "palavra": "aumentou",
+      "inicio": 4.1,
+      "fim": 5.02,
+      "probabilidade": 0.673
+    },
+    {
+      "palavra": "dois",
+      "inicio": 5.02,
+      "fim": 5.2,
+      "probabilidade": 0.758
+    },
+    {
+      "palavra": "centímetros,",
+      "inicio": 5.2,
+      "fim": 5.56,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "queria",
+      "inicio": 5.62,
+      "fim": 5.74,
+      "probabilidade": 0.91
+    },
+    {
+      "palavra": "um",
+      "inicio": 5.74,
+      "fim": 5.88,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "pouquinho",
+      "inicio": 5.88,
+      "fim": 6.08,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "mais.",
+      "inicio": 6.08,
+      "fim": 6.32,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Aumentou,",
+      "inicio": 8.0,
+      "fim": 8.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "foi",
+      "inicio": 8.42,
+      "fim": 8.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "10",
+      "inicio": 8.6,
+      "fim": 8.92,
+      "probabilidade": 0.637
+    },
+    {
+      "palavra": "mil",
+      "inicio": 8.92,
+      "fim": 9.14,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "reais.",
+      "inicio": 9.14,
+      "fim": 9.34,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.86,
+      "texto": "Esse paciente fez um segundo aumento"
+    },
+    {
+      "inicio": 1.86,
+      "fim": 3.62,
+      "texto": "peniano. Ele tinha feito há três meses"
+    },
+    {
+      "inicio": 3.62,
+      "fim": 5.56,
+      "texto": "atrás e ele aumentou dois centímetros,"
+    },
+    {
+      "inicio": 5.62,
+      "fim": 6.32,
+      "texto": "queria um pouquinho mais."
+    },
+    {
+      "inicio": 8.0,
+      "fim": 9.34,
+      "texto": "Aumentou, foi 10 mil reais."
+    }
+  ]
+}

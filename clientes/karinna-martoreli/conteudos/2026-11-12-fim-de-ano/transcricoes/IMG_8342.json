@@ -1,0 +1,220 @@
+{
+ "duracao": 13.96,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 1.0,
+   "txt": "Então,"
+  },
+  {
+   "i": 1,
+   "ini": 1.08,
+   "fim": 1.16,
+   "txt": "se"
+  },
+  {
+   "i": 2,
+   "ini": 1.16,
+   "fim": 1.2,
+   "txt": "a"
+  },
+  {
+   "i": 3,
+   "ini": 1.2,
+   "fim": 1.54,
+   "txt": "consulta"
+  },
+  {
+   "i": 4,
+   "ini": 1.54,
+   "fim": 1.64,
+   "txt": "do"
+  },
+  {
+   "i": 5,
+   "ini": 1.64,
+   "fim": 1.82,
+   "txt": "seu"
+  },
+  {
+   "i": 6,
+   "ini": 1.82,
+   "fim": 2.0,
+   "txt": "filho"
+  },
+  {
+   "i": 7,
+   "ini": 2.0,
+   "fim": 2.2,
+   "txt": "ficou"
+  },
+  {
+   "i": 8,
+   "ini": 2.2,
+   "fim": 2.82,
+   "txt": "pendente"
+  },
+  {
+   "i": 9,
+   "ini": 2.82,
+   "fim": 3.08,
+   "txt": "durante"
+  },
+  {
+   "i": 10,
+   "ini": 3.08,
+   "fim": 3.44,
+   "txt": "esse"
+  },
+  {
+   "i": 11,
+   "ini": 3.44,
+   "fim": 3.64,
+   "txt": "ano,"
+  },
+  {
+   "i": 12,
+   "ini": 4.06,
+   "fim": 4.3,
+   "txt": "aproveite"
+  },
+  {
+   "i": 13,
+   "ini": 4.3,
+   "fim": 4.48,
+   "txt": "as"
+  },
+  {
+   "i": 14,
+   "ini": 4.48,
+   "fim": 4.9,
+   "txt": "séries."
+  },
+  {
+   "i": 15,
+   "ini": 5.2,
+   "fim": 5.54,
+   "txt": "Estamos"
+  },
+  {
+   "i": 16,
+   "ini": 5.54,
+   "fim": 6.16,
+   "txt": "organizando"
+  },
+  {
+   "i": 17,
+   "ini": 6.16,
+   "fim": 6.26,
+   "txt": "os"
+  },
+  {
+   "i": 18,
+   "ini": 6.26,
+   "fim": 6.82,
+   "txt": "atendimentos"
+  },
+  {
+   "i": 19,
+   "ini": 6.82,
+   "fim": 7.12,
+   "txt": "deste"
+  },
+  {
+   "i": 20,
+   "ini": 7.12,
+   "fim": 7.54,
+   "txt": "período,"
+  },
+  {
+   "i": 21,
+   "ini": 7.9,
+   "fim": 8.5,
+   "txt": "chame"
+  },
+  {
+   "i": 22,
+   "ini": 8.5,
+   "fim": 8.82,
+   "txt": "a"
+  },
+  {
+   "i": 23,
+   "ini": 8.82,
+   "fim": 8.94,
+   "txt": "minha"
+  },
+  {
+   "i": 24,
+   "ini": 8.94,
+   "fim": 9.48,
+   "txt": "equipe"
+  },
+  {
+   "i": 25,
+   "ini": 9.48,
+   "fim": 9.9,
+   "txt": "e"
+  },
+  {
+   "i": 26,
+   "ini": 9.9,
+   "fim": 10.28,
+   "txt": "verifique"
+  },
+  {
+   "i": 27,
+   "ini": 10.28,
+   "fim": 10.66,
+   "txt": "melhor"
+  },
+  {
+   "i": 28,
+   "ini": 10.66,
+   "fim": 11.0,
+   "txt": "horário"
+  },
+  {
+   "i": 29,
+   "ini": 11.0,
+   "fim": 11.18,
+   "txt": "para"
+  },
+  {
+   "i": 30,
+   "ini": 11.18,
+   "fim": 11.52,
+   "txt": "vocês."
+  },
+  {
+   "i": 31,
+   "ini": 12.08,
+   "fim": 12.4,
+   "txt": "Estou"
+  },
+  {
+   "i": 32,
+   "ini": 12.4,
+   "fim": 12.74,
+   "txt": "esperando!"
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.9,
+   "txt": "Então, se a consulta do seu filho ficou pendente durante esse ano, aproveite as séries."
+  },
+  {
+   "ini": 5.2,
+   "fim": 11.52,
+   "txt": "Estamos organizando os atendimentos deste período, chame a minha equipe e verifique melhor horário para vocês."
+  },
+  {
+   "ini": 12.08,
+   "fim": 12.74,
+   "txt": "Estou esperando!"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "fonte": "PROVA\\voz\\q01.wav",
+  "duracao": 2.81,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 1.04,
+      "fim": 2.44,
+      "texto": "Acabamos de palestrar aqui no Core.",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.137,
+      "palavras": [
+        {
+          "palavra": "Acabamos",
+          "inicio": 1.04,
+          "fim": 1.36,
+          "probabilidade": 0.94
+        },
+        {
+          "palavra": "de",
+          "inicio": 1.36,
+          "fim": 1.46,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "palestrar",
+          "inicio": 1.46,
+          "fim": 1.9,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 1.9,
+          "fim": 2.06,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "no",
+          "inicio": 2.06,
+          "fim": 2.18,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Core.",
+          "inicio": 2.18,
+          "fim": 2.44,
+          "probabilidade": 0.547
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Acabamos",
+      "inicio": 1.04,
+      "fim": 1.36,
+      "probabilidade": 0.94
+    },
+    {
+      "palavra": "de",
+      "inicio": 1.36,
+      "fim": 1.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "palestrar",
+      "inicio": 1.46,
+      "fim": 1.9,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 1.9,
+      "fim": 2.06,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "no",
+      "inicio": 2.06,
+      "fim": 2.18,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Core.",
+      "inicio": 2.18,
+      "fim": 2.44,
+      "probabilidade": 0.547
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 1.04,
+      "fim": 2.44,
+      "texto": "Acabamos de palestrar aqui no Core."
+    }
+  ]
+}

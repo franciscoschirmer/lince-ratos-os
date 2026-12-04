@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+      #root { position: relative; width: 100%; height: 100%; }
+      .lockup { position: absolute; left: 0; top: 0; width: 1080px; }
+      .linha { display: block; white-space: nowrap; line-height: 1.05; text-shadow: 0 2px 10px rgba(0,0,0,0.55), 0 0 30px rgba(0,0,0,0.25); }
+      .pequeno { font-family: "Inter", sans-serif; font-weight: 500; font-size: 60px; color: #fff; letter-spacing: -0.01em; }
+      .pequeno .m { display: inline-block; overflow: hidden; vertical-align: bottom; margin-right: 0.28em; padding: 0.06em 0 0.02em; }
+      .pequeno .w { display: inline-block; opacity: 0; will-change: transform, opacity; }
+      .serif { font-family: "Playfair Display", serif; font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+      .bold { font-family: "Inter", sans-serif; font-weight: 700; letter-spacing: -0.03em; }
+      .grande { display: inline-block; opacity: 0; transform-origin: 0% 70%; will-change: transform, filter, opacity, letter-spacing; }
+      .lockup .bloco { will-change: transform, opacity; }
+      .atras { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; letter-spacing: -0.02em; line-height: 1; }
+      .atras .g { display: inline-block; opacity: 0; transform-origin: 50% 50%; }
+      #cartela { position: absolute; inset: 0; background: #000; font-family: "Inter", sans-serif; color: #fff; text-align: center; }
+      #cartela .el { position: absolute; left: 0; width: 1080px; opacity: 0; }
+      #cartela .marca { top: 520px; font-size: 32px; font-weight: 500; letter-spacing: 0.42em; color: #D0D0CE; padding-left: 0.42em; }
+      #cartela .nome { top: 582px; font-size: 30px; font-weight: 400; color: #D0D0CE; }
+      #cartela .fio { top: 720px; left: 480px; width: 120px; height: 2px; background: #DDB15B; transform-origin: 50% 50%; }
+      #cartela .workshop { top: 790px; font-size: 150px; font-weight: 700; letter-spacing: 0.01em; line-height: 1; }
+      #cartela .aovivo { top: 962px; font-size: 44px; font-weight: 500; letter-spacing: 0.42em; padding-left: 0.42em; }
+      #cartela .data { top: 1070px; font-family: "Playfair Display", serif; font-style: italic; font-weight: 700; font-size: 118px; color: #DDB15B; line-height: 1; }
+      #cartela .cta { top: 1290px; font-size: 34px; font-weight: 400; letter-spacing: 0.06em; color: #D0D0CE; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="50.700" data-fps="30" data-width="1080" data-height="1920">
+      <div id="lk0" class="clip lockup" data-start="1.900" data-duration="3.700" data-track-index="0" style="transform: translate(80px, 1000px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk0-l0-w0" class="w">O homem está</span></span><span class="m"><span id="lk0-l0-w1" class="w">cada vez</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk0-l1-g" class="grande serif" style="font-size:176px;color:#FFFFFF">procurando</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:4px"><span class="m"><span id="lk0-l2-w0" class="w">mais a sua saúde</span></span></div>
+      </div>
+      <div id="lk1" class="clip lockup" data-start="8.700" data-duration="3.700" data-track-index="0" style="transform: translate(80px, 1000px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk1-l0-w0" class="w">Imagine ter</span></span><span class="m"><span id="lk1-l0-w1" class="w">um aumento</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk1-l1-g" class="grande serif" style="font-size:150px;color:#FFFFFF">desse público</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:4px"><span class="m"><span id="lk1-l2-w0" class="w">que você não tem</span></span><span class="m"><span id="lk1-l2-w1" class="w">normalmente</span></span></div>
+      </div>
+      <div id="lk2" class="clip lockup" data-start="14.950" data-duration="4.050" data-track-index="0" style="transform: translate(80px, 700px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk2-l0-w0" class="w">além desse público</span></span><span class="m"><span id="lk2-l0-w1" class="w">ter uma</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk2-l1-g" class="grande serif" style="font-size:200px;color:#FFFFFF">esteira</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:4px"><span class="m"><span id="lk2-l2-w0" class="w">de procedimentos</span></span><span class="m"><span id="lk2-l2-w1" class="w">pra realizar com eles</span></span></div>
+      </div>
+      <div id="lk3" class="clip lockup" data-start="22.450" data-duration="3.450" data-track-index="0" style="transform: translate(80px, 1000px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;font-size:64px"><span class="m"><span id="lk3-l0-w0" class="w">emagrece</span></span><span class="m"><span id="lk3-l0-w1" class="w">· hormonal</span></span><span class="m"><span id="lk3-l0-w2" class="w">· procedimento</span></span></div>
+      </div>
+      <div id="lk4" class="clip lockup" data-start="26.600" data-duration="5.800" data-track-index="0" style="transform: translate(80px, 760px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk4-l0-w0" class="w">é criar um</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk4-l1-g" class="grande serif" style="font-size:160px;color:#C9A96E">ecossistema</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:4px"><span class="m"><span id="lk4-l2-w0" class="w">nesse seu consultório</span></span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:24px"><span class="m"><span id="lk4-l3-w0" class="w">onde o paciente chega</span></span><span class="m"><span id="lk4-l3-w1" class="w">por um procedimento</span></span></div>
+      </div>
+      <div id="lk5" class="clip lockup" data-start="32.500" data-duration="3.900" data-track-index="0" style="transform: translate(80px, 1000px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk5-l0-w0" class="w">causa uma</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk5-l1-g" class="grande bold" style="font-size:130px;color:#FFFFFF">fidelização</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:4px"><span class="m"><span id="lk5-l2-w0" class="w">ele traz</span></span><span class="m"><span id="lk5-l2-w1" class="w">recorrência</span></span></div>
+      </div>
+      <div id="lk6" class="clip lockup" data-start="40.050" data-duration="3.630" data-track-index="0" style="transform: translate(80px, 700px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk6-l0-w0" class="w">pra poder fazer você</span></span><span class="m"><span id="lk6-l0-w1" class="w">se tornar</span></span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk6-l1-w0" class="w">o doutor</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk6-l2-g" class="grande serif" style="font-size:230px;color:#C9A96E">potência</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:right;width:660px;margin-top:4px"><span class="m"><span id="lk6-l3-w0" class="w">da sua região</span></span></div>
+      </div>
+      <div id="lk7" class="clip lockup" data-start="43.690" data-duration="3.010" data-track-index="0" style="transform: translate(80px, 960px);">
+        <div class="linha pequeno" style="width:940px;text-align:left;"><span class="m"><span id="lk7-l0-w0" class="w">É como</span></span><span class="m"><span id="lk7-l0-w1" class="w">eu sou</span></span></div>
+        <div class="linha" style="width:940px;text-align:left;"><span id="lk7-l1-g" class="grande bold" style="font-size:150px;color:#FFFFFF">conhecido</span></div>
+        <div class="linha pequeno" style="width:940px;text-align:left;margin-top:4px"><span class="m"><span id="lk7-l2-w0" class="w">lá na região,</span></span><span class="m"><span id="lk7-l2-w1" class="w">o doutor</span></span><span class="m"><span id="lk7-l2-w2" class="w">potência</span></span></div>
+      </div>
+      <div id="cartela" class="clip" data-start="46.700" data-duration="4.000" data-track-index="1">
+        <div id="ct-marca" class="el marca">POTÊNCIA MÉDICA</div>
+        <div id="ct-nome" class="el nome">Dr. Luis Henrique Nunes</div>
+        <div id="ct-fio" class="el fio"></div>
+        <div id="ct-workshop" class="el workshop">WORKSHOP</div>
+        <div id="ct-aovivo" class="el aovivo">AO VIVO</div>
+        <div id="ct-data" class="el data">07.12 · 20h</div>
+        <div id="ct-cta" class="el cta">Inscreva-se</div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#lk0-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 1.680);
+    tl.fromTo("#lk0-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 2.080);
+    tl.fromTo("#lk0-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 2.340);
+    tl.fromTo("#lk0-l2-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 2.760);
+    tl.fromTo("#lk1-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 8.620);
+    tl.fromTo("#lk1-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 9.920);
+    tl.fromTo("#lk1-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 10.540);
+    tl.fromTo("#lk1-l2-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 11.180);
+    tl.fromTo("#lk1-l2-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 12.060);
+    tl.fromTo("#lk2-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 14.980);
+    tl.fromTo("#lk2-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 15.800);
+    tl.fromTo("#lk2-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 16.040);
+    tl.fromTo("#lk2-l2-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 16.520);
+    tl.fromTo("#lk2-l2-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 17.200);
+    tl.fromTo("#lk3-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 22.500);
+    tl.fromTo("#lk3-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 23.900);
+    tl.fromTo("#lk3-l0-w2", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 25.060);
+    tl.fromTo("#lk4-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 26.720);
+    tl.fromTo("#lk4-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 27.520);
+    tl.fromTo("#lk4-l2-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 28.480);
+    tl.fromTo("#lk4-l3-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 30.960);
+    tl.fromTo("#lk4-l3-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 32.100);
+    tl.fromTo("#lk5-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 33.980);
+    tl.fromTo("#lk5-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 34.660);
+    tl.fromTo("#lk5-l2-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 35.280);
+    tl.fromTo("#lk5-l2-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 35.660);
+    tl.fromTo("#lk6-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 40.110);
+    tl.fromTo("#lk6-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 41.310);
+    tl.fromTo("#lk6-l1-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 41.970);
+    tl.fromTo("#lk6-l2-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 42.470);
+    tl.fromTo("#lk6-l3-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 43.010);
+    tl.fromTo("#lk7-l0-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 43.730);
+    tl.fromTo("#lk7-l0-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 43.930);
+    tl.fromTo("#lk7-l1-g", { opacity: 0, scale: 0.62, filter: "blur(16px)", letterSpacing: "0.18em" }, { opacity: 1, scale: 1, filter: "blur(0px)", letterSpacing: "-0.02em", duration: 0.34, ease: "back.out(1.7)" }, 44.070);
+    tl.fromTo("#lk7-l2-w0", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 44.690);
+    tl.fromTo("#lk7-l2-w1", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 45.690);
+    tl.fromTo("#lk7-l2-w2", { opacity: 0, yPercent: 110 }, { opacity: 1, yPercent: 0, duration: 0.26, ease: "power4.out" }, 45.910);
+    tl.fromTo("#ct-workshop", { opacity: 0, scale: 1.18, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.220, ease: "power3.out" }, 46.800);
+    tl.fromTo("#ct-aovivo", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.30, ease: "power3.out" }, 47.000);
+    tl.fromTo("#ct-fio", { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.40, ease: "power3.out" }, 47.000);
+    tl.fromTo("#ct-marca", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 47.120);
+    tl.fromTo("#ct-nome", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 47.200);
+    tl.fromTo("#ct-data", { opacity: 0, scale: 1.18, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.220, ease: "power3.out" }, 47.320);
+    tl.fromTo("#ct-cta", { opacity: 0 }, { opacity: 1, duration: 0.40, ease: "power2.out" }, 47.750);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

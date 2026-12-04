@@ -1,0 +1,585 @@
+{
+  "fonte": "F6\\voz\\pg1.wav",
+  "duracao": 11.68,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 1.92,
+      "texto": "e mulheres desejam ter o aumento",
+      "prob_sem_fala": 0.065,
+      "logprob_medio": -0.091,
+      "palavras": [
+        {
+          "palavra": "e",
+          "inicio": 0.0,
+          "fim": 0.16,
+          "probabilidade": 0.424
+        },
+        {
+          "palavra": "mulheres",
+          "inicio": 0.16,
+          "fim": 0.5,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "desejam",
+          "inicio": 0.5,
+          "fim": 1.32,
+          "probabilidade": 0.763
+        },
+        {
+          "palavra": "ter",
+          "inicio": 1.32,
+          "fim": 1.52,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "o",
+          "inicio": 1.52,
+          "fim": 1.62,
+          "probabilidade": 0.803
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 1.62,
+          "fim": 1.92,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 1.92,
+      "fim": 4.28,
+      "texto": "do público masculino no seu consultório",
+      "prob_sem_fala": 0.065,
+      "logprob_medio": -0.091,
+      "palavras": [
+        {
+          "palavra": "do",
+          "inicio": 1.92,
+          "fim": 2.64,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "público",
+          "inicio": 2.64,
+          "fim": 2.96,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "masculino",
+          "inicio": 2.96,
+          "fim": 3.56,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "no",
+          "inicio": 3.56,
+          "fim": 3.62,
+          "probabilidade": 0.934
+        },
+        {
+          "palavra": "seu",
+          "inicio": 3.62,
+          "fim": 3.76,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "consultório",
+          "inicio": 3.76,
+          "fim": 4.28,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 4.28,
+      "fim": 6.08,
+      "texto": "e muitas vezes é o homem que faz",
+      "prob_sem_fala": 0.065,
+      "logprob_medio": -0.091,
+      "palavras": [
+        {
+          "palavra": "e",
+          "inicio": 4.28,
+          "fim": 4.54,
+          "probabilidade": 0.784
+        },
+        {
+          "palavra": "muitas",
+          "inicio": 4.54,
+          "fim": 4.78,
+          "probabilidade": 0.887
+        },
+        {
+          "palavra": "vezes",
+          "inicio": 4.78,
+          "fim": 4.98,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "é",
+          "inicio": 4.98,
+          "fim": 5.08,
+          "probabilidade": 0.83
+        },
+        {
+          "palavra": "o",
+          "inicio": 5.08,
+          "fim": 5.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "homem",
+          "inicio": 5.14,
+          "fim": 5.46,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 5.46,
+          "fim": 5.54,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "faz",
+          "inicio": 5.54,
+          "fim": 6.08,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 6.08,
+      "fim": 7.68,
+      "texto": "o pagamento ali e tudo, quem sabe",
+      "prob_sem_fala": 0.065,
+      "logprob_medio": -0.091,
+      "palavras": [
+        {
+          "palavra": "o",
+          "inicio": 6.08,
+          "fim": 6.22,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "pagamento",
+          "inicio": 6.22,
+          "fim": 6.68,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ali",
+          "inicio": 6.68,
+          "fim": 6.84,
+          "probabilidade": 0.94
+        },
+        {
+          "palavra": "e",
+          "inicio": 6.84,
+          "fim": 6.9,
+          "probabilidade": 0.367
+        },
+        {
+          "palavra": "tudo,",
+          "inicio": 6.9,
+          "fim": 7.08,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "quem",
+          "inicio": 7.2,
+          "fim": 7.42,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "sabe",
+          "inicio": 7.42,
+          "fim": 7.68,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "inicio": 7.68,
+      "fim": 9.84,
+      "texto": "se atraindo esse marido para o seu consultório",
+      "prob_sem_fala": 0.065,
+      "logprob_medio": -0.091,
+      "palavras": [
+        {
+          "palavra": "se",
+          "inicio": 7.68,
+          "fim": 7.98,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "atraindo",
+          "inicio": 7.98,
+          "fim": 8.4,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "esse",
+          "inicio": 8.4,
+          "fim": 8.52,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "marido",
+          "inicio": 8.52,
+          "fim": 8.94,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "para",
+          "inicio": 8.94,
+          "fim": 9.06,
+          "probabilidade": 0.834
+        },
+        {
+          "palavra": "o",
+          "inicio": 9.06,
+          "fim": 9.18,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "seu",
+          "inicio": 9.18,
+          "fim": 9.36,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "consultório",
+          "inicio": 9.36,
+          "fim": 9.84,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "inicio": 9.84,
+      "fim": 11.44,
+      "texto": "aumenta o seu faturamento também",
+      "prob_sem_fala": 0.065,
+      "logprob_medio": -0.091,
+      "palavras": [
+        {
+          "palavra": "aumenta",
+          "inicio": 9.84,
+          "fim": 10.54,
+          "probabilidade": 0.712
+        },
+        {
+          "palavra": "o",
+          "inicio": 10.54,
+          "fim": 10.6,
+          "probabilidade": 0.927
+        },
+        {
+          "palavra": "seu",
+          "inicio": 10.6,
+          "fim": 10.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "faturamento",
+          "inicio": 10.7,
+          "fim": 11.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "também",
+          "inicio": 11.14,
+          "fim": 11.44,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "e",
+      "inicio": 0.0,
+      "fim": 0.16,
+      "probabilidade": 0.424
+    },
+    {
+      "palavra": "mulheres",
+      "inicio": 0.16,
+      "fim": 0.5,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "desejam",
+      "inicio": 0.5,
+      "fim": 1.32,
+      "probabilidade": 0.763
+    },
+    {
+      "palavra": "ter",
+      "inicio": 1.32,
+      "fim": 1.52,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "o",
+      "inicio": 1.52,
+      "fim": 1.62,
+      "probabilidade": 0.803
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 1.62,
+      "fim": 1.92,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "do",
+      "inicio": 1.92,
+      "fim": 2.64,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "público",
+      "inicio": 2.64,
+      "fim": 2.96,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "masculino",
+      "inicio": 2.96,
+      "fim": 3.56,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "no",
+      "inicio": 3.56,
+      "fim": 3.62,
+      "probabilidade": 0.934
+    },
+    {
+      "palavra": "seu",
+      "inicio": 3.62,
+      "fim": 3.76,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "consultório",
+      "inicio": 3.76,
+      "fim": 4.28,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "e",
+      "inicio": 4.28,
+      "fim": 4.54,
+      "probabilidade": 0.784
+    },
+    {
+      "palavra": "muitas",
+      "inicio": 4.54,
+      "fim": 4.78,
+      "probabilidade": 0.887
+    },
+    {
+      "palavra": "vezes",
+      "inicio": 4.78,
+      "fim": 4.98,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "é",
+      "inicio": 4.98,
+      "fim": 5.08,
+      "probabilidade": 0.83
+    },
+    {
+      "palavra": "o",
+      "inicio": 5.08,
+      "fim": 5.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "homem",
+      "inicio": 5.14,
+      "fim": 5.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 5.46,
+      "fim": 5.54,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "faz",
+      "inicio": 5.54,
+      "fim": 6.08,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "o",
+      "inicio": 6.08,
+      "fim": 6.22,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "pagamento",
+      "inicio": 6.22,
+      "fim": 6.68,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ali",
+      "inicio": 6.68,
+      "fim": 6.84,
+      "probabilidade": 0.94
+    },
+    {
+      "palavra": "e",
+      "inicio": 6.84,
+      "fim": 6.9,
+      "probabilidade": 0.367
+    },
+    {
+      "palavra": "tudo,",
+      "inicio": 6.9,
+      "fim": 7.08,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "quem",
+      "inicio": 7.2,
+      "fim": 7.42,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "sabe",
+      "inicio": 7.42,
+      "fim": 7.68,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "se",
+      "inicio": 7.68,
+      "fim": 7.98,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "atraindo",
+      "inicio": 7.98,
+      "fim": 8.4,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "esse",
+      "inicio": 8.4,
+      "fim": 8.52,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "marido",
+      "inicio": 8.52,
+      "fim": 8.94,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "para",
+      "inicio": 8.94,
+      "fim": 9.06,
+      "probabilidade": 0.834
+    },
+    {
+      "palavra": "o",
+      "inicio": 9.06,
+      "fim": 9.18,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "seu",
+      "inicio": 9.18,
+      "fim": 9.36,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "consultório",
+      "inicio": 9.36,
+      "fim": 9.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aumenta",
+      "inicio": 9.84,
+      "fim": 10.54,
+      "probabilidade": 0.712
+    },
+    {
+      "palavra": "o",
+      "inicio": 10.54,
+      "fim": 10.6,
+      "probabilidade": 0.927
+    },
+    {
+      "palavra": "seu",
+      "inicio": 10.6,
+      "fim": 10.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "faturamento",
+      "inicio": 10.7,
+      "fim": 11.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "também",
+      "inicio": 11.14,
+      "fim": 11.44,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.64,
+      "texto": "e mulheres desejam ter o aumento do"
+    },
+    {
+      "inicio": 2.64,
+      "fim": 4.54,
+      "texto": "público masculino no seu consultório e"
+    },
+    {
+      "inicio": 4.54,
+      "fim": 6.68,
+      "texto": "muitas vezes é o homem que faz o pagamento"
+    },
+    {
+      "inicio": 6.68,
+      "fim": 8.52,
+      "texto": "ali e tudo, quem sabe se atraindo esse"
+    },
+    {
+      "inicio": 8.52,
+      "fim": 10.6,
+      "texto": "marido para o seu consultório aumenta o"
+    },
+    {
+      "inicio": 10.6,
+      "fim": 11.44,
+      "texto": "seu faturamento também"
+    }
+  ]
+}

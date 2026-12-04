@@ -1,0 +1,232 @@
+{
+  "fonte": "MANIFESTO\\voz\\m03.wav",
+  "duracao": 6.46,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 6.3,
+      "texto": "Então o paciente roda aqui no seu consultório, emagrece, faz a parte hormonal, faz um procedimento.",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.132,
+      "palavras": [
+        {
+          "palavra": "Então",
+          "inicio": 0.0,
+          "fim": 0.12,
+          "probabilidade": 0.949
+        },
+        {
+          "palavra": "o",
+          "inicio": 0.12,
+          "fim": 0.18,
+          "probabilidade": 0.419
+        },
+        {
+          "palavra": "paciente",
+          "inicio": 0.18,
+          "fim": 0.58,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "roda",
+          "inicio": 0.58,
+          "fim": 1.28,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 1.28,
+          "fim": 1.48,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "no",
+          "inicio": 1.48,
+          "fim": 1.64,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "seu",
+          "inicio": 1.64,
+          "fim": 1.86,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "consultório,",
+          "inicio": 1.86,
+          "fim": 3.26,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "emagrece,",
+          "inicio": 3.3,
+          "fim": 4.08,
+          "probabilidade": 0.827
+        },
+        {
+          "palavra": "faz",
+          "inicio": 4.2,
+          "fim": 4.44,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 4.44,
+          "fim": 4.5,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "parte",
+          "inicio": 4.5,
+          "fim": 4.7,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "hormonal,",
+          "inicio": 4.7,
+          "fim": 5.16,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "faz",
+          "inicio": 5.28,
+          "fim": 5.68,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 5.68,
+          "fim": 5.86,
+          "probabilidade": 0.87
+        },
+        {
+          "palavra": "procedimento.",
+          "inicio": 5.86,
+          "fim": 6.3,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Então",
+      "inicio": 0.0,
+      "fim": 0.12,
+      "probabilidade": 0.949
+    },
+    {
+      "palavra": "o",
+      "inicio": 0.12,
+      "fim": 0.18,
+      "probabilidade": 0.419
+    },
+    {
+      "palavra": "paciente",
+      "inicio": 0.18,
+      "fim": 0.58,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "roda",
+      "inicio": 0.58,
+      "fim": 1.28,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 1.28,
+      "fim": 1.48,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "no",
+      "inicio": 1.48,
+      "fim": 1.64,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "seu",
+      "inicio": 1.64,
+      "fim": 1.86,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "consultório,",
+      "inicio": 1.86,
+      "fim": 3.26,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "emagrece,",
+      "inicio": 3.3,
+      "fim": 4.08,
+      "probabilidade": 0.827
+    },
+    {
+      "palavra": "faz",
+      "inicio": 4.2,
+      "fim": 4.44,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 4.44,
+      "fim": 4.5,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "parte",
+      "inicio": 4.5,
+      "fim": 4.7,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "hormonal,",
+      "inicio": 4.7,
+      "fim": 5.16,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "faz",
+      "inicio": 5.28,
+      "fim": 5.68,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 5.68,
+      "fim": 5.86,
+      "probabilidade": 0.87
+    },
+    {
+      "palavra": "procedimento.",
+      "inicio": 5.86,
+      "fim": 6.3,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.86,
+      "texto": "Então o paciente roda aqui no seu"
+    },
+    {
+      "inicio": 1.86,
+      "fim": 4.7,
+      "texto": "consultório, emagrece, faz a parte"
+    },
+    {
+      "inicio": 4.7,
+      "fim": 6.3,
+      "texto": "hormonal, faz um procedimento."
+    }
+  ]
+}

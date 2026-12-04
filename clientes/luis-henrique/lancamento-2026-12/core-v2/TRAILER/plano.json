@@ -1,0 +1,912 @@
+{
+ "nome": "Trailer · Doutor Potência",
+ "versao": 1,
+ "saida": "trailer-doutor-potencia-v1.mp4",
+ "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+ "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+ "planos": [
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 3.0,
+   "ini": 0.0,
+   "fim": 2.2,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281750_C673.mov",
+   "src": 0.0,
+   "ini": 2.2,
+   "fim": 4.3,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281752_C678.mov",
+   "src": 0.0,
+   "ini": 4.3,
+   "fim": 5.4,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281809_C700.mov",
+   "src": 0.5,
+   "ini": 5.4,
+   "fim": 6.8,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281801_C687.mov",
+   "src": 0.0,
+   "ini": 6.8,
+   "fim": 9.6,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281804_C690.mov",
+   "src": 2.5,
+   "ini": 9.6,
+   "fim": 13.6,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281806_C694.mov",
+   "src": 1.0,
+   "ini": 13.6,
+   "fim": 16.0,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 16.0,
+   "fim": 18.3
+  },
+  {
+   "arquivo": "A001_08281805_C691.mov",
+   "src": 18.0,
+   "ini": 18.3,
+   "fim": 20.0,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281807_C697.mov",
+   "src": 9.6,
+   "ini": 20.0,
+   "fim": 23.4,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281818_C701.mov",
+   "src": 0.0,
+   "ini": 23.4,
+   "fim": 25.3,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 25.3,
+   "fim": 27.0
+  },
+  {
+   "arquivo": "A001_08281818_C701.mov",
+   "src": 2.5,
+   "ini": 27.0,
+   "fim": 30.2,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 30.2,
+   "fim": 30.7
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 0.0,
+   "ini": 30.7,
+   "fim": 33.2,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 2.5,
+   "ini": 33.2,
+   "fim": 35.2,
+   "grade": "pb",
+   "zoom": [
+    1,
+    1
+   ],
+   "vel": 0.5
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 6.5,
+   "ini": 35.2,
+   "fim": 38.4,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281929_C729.mov",
+   "src": 0.0,
+   "ini": 38.4,
+   "fim": 42.0,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281912_C713.mov",
+   "src": 3.0,
+   "ini": 42.0,
+   "fim": 45.0,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281913_C716.mov",
+   "src": 2.0,
+   "ini": 45.0,
+   "fim": 51.0,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ],
+   "recorte": "auto"
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 20.0,
+   "ini": 51.0,
+   "fim": 54.0,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281913_C716.mov",
+   "src": 8.0,
+   "ini": 54.0,
+   "fim": 56.2,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281907_C702.mov",
+   "src": 2.0,
+   "ini": 56.2,
+   "fim": 58.6,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281937_C736.mov",
+   "src": 5.0,
+   "ini": 58.6,
+   "fim": 59.8,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "arquivo": "A001_08281802_C689.mov",
+   "src": 2.0,
+   "ini": 59.8,
+   "fim": 61.4,
+   "grade": "cor",
+   "zoom": [
+    1,
+    1
+   ],
+   "fade_out": 0.4
+  }
+ ],
+ "falas": [
+  {
+   "arquivo": "voz/p01.wav",
+   "ini": 0.3,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p02.wav",
+   "ini": 6.8,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p03.wav",
+   "ini": 13.7,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p04.wav",
+   "ini": 20.1,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p05.wav",
+   "ini": 27.0,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p07.wav",
+   "ini": 38.6,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p08.wav",
+   "ini": 42.2,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p09.wav",
+   "ini": 51.2,
+   "db": 0
+  }
+ ],
+ "legendas": [
+  {
+   "ini": 0.4,
+   "fim": 1.72,
+   "txt": "Quem de vocês deseja"
+  },
+  {
+   "ini": 1.76,
+   "fim": 4.46,
+   "txt": "ter algum {aumento} do"
+  },
+  {
+   "ini": 4.5,
+   "fim": 5.74,
+   "txt": "paciente masculino no seu"
+  },
+  {
+   "ini": 5.78,
+   "fim": 6.26,
+   "txt": "consultório?"
+  },
+  {
+   "ini": 6.86,
+   "fim": 7.8,
+   "txt": "Está tendo um {mercado}"
+  },
+  {
+   "ini": 7.84,
+   "fim": 9.04,
+   "txt": "que está {crescendo} muito,"
+  },
+  {
+   "ini": 9.08,
+   "fim": 9.86,
+   "txt": "que é a saúde"
+  },
+  {
+   "ini": 9.9,
+   "fim": 11.0,
+   "txt": "{masculina.} Os homens estão"
+  },
+  {
+   "ini": 11.04,
+   "fim": 12.62,
+   "txt": "cada vez {procurando} mais"
+  },
+  {
+   "ini": 12.66,
+   "fim": 13.44,
+   "txt": "tratamento."
+  },
+  {
+   "ini": 13.72,
+   "fim": 15.24,
+   "txt": "Nos últimos seis anos"
+  },
+  {
+   "ini": 15.28,
+   "fim": 16.04,
+   "txt": "teve um {aumento} de"
+  },
+  {
+   "ini": 16.08,
+   "fim": 18.24,
+   "txt": "{95%} na procura por"
+  },
+  {
+   "ini": 18.28,
+   "fim": 19.9,
+   "txt": "procedimentos {estéticos} do homem."
+  },
+  {
+   "ini": 20.18,
+   "fim": 21.8,
+   "txt": "Teve um faturamento de"
+  },
+  {
+   "ini": 21.84,
+   "fim": 22.54,
+   "txt": "{45} mil,"
+  },
+  {
+   "ini": 22.58,
+   "fim": 23.12,
+   "txt": "sendo que teve de"
+  },
+  {
+   "ini": 23.16,
+   "fim": 24.62,
+   "txt": "custo cerca de {3.500}"
+  },
+  {
+   "ini": 24.66,
+   "fim": 25.26,
+   "txt": "reais. Então,"
+  },
+  {
+   "ini": 25.3,
+   "fim": 26.64,
+   "txt": "ficou {41.700.}"
+  },
+  {
+   "ini": 27.1,
+   "fim": 28.22,
+   "txt": "E não é apenas"
+  },
+  {
+   "ini": 28.26,
+   "fim": 29.02,
+   "txt": "o procedimento,"
+  },
+  {
+   "ini": 29.06,
+   "fim": 30.16,
+   "txt": "é criar um {ecossistema.}"
+  },
+  {
+   "ini": 38.7,
+   "fim": 39.68,
+   "txt": "Então, são procedimentos que"
+  },
+  {
+   "ini": 39.72,
+   "fim": 41.38,
+   "txt": "vão {transformar} o seu"
+  },
+  {
+   "ini": 41.42,
+   "fim": 41.86,
+   "txt": "consultório."
+  },
+  {
+   "ini": 42.2,
+   "fim": 44.32,
+   "txt": "A {potência} médica é"
+  },
+  {
+   "ini": 44.36,
+   "fim": 46.46,
+   "txt": "uma {formação,}"
+  },
+  {
+   "ini": 46.5,
+   "fim": 47.74,
+   "txt": "uma {aceleração} de {resultados}"
+  },
+  {
+   "ini": 47.78,
+   "fim": 49.88,
+   "txt": "na saúde sexual masculina"
+  },
+  {
+   "ini": 49.92,
+   "fim": 50.9,
+   "txt": "e na estética íntima"
+  },
+  {
+   "ini": 51.2,
+   "fim": 52.58,
+   "txt": "Pra poder fazer você"
+  },
+  {
+   "ini": 52.62,
+   "fim": 53.7,
+   "txt": "se tornar o doutor"
+  },
+  {
+   "ini": 53.74,
+   "fim": 55.0,
+   "txt": "{potência} da sua região."
+  },
+  {
+   "ini": 55.04,
+   "fim": 55.34,
+   "txt": "É como eu sou"
+  },
+  {
+   "ini": 55.38,
+   "fim": 56.96,
+   "txt": "{conhecido} lá na região,"
+  },
+  {
+   "ini": 57.0,
+   "fim": 57.64,
+   "txt": "o doutor {potência,}"
+  }
+ ],
+ "textos": {
+  "total": 65.4,
+  "lockups": [
+   {
+    "ini": 2.7,
+    "fim": 6.3,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "deseja ter",
+        1.18
+       ],
+       [
+        "algum",
+        2.44
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "aumento",
+      "t": 3.12,
+      "tamanho": 160
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "do paciente",
+        4.5
+       ],
+       [
+        "masculino",
+        5.1
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "ini": 7.3,
+    "fim": 10.2,
+    "x": 80,
+    "y": 640,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "um mercado",
+        7.42
+       ],
+       [
+        "que está",
+        7.84
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "crescendo",
+      "t": 8.1,
+      "tamanho": 210
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "a saúde",
+        9.68
+       ],
+       [
+        "masculina",
+        9.9
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 16.0,
+    "fim": 18.3,
+    "x": 80,
+    "y": 640,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "aumento de",
+        16.02
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "+95%",
+      "t": 16.08,
+      "tamanho": 290,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "na procura por",
+        16.9
+       ],
+       [
+        "procedimentos estéticos",
+        17.3
+       ],
+       [
+        "do homem",
+        17.9
+       ]
+      ],
+      "css": "margin-top:10px"
+     }
+    ]
+   },
+   {
+    "ini": 20.5,
+    "fim": 23.3,
+    "x": 80,
+    "y": 600,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "faturamento de",
+        20.6
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "R$ 45 mil",
+      "t": 21.84,
+      "tamanho": 170
+     }
+    ]
+   },
+   {
+    "ini": 23.4,
+    "fim": 25.3,
+    "x": 80,
+    "y": 640,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "custo de",
+        23.16
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "– R$ 3.500",
+      "t": 24.18,
+      "tamanho": 170,
+      "cor": "#D0D0CE"
+     }
+    ]
+   },
+   {
+    "ini": 25.3,
+    "fim": 27.0,
+    "x": 80,
+    "y": 760,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "ficou",
+        25.3
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "R$ 41.700",
+      "t": 25.46,
+      "tamanho": 190,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "líquido",
+        26.3
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 28.9,
+    "fim": 30.9,
+    "x": 80,
+    "y": 760,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "é criar um",
+        29.14
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "ecossistema",
+      "t": 29.5,
+      "tamanho": 196,
+      "cor": "#C9A96E"
+     }
+    ]
+   },
+   {
+    "ini": 39.5,
+    "fim": 42.0,
+    "x": 80,
+    "y": 700,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "que vão",
+        39.72
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "transformar",
+      "t": 40.16,
+      "tamanho": 200
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "o seu consultório",
+        40.9
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 56.9,
+    "fim": 59.6,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "o doutor",
+        53.36
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "potência",
+      "t": 57.24,
+      "tamanho": 236,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "da sua região",
+        57.75
+       ]
+      ],
+      "alinhar": "direita",
+      "css": "width:660px;margin-top:4px"
+     }
+    ]
+   }
+  ],
+  "atras": [
+   {
+    "ini": 45.2,
+    "fim": 51.0,
+    "texto": "POTÊNCIA",
+    "tamanho": 196,
+    "cor": "#DDB15B",
+    "y": 200,
+    "atraso": 0.1
+   }
+  ],
+  "imagens": [
+   {
+    "ini": 44.6,
+    "fim": 51.0,
+    "src": "assets/lp.jpg",
+    "x": 700,
+    "y": 540,
+    "w": 340,
+    "h": 720,
+    "raio": 36,
+    "scroll": 2000,
+    "inclinar": -4
+   }
+  ],
+  "cartela": {
+   "ini": 61.4,
+   "fim": 65.4
+  }
+ },
+ "cartela": {
+  "ini": 61.4,
+  "fim": 65.4
+ },
+ "ambiente": [
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "stream": 1,
+   "src": 3.0,
+   "ini": 0.0,
+   "fim": 2.2,
+   "db": -24
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "stream": 1,
+   "src": 0.0,
+   "ini": 30.7,
+   "fim": 33.2,
+   "db": -20
+  },
+  {
+   "arquivo": "A001_08281937_C736.mov",
+   "stream": 1,
+   "src": 5.0,
+   "ini": 58.6,
+   "fim": 61.4,
+   "db": -14
+  }
+ ],
+ "trilha": {
+  "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/candidatas/mixkit-871-fright-night.mp3",
+  "bater_em": 37.0,
+  "db": -9,
+  "duck_db": -9,
+  "silencio": [
+   [
+    6.3,
+    6.8
+   ],
+   [
+    30.2,
+    30.7
+   ]
+  ],
+  "fade_out": 1.5
+ },
+ "sfx": [
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+   "fim_em": 37.0,
+   "db": -10
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+   "bater_em": 37.0,
+   "db": -5
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+   "t": 30.7,
+   "db": -14,
+   "dur": 1.6
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1490-whoosh-fast-transition.wav",
+   "bater_em": 16.0,
+   "db": -14
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1490-whoosh-fast-transition.wav",
+   "bater_em": 38.4,
+   "db": -14
+  }
+ ]
+}

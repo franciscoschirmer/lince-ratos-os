@@ -1,0 +1,70 @@
+{
+  "nome": "F4 · infarto",
+  "versao": 1,
+  "saida": "F4-infarto-v1.mp4",
+  "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+  "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+  "planos": [
+    {"arquivo": "A001_08281807_C697.mov", "src": 17.6, "ini": 0.0, "fim": 1.5, "grade": "pb", "zoom": [1.0, 1.0]},
+    {"arquivo": "A001_08281929_C729.mov", "src": 6.0, "ini": 1.5, "fim": 4.4, "grade": "cor", "zoom": [1.0, 1.0]},
+    {"arquivo": "A001_08281907_C702.mov", "src": 1.8, "ini": 4.4, "fim": 7.75, "grade": "cor", "zoom": [1.0, 1.0]},
+    {"preto": true, "ini": 7.75, "fim": 8.25},
+    {"arquivo": "A001_08281907_C702.mov", "src": 9.3, "ini": 8.25, "fim": 12.5, "grade": "cor", "zoom": [1.0, 1.0], "recorte": "auto"}
+  ],
+  "falas": [
+    {"arquivo": "voz/f04a.wav", "ini": 1.65, "db": 0},
+    {"arquivo": "voz/f04b.wav", "ini": 8.3, "db": 0}
+  ],
+  "legendas": [
+    {"ini": 1.73, "fim": 2.63, "txt": "O paciente que"},
+    {"ini": 2.65, "fim": 3.61, "txt": "você {investiga}"},
+    {"ini": 3.63, "fim": 4.05, "txt": "o cara está com"},
+    {"ini": 4.07, "fim": 4.76, "txt": "{disfunção} erétil"},
+    {"ini": 4.77, "fim": 5.89, "txt": "e a disfunção"},
+    {"ini": 5.91, "fim": 6.51, "txt": "erétil é de"},
+    {"ini": 6.53, "fim": 7.60, "txt": "causa {orgânica}"},
+    {"ini": 8.50, "fim": 9.80, "txt": "você pode estar"},
+    {"ini": 9.82, "fim": 10.66, "txt": "evitando o cara ter"},
+    {"ini": 10.68, "fim": 11.38, "txt": "um {infarto} daqui"},
+    {"ini": 11.40, "fim": 12.30, "txt": "a dois a três anos"}
+  ],
+  "textos": {
+    "total": 15.0,
+    "lockups": [
+      {"ini": 1.95, "fim": 4.4, "x": 80, "y": 640, "largura": 940, "linhas": [
+        {"tipo": "pequeno", "palavras": [["O paciente", 2.03], ["que você", 2.55]]},
+        {"tipo": "serif", "texto": "investiga", "t": 2.91, "tamanho": 190, "cor": "#FFFFFF"},
+        {"tipo": "pequeno", "palavras": [["o cara está com", 3.63], ["disfunção erétil", 4.07]], "css": "margin-top:4px"}
+      ]},
+      {"ini": 4.45, "fim": 7.75, "x": 80, "y": 1040, "largura": 500, "linhas": [
+        {"tipo": "pequeno", "palavras": [["e a", 4.80], ["disfunção", 5.55]]},
+        {"tipo": "pequeno", "palavras": [["erétil", 5.91], ["é de causa", 6.31]], "css": "font-size:54px"},
+        {"tipo": "bold", "texto": "orgânica", "t": 6.69, "tamanho": 108, "cor": "#FFFFFF"}
+      ]},
+      {"ini": 8.35, "fim": 12.5, "x": 80, "y": 1040, "largura": 500, "linhas": [
+        {"tipo": "pequeno", "palavras": [["você", 8.50], ["pode", 8.82], ["estar", 9.14]]},
+        {"tipo": "pequeno", "palavras": [["evitando", 9.82], ["o cara", 10.18]]},
+        {"tipo": "bold", "texto": "infarto", "t": 10.68, "tamanho": 120, "cor": "#C9A96E"},
+        {"tipo": "pequeno", "palavras": [["daqui a dois", 11.10]], "css": "margin-top:4px"},
+        {"tipo": "pequeno", "palavras": [["a três anos", 11.58]]}
+      ]}
+    ],
+    "atras": [
+      {"ini": 8.25, "fim": 12.5, "texto": "INFARTO", "tamanho": 190, "cor": "#DDB15B", "y": 430, "atraso": 2.43}
+    ],
+    "cartela": {"ini": 12.5, "fim": 15.0}
+  },
+  "cartela": {"ini": 12.5, "fim": 15.0},
+  "ambiente": [
+    {"arquivo": "A001_08281807_C697.mov", "stream": 1, "src": 17.6, "ini": 0.0, "fim": 1.5, "db": -22}
+  ],
+  "trilha": {
+    "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-184.mp3",
+    "bater_em": 1.5, "db": -9, "duck_db": -9, "silencio": [[7.75, 8.25]], "fade_out": 1.2
+  },
+  "sfx": [
+    {"arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav", "fim_em": 1.5, "db": -12},
+    {"arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3", "bater_em": 1.5, "db": -6},
+    {"arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav", "t": 8.25, "db": -9, "dur": 1.8}
+  ]
+}

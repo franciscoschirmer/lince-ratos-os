@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "historyId": "e2a3c6b6-068e-43d9-8ac3-7036934dc26f",
+  "currentRevision": "8ba18220-66d4-44d6-acf6-fd4a032c1f87",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "7a434f3e2f8e17a6c6d0ae889ecb1d3a05a14145d21eb6a1a2f021bf02a41e52",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\7a\\7a434f3e2f8e17a6c6d0ae889ecb1d3a05a14145d21eb6a1a2f021bf02a41e52"
+    },
+    "meta.json": {
+      "hash": "87577eaf81e06ce8e45df8ca1ac92f2064a414b516b8f28dc10d0ccaa4a8458b",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\87\\87577eaf81e06ce8e45df8ca1ac92f2064a414b516b8f28dc10d0ccaa4a8458b"
+    },
+    "package.json": {
+      "hash": "e12fc25d724919ac839206d89083aeec01aba7197fc390ffedc94adb1c3645e3",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\e1\\e12fc25d724919ac839206d89083aeec01aba7197fc390ffedc94adb1c3645e3"
+    },
+    "compositions/atras.html": {
+      "hash": "bc0f29e0d580546a61a00a873d2bc1862ac9887fad99f51fc4d873a722d81cdb",
+      "content": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\bc\\bc0f29e0d580546a61a00a873d2bc1862ac9887fad99f51fc4d873a722d81cdb"
+    }
+  },
+  "revisions": {
+    "84d75eb5-2ecc-4969-b8b5-61d0b0855741": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795643478449,
+      "endedAt": 1795643478451,
+      "files": {
+        "compositions/atras.html": {
+          "before": null,
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\33\\333e43c4f22e97fac6f5942d7f66491c86cf2d4f984a4c401c8dc9632722ac73"
+        }
+      }
+    },
+    "d6d8e459-bfd4-41df-b07b-4ac6b367a6d3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795643651629,
+      "endedAt": 1795643651631,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\19\\192ad457a99ec2ea1b77021d09d898e066cbffd3410e55bf58db1f744b39e99d",
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\7c\\7c9820d415727b58a40db742f86cea83ccd7ffe76e356a13de96bbe2e46579cb"
+        }
+      }
+    },
+    "b4482514-c67b-4fe2-8bcf-8b021879932a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795643693531,
+      "endedAt": 1795643693532,
+      "files": {
+        "compositions/atras.html": {
+          "before": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\33\\333e43c4f22e97fac6f5942d7f66491c86cf2d4f984a4c401c8dc9632722ac73",
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\f9\\f944ba52810823e1c1bc7b66aa7914909e1d5ff48e3ea11dd1668dc6b15e31e2"
+        }
+      }
+    },
+    "1fbfaba9-6dff-439c-92e7-87d1fcaf67ec": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795644364712,
+      "endedAt": 1795644364714,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\7c\\7c9820d415727b58a40db742f86cea83ccd7ffe76e356a13de96bbe2e46579cb",
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\7a\\7a434f3e2f8e17a6c6d0ae889ecb1d3a05a14145d21eb6a1a2f021bf02a41e52"
+        }
+      }
+    },
+    "8ba18220-66d4-44d6-acf6-fd4a032c1f87": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795644406336,
+      "endedAt": 1795644406337,
+      "files": {
+        "compositions/atras.html": {
+          "before": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\f9\\f944ba52810823e1c1bc7b66aa7914909e1d5ff48e3ea11dd1668dc6b15e31e2",
+          "after": "C:\\Users\\ASUSB\\.cache\\hyperframes\\history\\e2a3c6b6-068e-43d9-8ac3-7036934dc26f\\blobs\\bc\\bc0f29e0d580546a61a00a873d2bc1862ac9887fad99f51fc4d873a722d81cdb"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "41d9ff00-5ae0-40f7-a053-bcbfd6155525",
+      "completedAt": 1795644425665,
+      "output": "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\clientes\\luis-henrique\\lancamento-2026-12\\core-v2\\F2\\work\\atras.webm",
+      "status": "completed",
+      "revision": "8ba18220-66d4-44d6-acf6-fd4a032c1f87"
+    },
+    "retainedRevisions": [
+      "8ba18220-66d4-44d6-acf6-fd4a032c1f87",
+      "1fbfaba9-6dff-439c-92e7-87d1fcaf67ec"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

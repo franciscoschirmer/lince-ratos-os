@@ -1,0 +1,319 @@
+{
+  "fonte": "F5\\voz\\e03.wav",
+  "duracao": 7.96,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 5.56,
+      "texto": "E o que a gente faz é um protocolo estruturado para trazer você a virar expert",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.172,
+      "palavras": [
+        {
+          "palavra": "E",
+          "inicio": 0.0,
+          "fim": 0.28,
+          "probabilidade": 0.566
+        },
+        {
+          "palavra": "o",
+          "inicio": 0.28,
+          "fim": 0.46,
+          "probabilidade": 0.95
+        },
+        {
+          "palavra": "que",
+          "inicio": 0.46,
+          "fim": 0.74,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 0.74,
+          "fim": 0.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "gente",
+          "inicio": 0.82,
+          "fim": 0.98,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "faz",
+          "inicio": 0.98,
+          "fim": 1.28,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 1.28,
+          "fim": 1.74,
+          "probabilidade": 0.928
+        },
+        {
+          "palavra": "um",
+          "inicio": 1.74,
+          "fim": 1.98,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "protocolo",
+          "inicio": 1.98,
+          "fim": 2.48,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "estruturado",
+          "inicio": 2.48,
+          "fim": 2.98,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "para",
+          "inicio": 2.98,
+          "fim": 3.18,
+          "probabilidade": 0.726
+        },
+        {
+          "palavra": "trazer",
+          "inicio": 3.18,
+          "fim": 3.88,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "você",
+          "inicio": 3.88,
+          "fim": 4.58,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "a",
+          "inicio": 4.58,
+          "fim": 4.86,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "virar",
+          "inicio": 4.86,
+          "fim": 5.12,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "expert",
+          "inicio": 5.12,
+          "fim": 5.56,
+          "probabilidade": 0.863
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 5.56,
+      "fim": 7.8,
+      "texto": "nesses procedimentos na saúde sexual masculina.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.172,
+      "palavras": [
+        {
+          "palavra": "nesses",
+          "inicio": 5.56,
+          "fim": 5.94,
+          "probabilidade": 0.61
+        },
+        {
+          "palavra": "procedimentos",
+          "inicio": 5.94,
+          "fim": 6.44,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "na",
+          "inicio": 6.44,
+          "fim": 6.86,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "saúde",
+          "inicio": 6.86,
+          "fim": 7.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "sexual",
+          "inicio": 7.14,
+          "fim": 7.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "masculina.",
+          "inicio": 7.54,
+          "fim": 7.8,
+          "probabilidade": 0.983
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "E",
+      "inicio": 0.0,
+      "fim": 0.28,
+      "probabilidade": 0.566
+    },
+    {
+      "palavra": "o",
+      "inicio": 0.28,
+      "fim": 0.46,
+      "probabilidade": 0.95
+    },
+    {
+      "palavra": "que",
+      "inicio": 0.46,
+      "fim": 0.74,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 0.74,
+      "fim": 0.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "gente",
+      "inicio": 0.82,
+      "fim": 0.98,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "faz",
+      "inicio": 0.98,
+      "fim": 1.28,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 1.28,
+      "fim": 1.74,
+      "probabilidade": 0.928
+    },
+    {
+      "palavra": "um",
+      "inicio": 1.74,
+      "fim": 1.98,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "protocolo",
+      "inicio": 1.98,
+      "fim": 2.48,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "estruturado",
+      "inicio": 2.48,
+      "fim": 2.98,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "para",
+      "inicio": 2.98,
+      "fim": 3.18,
+      "probabilidade": 0.726
+    },
+    {
+      "palavra": "trazer",
+      "inicio": 3.18,
+      "fim": 3.88,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "você",
+      "inicio": 3.88,
+      "fim": 4.58,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "a",
+      "inicio": 4.58,
+      "fim": 4.86,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "virar",
+      "inicio": 4.86,
+      "fim": 5.12,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "expert",
+      "inicio": 5.12,
+      "fim": 5.56,
+      "probabilidade": 0.863
+    },
+    {
+      "palavra": "nesses",
+      "inicio": 5.56,
+      "fim": 5.94,
+      "probabilidade": 0.61
+    },
+    {
+      "palavra": "procedimentos",
+      "inicio": 5.94,
+      "fim": 6.44,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "na",
+      "inicio": 6.44,
+      "fim": 6.86,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "saúde",
+      "inicio": 6.86,
+      "fim": 7.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "sexual",
+      "inicio": 7.14,
+      "fim": 7.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "masculina.",
+      "inicio": 7.54,
+      "fim": 7.8,
+      "probabilidade": 0.983
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.48,
+      "texto": "E o que a gente faz é um protocolo"
+    },
+    {
+      "inicio": 2.48,
+      "fim": 5.12,
+      "texto": "estruturado para trazer você a virar"
+    },
+    {
+      "inicio": 5.12,
+      "fim": 7.14,
+      "texto": "expert nesses procedimentos na saúde"
+    },
+    {
+      "inicio": 7.14,
+      "fim": 7.8,
+      "texto": "sexual masculina."
+    }
+  ]
+}

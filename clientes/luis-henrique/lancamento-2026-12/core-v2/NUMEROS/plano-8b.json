@@ -1,0 +1,458 @@
+{
+ "nome": "Os números · 8B (anúncio)",
+ "versao": 1,
+ "saida": "numeros-8b-v1.mp4",
+ "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+ "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+ "planos": [
+  {
+   "arquivo": "A001_08281929_C729.mov",
+   "src": 0.0,
+   "ini": 0.0,
+   "fim": 3.1,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 20.0,
+   "ini": 3.1,
+   "fim": 5.3,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "preto": true,
+   "ini": 5.3,
+   "fim": 8.1
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 7.4,
+   "ini": 8.1,
+   "fim": 10.1,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "vel": 2
+  },
+  {
+   "arquivo": "IMG_1512.MOV",
+   "src": 9.6,
+   "ini": 10.1,
+   "fim": 11.5,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281931_C733.mov",
+   "src": 14.0,
+   "ini": 11.5,
+   "fim": 15.0,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281907_C702.mov",
+   "src": 3.0,
+   "ini": 15.0,
+   "fim": 18.0,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 30.0,
+   "ini": 18.0,
+   "fim": 21.2,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281802_C689.mov",
+   "src": 0.0,
+   "ini": 21.2,
+   "fim": 23.4,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "arquivo": "A001_08281802_C689.mov",
+   "src": 2.3,
+   "ini": 23.4,
+   "fim": 26.5,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "recorte": "auto"
+  },
+  {
+   "arquivo": "A001_08281934_C734.mov",
+   "src": 48.4,
+   "ini": 26.5,
+   "fim": 28.1,
+   "grade": "cor",
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "falas": [
+  {
+   "arquivo": "voz/p04.wav",
+   "ini": 0.55,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p05.wav",
+   "ini": 8.2,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/m04c.wav",
+   "ini": 11.6,
+   "db": 0
+  },
+  {
+   "arquivo": "voz/p09.wav",
+   "ini": 21.4,
+   "db": 0
+  }
+ ],
+ "legendas": [
+  {
+   "ini": 0.55,
+   "fim": 2.14,
+   "txt": "Teve um faturamento"
+  },
+  {
+   "ini": 2.15,
+   "fim": 2.85,
+   "txt": "de {R$ 45 mil}"
+  },
+  {
+   "ini": 2.89,
+   "fim": 4.0,
+   "txt": "sendo que teve de custo"
+  },
+  {
+   "ini": 4.01,
+   "fim": 5.3,
+   "txt": "cerca de {R$ 3.500}"
+  },
+  {
+   "ini": 5.37,
+   "fim": 7.1,
+   "txt": "Então ficou {R$ 41.700}"
+  },
+  {
+   "ini": 8.2,
+   "fim": 9.33,
+   "txt": "E não é apenas"
+  },
+  {
+   "ini": 9.34,
+   "fim": 10.1,
+   "txt": "um procedimento,"
+  },
+  {
+   "ini": 10.12,
+   "fim": 11.4,
+   "txt": "é criar um {ecossistema}"
+  },
+  {
+   "ini": 11.64,
+   "fim": 13.2,
+   "txt": "criar um ecossistema"
+  },
+  {
+   "ini": 13.24,
+   "fim": 15.7,
+   "txt": "nesse seu {consultório}"
+  },
+  {
+   "ini": 15.72,
+   "fim": 16.85,
+   "txt": "onde o {paciente} chega"
+  },
+  {
+   "ini": 16.86,
+   "fim": 18.0,
+   "txt": "por um procedimento"
+  },
+  {
+   "ini": 18.74,
+   "fim": 20.0,
+   "txt": "causa uma {fidelização}"
+  },
+  {
+   "ini": 20.04,
+   "fim": 21.05,
+   "txt": "ele traz {recorrência}"
+  },
+  {
+   "ini": 21.5,
+   "fim": 22.7,
+   "txt": "pra poder fazer você"
+  },
+  {
+   "ini": 22.71,
+   "fim": 23.86,
+   "txt": "se tornar o doutor"
+  },
+  {
+   "ini": 23.87,
+   "fim": 25.0,
+   "txt": "{potência} da sua região"
+  },
+  {
+   "ini": 25.13,
+   "fim": 26.08,
+   "txt": "É como eu sou {conhecido}"
+  },
+  {
+   "ini": 26.09,
+   "fim": 27.05,
+   "txt": "lá na região"
+  },
+  {
+   "ini": 27.09,
+   "fim": 27.9,
+   "txt": "o doutor {potência}"
+  }
+ ],
+ "textos": {
+  "total": 32.1,
+  "lockups": [
+   {
+    "ini": 0.6,
+    "fim": 3.95,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "Teve um",
+        0.6
+       ],
+       [
+        "faturamento de",
+        0.83
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "R$ 45.000",
+      "t": 2.37,
+      "tamanho": 170,
+      "cor": "#C9A96E"
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "sendo que teve",
+        2.89
+       ],
+       [
+        "de custo",
+        3.25
+       ]
+      ],
+      "css": "margin-top:4px"
+     }
+    ]
+   },
+   {
+    "ini": 3.95,
+    "fim": 5.3,
+    "x": 80,
+    "y": 1000,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "cerca de",
+        4.01
+       ]
+      ]
+     },
+     {
+      "tipo": "bold",
+      "texto": "– R$ 3.500",
+      "t": 4.55,
+      "tamanho": 170,
+      "cor": "#C9A96E"
+     }
+    ]
+   },
+   {
+    "ini": 5.35,
+    "fim": 7.6,
+    "x": 0,
+    "y": 760,
+    "largura": 1080,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "Então ficou",
+        5.37
+       ]
+      ],
+      "alinhar": "centro"
+     },
+     {
+      "tipo": "bold",
+      "texto": "R$ 41.700",
+      "t": 6.09,
+      "tamanho": 196,
+      "cor": "#C9A96E",
+      "alinhar": "centro"
+     }
+    ]
+   },
+   {
+    "ini": 10.1,
+    "fim": 11.5,
+    "x": 80,
+    "y": 640,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "é criar um",
+        10.12
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "ecossistema",
+      "t": 10.64,
+      "tamanho": 170,
+      "cor": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "ini": 18.7,
+    "fim": 21.1,
+    "x": 80,
+    "y": 560,
+    "largura": 940,
+    "linhas": [
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "causa uma",
+        18.74
+       ],
+       [
+        "fidelização,",
+        19.42
+       ]
+      ]
+     },
+     {
+      "tipo": "pequeno",
+      "palavras": [
+       [
+        "ele traz",
+        20.04
+       ]
+      ]
+     },
+     {
+      "tipo": "serif",
+      "texto": "recorrência",
+      "t": 20.42,
+      "tamanho": 176,
+      "cor": "#FFFFFF"
+     }
+    ]
+   }
+  ],
+  "atras": [
+   {
+    "ini": 23.4,
+    "fim": 26.5,
+    "texto": "POTÊNCIA",
+    "tamanho": 196,
+    "cor": "#DDB15B",
+    "y": 360,
+    "atraso": 0.47
+   }
+  ],
+  "cartela": {
+   "ini": 28.1,
+   "fim": 32.1
+  }
+ },
+ "cartela": {
+  "ini": 28.1,
+  "fim": 32.1
+ },
+ "ambiente": [],
+ "trilha": {
+  "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-597.mp3",
+  "bater_em": 8.1,
+  "db": -9,
+  "duck_db": -9,
+  "silencio": [
+   [
+    7.6,
+    8.1
+   ]
+  ],
+  "fade_out": 1.2
+ },
+ "sfx": [
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+   "fim_em": 5.3,
+   "db": -12
+  },
+  {
+   "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+   "bater_em": 8.1,
+   "db": -6
+  }
+ ]
+}

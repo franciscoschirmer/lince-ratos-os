@@ -1,0 +1,113 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Montserrat", sans-serif; }
+    #root .grupo {
+      position: absolute; left: 0; right: 0; bottom: 650px;
+      text-align: center; overflow: visible;
+    }
+    #root .linha {
+      display: inline-block; padding: 0 60px; font-size: 64px; font-weight: 700; line-height: 1.2;
+      color: #ffffff; letter-spacing: -0.01em;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.55), 0 0 24px rgba(0,0,0,0.35);
+    }
+    #root .palavra { display: inline-block; margin: 0 0.14em; transform-origin: 50% 70%; }
+  </style>
+  <div id="root" data-composition-id="legendas" data-width="1080" data-height="1920">
+    <div id="legendas-g0" class="clip grupo" data-start="0.100" data-duration="1.490" data-track-index="0">
+      <div class="linha"><span id="legendas-g0-w0" class="palavra">Doutora,</span> <span id="legendas-g0-w1" class="palavra">tem</span> <span id="legendas-g0-w2" class="palavra">alguma</span> <span id="legendas-g0-w3" class="palavra">medicação</span></div>
+    </div>
+    <div id="legendas-g1" class="clip grupo" data-start="1.460" data-duration="1.170" data-track-index="0">
+      <div class="linha"><span id="legendas-g1-w0" class="palavra">que</span> <span id="legendas-g1-w1" class="palavra">ajude</span> <span id="legendas-g1-w2" class="palavra">a</span> <span id="legendas-g1-w3" class="palavra">ter</span></div>
+    </div>
+    <div id="legendas-g2" class="clip grupo" data-start="2.500" data-duration="1.140" data-track-index="0">
+      <div class="linha"><span id="legendas-g2-w0" class="palavra">mais</span> <span id="legendas-g2-w1" class="palavra">disposição?</span></div>
+    </div>
+    <div id="legendas-g3" class="clip grupo" data-start="3.640" data-duration="1.990" data-track-index="0">
+      <div class="linha"><span id="legendas-g3-w0" class="palavra">Gente,</span> <span id="legendas-g3-w1" class="palavra">essa</span> <span id="legendas-g3-w2" class="palavra">resposta</span> <span id="legendas-g3-w3" class="palavra">é</span></div>
+    </div>
+    <div id="legendas-g4" class="clip grupo" data-start="5.500" data-duration="1.170" data-track-index="0">
+      <div class="linha"><span id="legendas-g4-w0" class="palavra">difícil</span> <span id="legendas-g4-w1" class="palavra">de</span> <span id="legendas-g4-w2" class="palavra">dar,</span> <span id="legendas-g4-w3" class="palavra">né?</span></div>
+    </div>
+    <div id="legendas-g5" class="clip grupo" data-start="6.640" data-duration="1.690" data-track-index="0">
+      <div class="linha"><span id="legendas-g5-w0" class="palavra">Porque</span> <span id="legendas-g5-w1" class="palavra">tem</span> <span id="legendas-g5-w2" class="palavra">tanta</span> <span id="legendas-g5-w3" class="palavra">coisa</span></div>
+    </div>
+    <div id="legendas-g6" class="clip grupo" data-start="8.200" data-duration="3.210" data-track-index="0">
+      <div class="linha"><span id="legendas-g6-w0" class="palavra">que</span> <span id="legendas-g6-w1" class="palavra">pode</span> <span id="legendas-g6-w2" class="palavra">causar</span> <span id="legendas-g6-w3" class="palavra">cansaço</span></div>
+    </div>
+    <div id="legendas-g7" class="clip grupo" data-start="11.280" data-duration="1.460" data-track-index="0">
+      <div class="linha"><span id="legendas-g7-w0" class="palavra">físico,</span> <span id="legendas-g7-w1" class="palavra">mental,</span></div>
+    </div>
+    <div id="legendas-g8" class="clip grupo" data-start="12.740" data-duration="1.930" data-track-index="0">
+      <div class="linha"><span id="legendas-g8-w0" class="palavra">indisposição,</span> <span id="legendas-g8-w1" class="palavra">tanta</span> <span id="legendas-g8-w2" class="palavra">coisa.</span></div>
+    </div>
+    <div id="legendas-g9" class="clip grupo" data-start="14.960" data-duration="1.030" data-track-index="0">
+      <div class="linha"><span id="legendas-g9-w0" class="palavra">Desidratação.</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#legendas-g0 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 0.100);
+    tl.to("#legendas-g0-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 0.100);
+    tl.to("#legendas-g0-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 0.640);
+    tl.to("#legendas-g0-w2", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 0.780);
+    tl.to("#legendas-g0-w3", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 1.020);
+    tl.to("#legendas-g0 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 1.470);
+    tl.set("#legendas-g0 .linha", { opacity: 0, visibility: "hidden" }, 1.590);
+    tl.fromTo("#legendas-g1 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 1.460);
+    tl.to("#legendas-g1-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 1.540);
+    tl.to("#legendas-g1-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 2.000);
+    tl.to("#legendas-g1-w2", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 2.360);
+    tl.to("#legendas-g1-w3", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 2.460);
+    tl.to("#legendas-g1 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 2.510);
+    tl.set("#legendas-g1 .linha", { opacity: 0, visibility: "hidden" }, 2.630);
+    tl.fromTo("#legendas-g2 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 2.500);
+    tl.to("#legendas-g2-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 2.580);
+    tl.to("#legendas-g2-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 2.760);
+    tl.to("#legendas-g2 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 3.520);
+    tl.set("#legendas-g2 .linha", { opacity: 0, visibility: "hidden" }, 3.640);
+    tl.fromTo("#legendas-g3 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 3.640);
+    tl.to("#legendas-g3-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 3.720);
+    tl.to("#legendas-g3-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 4.320);
+    tl.to("#legendas-g3-w2", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 4.640);
+    tl.to("#legendas-g3-w3", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 5.260);
+    tl.to("#legendas-g3 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 5.510);
+    tl.set("#legendas-g3 .linha", { opacity: 0, visibility: "hidden" }, 5.630);
+    tl.fromTo("#legendas-g4 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 5.500);
+    tl.to("#legendas-g4-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 5.580);
+    tl.to("#legendas-g4-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 5.780);
+    tl.to("#legendas-g4-w2", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 6.200);
+    tl.to("#legendas-g4-w3", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 6.500);
+    tl.to("#legendas-g4 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 6.550);
+    tl.set("#legendas-g4 .linha", { opacity: 0, visibility: "hidden" }, 6.670);
+    tl.fromTo("#legendas-g5 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 6.640);
+    tl.to("#legendas-g5-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 6.720);
+    tl.to("#legendas-g5-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 7.200);
+    tl.to("#legendas-g5-w2", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 7.420);
+    tl.to("#legendas-g5-w3", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 7.840);
+    tl.to("#legendas-g5 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 8.210);
+    tl.set("#legendas-g5 .linha", { opacity: 0, visibility: "hidden" }, 8.330);
+    tl.fromTo("#legendas-g6 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 8.200);
+    tl.to("#legendas-g6-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 8.280);
+    tl.to("#legendas-g6-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 8.520);
+    tl.to("#legendas-g6-w2", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 8.800);
+    tl.to("#legendas-g6-w3", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 9.560);
+    tl.to("#legendas-g6 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 11.290);
+    tl.set("#legendas-g6 .linha", { opacity: 0, visibility: "hidden" }, 11.410);
+    tl.fromTo("#legendas-g7 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 11.280);
+    tl.to("#legendas-g7-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 11.360);
+    tl.to("#legendas-g7-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 12.320);
+    tl.to("#legendas-g7 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 12.620);
+    tl.set("#legendas-g7 .linha", { opacity: 0, visibility: "hidden" }, 12.740);
+    tl.fromTo("#legendas-g8 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 12.740);
+    tl.to("#legendas-g8-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 12.820);
+    tl.to("#legendas-g8-w1", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 13.620);
+    tl.to("#legendas-g8-w2", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 13.840);
+    tl.to("#legendas-g8 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 14.550);
+    tl.set("#legendas-g8 .linha", { opacity: 0, visibility: "hidden" }, 14.670);
+    tl.fromTo("#legendas-g9 .linha", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.14, ease: "power3.out" }, 14.960);
+    tl.to("#legendas-g9-w0", { color: "#ffd166", scale: 1.04, duration: 0.08, ease: "power2.out" }, 15.040);
+    tl.to("#legendas-g9 .linha", { opacity: 0, duration: 0.12, ease: "power2.in" }, 15.870);
+    tl.set("#legendas-g9 .linha", { opacity: 0, visibility: "hidden" }, 15.990);
+    window.__timelines["legendas"] = tl;
+  </script>
+</template>

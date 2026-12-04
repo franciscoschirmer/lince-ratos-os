@@ -1,0 +1,8177 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\Downloads\\TranscripTonic\\C0088.MP4",
+  "duracao": 279.78,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.21,
+      "fim": 1.01,
+      "texto": "Vamos lá, então.",
+      "prob_sem_fala": 0.389,
+      "logprob_medio": -0.166,
+      "palavras": [
+        {
+          "palavra": "Vamos",
+          "inicio": 0.21,
+          "fim": 0.63,
+          "probabilidade": 0.66
+        },
+        {
+          "palavra": "lá,",
+          "inicio": 0.63,
+          "fim": 0.79,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "então.",
+          "inicio": 0.81,
+          "fim": 1.01,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 1.43,
+      "fim": 5.45,
+      "texto": "Rê, muita gente acha que a Praia do Rosa só vale no verão, né?",
+      "prob_sem_fala": 0.389,
+      "logprob_medio": -0.166,
+      "palavras": [
+        {
+          "palavra": "Rê,",
+          "inicio": 1.43,
+          "fim": 1.91,
+          "probabilidade": 0.839
+        },
+        {
+          "palavra": "muita",
+          "inicio": 2.01,
+          "fim": 2.35,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "gente",
+          "inicio": 2.35,
+          "fim": 2.63,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "acha",
+          "inicio": 2.63,
+          "fim": 2.97,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "que",
+          "inicio": 2.97,
+          "fim": 3.31,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "a",
+          "inicio": 3.31,
+          "fim": 3.41,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "Praia",
+          "inicio": 3.41,
+          "fim": 3.61,
+          "probabilidade": 0.956
+        },
+        {
+          "palavra": "do",
+          "inicio": 3.61,
+          "fim": 3.77,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "Rosa",
+          "inicio": 3.77,
+          "fim": 4.01,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "só",
+          "inicio": 4.01,
+          "fim": 4.31,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "vale",
+          "inicio": 4.31,
+          "fim": 4.55,
+          "probabilidade": 0.893
+        },
+        {
+          "palavra": "no",
+          "inicio": 4.55,
+          "fim": 4.73,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "verão,",
+          "inicio": 4.73,
+          "fim": 5.27,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "né?",
+          "inicio": 5.27,
+          "fim": 5.45,
+          "probabilidade": 0.987
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 5.87,
+      "fim": 10.37,
+      "texto": "Então, tu que vive aqui o ano inteiro, o que tu diria pra quem nunca veio no inverno?",
+      "prob_sem_fala": 0.389,
+      "logprob_medio": -0.166,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 5.87,
+          "fim": 6.35,
+          "probabilidade": 0.936
+        },
+        {
+          "palavra": "tu",
+          "inicio": 6.45,
+          "fim": 6.71,
+          "probabilidade": 0.934
+        },
+        {
+          "palavra": "que",
+          "inicio": 6.71,
+          "fim": 6.83,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "vive",
+          "inicio": 6.83,
+          "fim": 7.05,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 7.05,
+          "fim": 7.25,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "o",
+          "inicio": 7.25,
+          "fim": 7.45,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ano",
+          "inicio": 7.45,
+          "fim": 7.59,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "inteiro,",
+          "inicio": 7.59,
+          "fim": 7.97,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 8.13,
+          "fim": 8.19,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "que",
+          "inicio": 8.19,
+          "fim": 8.25,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tu",
+          "inicio": 8.25,
+          "fim": 8.37,
+          "probabilidade": 0.978
+        },
+        {
+          "palavra": "diria",
+          "inicio": 8.37,
+          "fim": 8.83,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "pra",
+          "inicio": 8.83,
+          "fim": 8.97,
+          "probabilidade": 0.581
+        },
+        {
+          "palavra": "quem",
+          "inicio": 8.97,
+          "fim": 9.17,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "nunca",
+          "inicio": 9.17,
+          "fim": 9.39,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "veio",
+          "inicio": 9.39,
+          "fim": 9.65,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "no",
+          "inicio": 9.65,
+          "fim": 9.83,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "inverno?",
+          "inicio": 9.83,
+          "fim": 10.37,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 11.8,
+      "fim": 19.22,
+      "texto": "Sobre o inverno na Praia do Rosa, eu sou muito suspeita, porque quando eu vivo aquela Praia do Rosa,",
+      "prob_sem_fala": 0.389,
+      "logprob_medio": -0.166,
+      "palavras": [
+        {
+          "palavra": "Sobre",
+          "inicio": 11.8,
+          "fim": 12.28,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "o",
+          "inicio": 12.28,
+          "fim": 12.38,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "inverno",
+          "inicio": 12.38,
+          "fim": 12.96,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "na",
+          "inicio": 12.96,
+          "fim": 13.1,
+          "probabilidade": 0.964
+        },
+        {
+          "palavra": "Praia",
+          "inicio": 13.1,
+          "fim": 13.36,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "do",
+          "inicio": 13.36,
+          "fim": 13.5,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Rosa,",
+          "inicio": 13.5,
+          "fim": 13.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "eu",
+          "inicio": 13.86,
+          "fim": 14.0,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "sou",
+          "inicio": 14.0,
+          "fim": 14.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 14.14,
+          "fim": 14.44,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "suspeita,",
+          "inicio": 14.44,
+          "fim": 15.24,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "porque",
+          "inicio": 15.26,
+          "fim": 15.56,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "quando",
+          "inicio": 15.56,
+          "fim": 16.0,
+          "probabilidade": 0.857
+        },
+        {
+          "palavra": "eu",
+          "inicio": 16.0,
+          "fim": 16.48,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "vivo",
+          "inicio": 16.48,
+          "fim": 17.54,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "aquela",
+          "inicio": 17.54,
+          "fim": 18.14,
+          "probabilidade": 0.421
+        },
+        {
+          "palavra": "Praia",
+          "inicio": 18.14,
+          "fim": 18.62,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "do",
+          "inicio": 18.62,
+          "fim": 18.78,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Rosa,",
+          "inicio": 18.78,
+          "fim": 19.22,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "inicio": 19.42,
+      "fim": 28.95,
+      "texto": "que eu sempre sonhei em viver, aquela Praia do Rosa, muito, pegada muito natureza, muito roots,",
+      "prob_sem_fala": 0.389,
+      "logprob_medio": -0.166,
+      "palavras": [
+        {
+          "palavra": "que",
+          "inicio": 19.42,
+          "fim": 19.88,
+          "probabilidade": 0.945
+        },
+        {
+          "palavra": "eu",
+          "inicio": 19.88,
+          "fim": 19.98,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "sempre",
+          "inicio": 19.98,
+          "fim": 20.22,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "sonhei",
+          "inicio": 20.22,
+          "fim": 20.76,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "em",
+          "inicio": 20.76,
+          "fim": 20.88,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "viver,",
+          "inicio": 20.88,
+          "fim": 21.14,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "aquela",
+          "inicio": 21.32,
+          "fim": 22.22,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "Praia",
+          "inicio": 22.35,
+          "fim": 22.91,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "do",
+          "inicio": 22.91,
+          "fim": 23.05,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Rosa,",
+          "inicio": 23.05,
+          "fim": 23.61,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito,",
+          "inicio": 23.69,
+          "fim": 24.95,
+          "probabilidade": 0.819
+        },
+        {
+          "palavra": "pegada",
+          "inicio": 25.31,
+          "fim": 26.03,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "muito",
+          "inicio": 26.03,
+          "fim": 26.29,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "natureza,",
+          "inicio": 26.29,
+          "fim": 27.75,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "muito",
+          "inicio": 27.75,
+          "fim": 28.33,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "roots,",
+          "inicio": 28.33,
+          "fim": 28.95,
+          "probabilidade": 0.283
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "inicio": 28.95,
+      "fim": 33.99,
+      "texto": "que eu posso ir e explorar a praia, as trilhas.",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "que",
+          "inicio": 28.95,
+          "fim": 29.15,
+          "probabilidade": 0.646
+        },
+        {
+          "palavra": "eu",
+          "inicio": 29.15,
+          "fim": 29.33,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "posso",
+          "inicio": 29.33,
+          "fim": 29.65,
+          "probabilidade": 0.575
+        },
+        {
+          "palavra": "ir",
+          "inicio": 29.65,
+          "fim": 29.97,
+          "probabilidade": 0.686
+        },
+        {
+          "palavra": "e",
+          "inicio": 29.97,
+          "fim": 30.35,
+          "probabilidade": 0.678
+        },
+        {
+          "palavra": "explorar",
+          "inicio": 30.35,
+          "fim": 31.63,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 31.63,
+          "fim": 32.21,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "praia,",
+          "inicio": 32.21,
+          "fim": 32.91,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "as",
+          "inicio": 32.91,
+          "fim": 33.19,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "trilhas.",
+          "inicio": 33.19,
+          "fim": 33.99,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "inicio": 34.11,
+      "fim": 39.11,
+      "texto": "Eu sempre imaginei que fosse um lugar muito frio,",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "Eu",
+          "inicio": 34.11,
+          "fim": 34.57,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "sempre",
+          "inicio": 34.57,
+          "fim": 35.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "imaginei",
+          "inicio": 35.03,
+          "fim": 36.29,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 36.29,
+          "fim": 37.31,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "fosse",
+          "inicio": 37.37,
+          "fim": 37.75,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 37.75,
+          "fim": 37.93,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "lugar",
+          "inicio": 37.93,
+          "fim": 38.13,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 38.13,
+          "fim": 38.49,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "frio,",
+          "inicio": 38.49,
+          "fim": 39.11,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "inicio": 39.13,
+      "fim": 41.95,
+      "texto": "porque eu vim com toda essa experiência gaúcha,",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "porque",
+          "inicio": 39.13,
+          "fim": 39.41,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "eu",
+          "inicio": 39.41,
+          "fim": 39.59,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "vim",
+          "inicio": 39.59,
+          "fim": 39.89,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "com",
+          "inicio": 39.89,
+          "fim": 40.09,
+          "probabilidade": 0.887
+        },
+        {
+          "palavra": "toda",
+          "inicio": 40.09,
+          "fim": 40.35,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "essa",
+          "inicio": 40.35,
+          "fim": 40.55,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "experiência",
+          "inicio": 40.55,
+          "fim": 40.99,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "gaúcha,",
+          "inicio": 40.99,
+          "fim": 41.95,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "inicio": 42.05,
+      "fim": 44.56,
+      "texto": "mas aqui não é assim.",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "mas",
+          "inicio": 42.05,
+          "fim": 42.71,
+          "probabilidade": 0.634
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 42.74,
+          "fim": 43.8,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "não",
+          "inicio": 43.8,
+          "fim": 44.04,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 44.04,
+          "fim": 44.24,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "assim.",
+          "inicio": 44.24,
+          "fim": 44.56,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "inicio": 44.86,
+      "fim": 48.2,
+      "texto": "Então, tem momentos de frio, pode fazer muito frio,",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 44.86,
+          "fim": 45.1,
+          "probabilidade": 0.863
+        },
+        {
+          "palavra": "tem",
+          "inicio": 45.14,
+          "fim": 45.62,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "momentos",
+          "inicio": 45.62,
+          "fim": 46.1,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 46.1,
+          "fim": 46.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "frio,",
+          "inicio": 46.42,
+          "fim": 46.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "pode",
+          "inicio": 46.88,
+          "fim": 47.3,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "fazer",
+          "inicio": 47.3,
+          "fim": 47.6,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 47.6,
+          "fim": 47.86,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "frio,",
+          "inicio": 47.86,
+          "fim": 48.2,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "inicio": 48.22,
+      "fim": 49.48,
+      "texto": "mas o frio não segura.",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "mas",
+          "inicio": 48.22,
+          "fim": 48.36,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 48.36,
+          "fim": 48.48,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "frio",
+          "inicio": 48.48,
+          "fim": 48.74,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "não",
+          "inicio": 48.74,
+          "fim": 48.92,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "segura.",
+          "inicio": 48.92,
+          "fim": 49.48,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "inicio": 49.54,
+      "fim": 52.74,
+      "texto": "Já entra um vento nordeste e no outro dia, ao meio-dia,",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "Já",
+          "inicio": 49.54,
+          "fim": 50.02,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "entra",
+          "inicio": 50.02,
+          "fim": 50.42,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "um",
+          "inicio": 50.42,
+          "fim": 50.54,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "vento",
+          "inicio": 50.54,
+          "fim": 50.86,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "nordeste",
+          "inicio": 50.86,
+          "fim": 51.48,
+          "probabilidade": 0.97
+        },
+        {
+          "palavra": "e",
+          "inicio": 51.48,
+          "fim": 51.64,
+          "probabilidade": 0.908
+        },
+        {
+          "palavra": "no",
+          "inicio": 51.64,
+          "fim": 51.72,
+          "probabilidade": 0.937
+        },
+        {
+          "palavra": "outro",
+          "inicio": 51.72,
+          "fim": 51.98,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "dia,",
+          "inicio": 51.98,
+          "fim": 52.22,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ao",
+          "inicio": 52.22,
+          "fim": 52.34,
+          "probabilidade": 0.846
+        },
+        {
+          "palavra": "meio",
+          "inicio": 52.34,
+          "fim": 52.44,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "-dia,",
+          "inicio": 52.44,
+          "fim": 52.74,
+          "probabilidade": 0.84
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "inicio": 52.76,
+      "fim": 54.74,
+      "texto": "já se pode ir à praia.",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "já",
+          "inicio": 52.76,
+          "fim": 52.94,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "se",
+          "inicio": 52.94,
+          "fim": 53.66,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "pode",
+          "inicio": 53.66,
+          "fim": 54.0,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ir",
+          "inicio": 54.0,
+          "fim": 54.18,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "à",
+          "inicio": 54.18,
+          "fim": 54.28,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "praia.",
+          "inicio": 54.28,
+          "fim": 54.74,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "inicio": 55.58,
+      "fim": 58.34,
+      "texto": "Então, são nuances de frio.",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 55.58,
+          "fim": 56.18,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "são",
+          "inicio": 56.18,
+          "fim": 56.78,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "nuances",
+          "inicio": 56.78,
+          "fim": 57.28,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "de",
+          "inicio": 57.28,
+          "fim": 57.78,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "frio.",
+          "inicio": 57.78,
+          "fim": 58.34,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "inicio": 58.34,
+      "fim": 72.16,
+      "texto": "E aí nós temos a opção de tomar um vinho, de ligar o fogo, e fogo, mar, vinho, é muito civilizado esse momento, é muito aconchegante.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.135,
+      "palavras": [
+        {
+          "palavra": "E",
+          "inicio": 58.34,
+          "fim": 58.92,
+          "probabilidade": 0.859
+        },
+        {
+          "palavra": "aí",
+          "inicio": 58.92,
+          "fim": 59.14,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "nós",
+          "inicio": 59.14,
+          "fim": 59.38,
+          "probabilidade": 0.926
+        },
+        {
+          "palavra": "temos",
+          "inicio": 59.38,
+          "fim": 59.86,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 59.86,
+          "fim": 60.22,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "opção",
+          "inicio": 60.22,
+          "fim": 60.94,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 60.94,
+          "fim": 61.12,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "tomar",
+          "inicio": 61.12,
+          "fim": 61.38,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 61.38,
+          "fim": 61.54,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "vinho,",
+          "inicio": 61.54,
+          "fim": 62.1,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 62.16,
+          "fim": 62.54,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "ligar",
+          "inicio": 62.54,
+          "fim": 63.06,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "o",
+          "inicio": 63.06,
+          "fim": 63.36,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "fogo,",
+          "inicio": 63.36,
+          "fim": 64.18,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "e",
+          "inicio": 64.18,
+          "fim": 64.82,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "fogo,",
+          "inicio": 64.82,
+          "fim": 65.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "mar,",
+          "inicio": 65.7,
+          "fim": 66.04,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "vinho,",
+          "inicio": 66.26,
+          "fim": 67.08,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "é",
+          "inicio": 67.12,
+          "fim": 67.6,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 67.6,
+          "fim": 68.0,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "civilizado",
+          "inicio": 68.0,
+          "fim": 69.1,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "esse",
+          "inicio": 69.1,
+          "fim": 69.42,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "momento,",
+          "inicio": 69.42,
+          "fim": 69.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 70.2,
+          "fim": 70.56,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 70.56,
+          "fim": 71.04,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aconchegante.",
+          "inicio": 71.04,
+          "fim": 72.16,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "inicio": 72.18,
+      "fim": 80.66,
+      "texto": "Dá para a gente sentar, conversar, não tem aquele apelo da praia cedo, é um momento relax, maravilhoso.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.135,
+      "palavras": [
+        {
+          "palavra": "Dá",
+          "inicio": 72.18,
+          "fim": 72.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "para",
+          "inicio": 72.7,
+          "fim": 72.92,
+          "probabilidade": 0.415
+        },
+        {
+          "palavra": "a",
+          "inicio": 72.92,
+          "fim": 72.98,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "gente",
+          "inicio": 72.98,
+          "fim": 73.12,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "sentar,",
+          "inicio": 73.12,
+          "fim": 73.74,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "conversar,",
+          "inicio": 73.74,
+          "fim": 74.68,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "não",
+          "inicio": 74.7,
+          "fim": 74.88,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tem",
+          "inicio": 74.88,
+          "fim": 75.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aquele",
+          "inicio": 75.14,
+          "fim": 75.44,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "apelo",
+          "inicio": 75.44,
+          "fim": 76.18,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "da",
+          "inicio": 76.18,
+          "fim": 76.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "praia",
+          "inicio": 76.84,
+          "fim": 77.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "cedo,",
+          "inicio": 77.42,
+          "fim": 78.02,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "é",
+          "inicio": 78.18,
+          "fim": 78.36,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "um",
+          "inicio": 78.36,
+          "fim": 78.46,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "momento",
+          "inicio": 78.46,
+          "fim": 78.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "relax,",
+          "inicio": 78.84,
+          "fim": 79.3,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "maravilhoso.",
+          "inicio": 79.7,
+          "fim": 80.66,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "inicio": 82.04,
+      "fim": 87.04,
+      "texto": "Adorei, é muito civilizado, adorei, eu achei muito bom, muito bom.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.135,
+      "palavras": [
+        {
+          "palavra": "Adorei,",
+          "inicio": 82.04,
+          "fim": 82.8,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "é",
+          "inicio": 82.82,
+          "fim": 82.96,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 82.96,
+          "fim": 83.36,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "civilizado,",
+          "inicio": 83.36,
+          "fim": 84.04,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "adorei,",
+          "inicio": 84.26,
+          "fim": 84.9,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "eu",
+          "inicio": 84.9,
+          "fim": 85.06,
+          "probabilidade": 0.585
+        },
+        {
+          "palavra": "achei",
+          "inicio": 85.06,
+          "fim": 85.26,
+          "probabilidade": 0.977
+        },
+        {
+          "palavra": "muito",
+          "inicio": 85.26,
+          "fim": 85.7,
+          "probabilidade": 0.938
+        },
+        {
+          "palavra": "bom,",
+          "inicio": 85.7,
+          "fim": 86.3,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 86.34,
+          "fim": 86.62,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "bom.",
+          "inicio": 86.62,
+          "fim": 87.04,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "inicio": 87.58,
+      "fim": 89.14,
+      "texto": "Não, esse ano a gente vai viver",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Não,",
+          "inicio": 87.58,
+          "fim": 88.06,
+          "probabilidade": 0.527
+        },
+        {
+          "palavra": "esse",
+          "inicio": 88.16,
+          "fim": 88.34,
+          "probabilidade": 0.94
+        },
+        {
+          "palavra": "ano",
+          "inicio": 88.34,
+          "fim": 88.52,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 88.52,
+          "fim": 88.62,
+          "probabilidade": 0.96
+        },
+        {
+          "palavra": "gente",
+          "inicio": 88.62,
+          "fim": 88.74,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "vai",
+          "inicio": 88.74,
+          "fim": 88.96,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "viver",
+          "inicio": 88.96,
+          "fim": 89.14,
+          "probabilidade": 0.993
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "inicio": 89.14,
+      "fim": 91.1,
+      "texto": "Nossa primeira experiência aqui no inverno",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Nossa",
+          "inicio": 89.14,
+          "fim": 89.32,
+          "probabilidade": 0.07
+        },
+        {
+          "palavra": "primeira",
+          "inicio": 89.32,
+          "fim": 89.68,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "experiência",
+          "inicio": 89.68,
+          "fim": 90.1,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 90.1,
+          "fim": 90.42,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "no",
+          "inicio": 90.42,
+          "fim": 90.58,
+          "probabilidade": 0.96
+        },
+        {
+          "palavra": "inverno",
+          "inicio": 90.58,
+          "fim": 91.1,
+          "probabilidade": 0.97
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "inicio": 91.1,
+      "fim": 92.14,
+      "texto": "A sua, né, querida?",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 91.1,
+          "fim": 91.32,
+          "probabilidade": 0.956
+        },
+        {
+          "palavra": "sua,",
+          "inicio": 91.32,
+          "fim": 91.7,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "né,",
+          "inicio": 91.74,
+          "fim": 91.98,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "querida?",
+          "inicio": 92.0,
+          "fim": 92.14,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "inicio": 92.24,
+      "fim": 94.0,
+      "texto": "Eu já vi muitos de unha",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Eu",
+          "inicio": 92.24,
+          "fim": 92.46,
+          "probabilidade": 0.714
+        },
+        {
+          "palavra": "já",
+          "inicio": 92.46,
+          "fim": 92.66,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "vi",
+          "inicio": 92.66,
+          "fim": 92.78,
+          "probabilidade": 0.876
+        },
+        {
+          "palavra": "muitos",
+          "inicio": 92.78,
+          "fim": 93.48,
+          "probabilidade": 0.776
+        },
+        {
+          "palavra": "de",
+          "inicio": 93.48,
+          "fim": 93.86,
+          "probabilidade": 0.249
+        },
+        {
+          "palavra": "unha",
+          "inicio": 93.86,
+          "fim": 94.0,
+          "probabilidade": 0.255
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "inicio": 94.0,
+      "fim": 95.84,
+      "texto": "Claro que não diz que pode chover",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Claro",
+          "inicio": 94.0,
+          "fim": 94.08,
+          "probabilidade": 0.008
+        },
+        {
+          "palavra": "que",
+          "inicio": 94.08,
+          "fim": 94.54,
+          "probabilidade": 0.858
+        },
+        {
+          "palavra": "não",
+          "inicio": 94.54,
+          "fim": 94.6,
+          "probabilidade": 0.67
+        },
+        {
+          "palavra": "diz",
+          "inicio": 94.6,
+          "fim": 94.94,
+          "probabilidade": 0.953
+        },
+        {
+          "palavra": "que",
+          "inicio": 94.94,
+          "fim": 95.18,
+          "probabilidade": 0.613
+        },
+        {
+          "palavra": "pode",
+          "inicio": 95.18,
+          "fim": 95.4,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "chover",
+          "inicio": 95.4,
+          "fim": 95.84,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "inicio": 95.84,
+      "fim": 97.58,
+      "texto": "Pode dar um mau tempo",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Pode",
+          "inicio": 95.84,
+          "fim": 96.16,
+          "probabilidade": 0.819
+        },
+        {
+          "palavra": "dar",
+          "inicio": 96.16,
+          "fim": 96.48,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "um",
+          "inicio": 96.48,
+          "fim": 96.66,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "mau",
+          "inicio": 96.66,
+          "fim": 97.22,
+          "probabilidade": 0.978
+        },
+        {
+          "palavra": "tempo",
+          "inicio": 97.22,
+          "fim": 97.58,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "inicio": 97.58,
+      "fim": 100.14,
+      "texto": "É o inverno, a quebeira do mar",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "É",
+          "inicio": 97.58,
+          "fim": 98.24,
+          "probabilidade": 0.659
+        },
+        {
+          "palavra": "o",
+          "inicio": 98.24,
+          "fim": 98.66,
+          "probabilidade": 0.8
+        },
+        {
+          "palavra": "inverno,",
+          "inicio": 98.66,
+          "fim": 99.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 99.42,
+          "fim": 99.5,
+          "probabilidade": 0.558
+        },
+        {
+          "palavra": "quebeira",
+          "inicio": 99.5,
+          "fim": 99.78,
+          "probabilidade": 0.705
+        },
+        {
+          "palavra": "do",
+          "inicio": 99.78,
+          "fim": 99.94,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "mar",
+          "inicio": 99.94,
+          "fim": 100.14,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "inicio": 100.14,
+      "fim": 103.34,
+      "texto": "Mas, em geral, eu curto mais o inverno",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Mas,",
+          "inicio": 100.14,
+          "fim": 100.46,
+          "probabilidade": 0.963
+        },
+        {
+          "palavra": "em",
+          "inicio": 100.6,
+          "fim": 101.28,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "geral,",
+          "inicio": 101.28,
+          "fim": 101.68,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "eu",
+          "inicio": 101.7,
+          "fim": 102.0,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "curto",
+          "inicio": 102.0,
+          "fim": 102.46,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "mais",
+          "inicio": 102.46,
+          "fim": 102.66,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "o",
+          "inicio": 102.66,
+          "fim": 102.78,
+          "probabilidade": 0.944
+        },
+        {
+          "palavra": "inverno",
+          "inicio": 102.78,
+          "fim": 103.34,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "inicio": 104.5,
+      "fim": 107.33,
+      "texto": "Tu quer que a gente colhe essa do Natal?",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Tu",
+          "inicio": 104.5,
+          "fim": 104.98,
+          "probabilidade": 0.694
+        },
+        {
+          "palavra": "quer",
+          "inicio": 105.53,
+          "fim": 106.01,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 106.01,
+          "fim": 106.09,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 106.09,
+          "fim": 106.21,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "gente",
+          "inicio": 106.21,
+          "fim": 106.35,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "colhe",
+          "inicio": 106.35,
+          "fim": 106.67,
+          "probabilidade": 0.586
+        },
+        {
+          "palavra": "essa",
+          "inicio": 106.67,
+          "fim": 106.77,
+          "probabilidade": 0.588
+        },
+        {
+          "palavra": "do",
+          "inicio": 106.77,
+          "fim": 106.95,
+          "probabilidade": 0.918
+        },
+        {
+          "palavra": "Natal?",
+          "inicio": 106.95,
+          "fim": 107.33,
+          "probabilidade": 0.976
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "inicio": 107.41,
+      "fim": 108.21,
+      "texto": "Ou fazemos já?",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Ou",
+          "inicio": 107.41,
+          "fim": 107.51,
+          "probabilidade": 0.777
+        },
+        {
+          "palavra": "fazemos",
+          "inicio": 107.51,
+          "fim": 107.85,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "já?",
+          "inicio": 107.85,
+          "fim": 108.21,
+          "probabilidade": 0.981
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "inicio": 109.41,
+      "fim": 111.51,
+      "texto": "Podemos fazer, vamos colocar do Natal",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Podemos",
+          "inicio": 109.41,
+          "fim": 109.89,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "fazer,",
+          "inicio": 109.89,
+          "fim": 110.15,
+          "probabilidade": 0.909
+        },
+        {
+          "palavra": "vamos",
+          "inicio": 110.31,
+          "fim": 110.45,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "colocar",
+          "inicio": 110.45,
+          "fim": 110.77,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "do",
+          "inicio": 110.77,
+          "fim": 111.11,
+          "probabilidade": 0.829
+        },
+        {
+          "palavra": "Natal",
+          "inicio": 111.11,
+          "fim": 111.51,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "inicio": 111.51,
+      "fim": 112.13,
+      "texto": "Qualquer outra",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Qualquer",
+          "inicio": 111.51,
+          "fim": 111.91,
+          "probabilidade": 0.983
+        },
+        {
+          "palavra": "outra",
+          "inicio": 111.91,
+          "fim": 112.13,
+          "probabilidade": 0.622
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "inicio": 112.13,
+      "fim": 114.37,
+      "texto": "É o conselho pra Regina",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "É",
+          "inicio": 112.13,
+          "fim": 112.47,
+          "probabilidade": 0.526
+        },
+        {
+          "palavra": "o",
+          "inicio": 112.47,
+          "fim": 113.35,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "conselho",
+          "inicio": 113.35,
+          "fim": 113.99,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "pra",
+          "inicio": 113.99,
+          "fim": 114.13,
+          "probabilidade": 0.711
+        },
+        {
+          "palavra": "Regina",
+          "inicio": 114.13,
+          "fim": 114.37,
+          "probabilidade": 0.986
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "inicio": 114.37,
+      "fim": 115.67,
+      "texto": "Que chegou aqui no 85",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Que",
+          "inicio": 114.37,
+          "fim": 114.73,
+          "probabilidade": 0.427
+        },
+        {
+          "palavra": "chegou",
+          "inicio": 114.73,
+          "fim": 115.07,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 115.07,
+          "fim": 115.25,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "no",
+          "inicio": 115.25,
+          "fim": 115.39,
+          "probabilidade": 0.635
+        },
+        {
+          "palavra": "85",
+          "inicio": 115.39,
+          "fim": 115.67,
+          "probabilidade": 0.328
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "inicio": 115.67,
+      "fim": 116.77,
+      "texto": "Esse é bom",
+      "prob_sem_fala": 0.069,
+      "logprob_medio": -0.28,
+      "palavras": [
+        {
+          "palavra": "Esse",
+          "inicio": 115.67,
+          "fim": 116.47,
+          "probabilidade": 0.944
+        },
+        {
+          "palavra": "é",
+          "inicio": 116.47,
+          "fim": 116.61,
+          "probabilidade": 0.981
+        },
+        {
+          "palavra": "bom",
+          "inicio": 116.61,
+          "fim": 116.77,
+          "probabilidade": 0.984
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "inicio": 118.29,
+      "fim": 122.77,
+      "texto": "Então, Natal na Fazenda do Rosa deve ser bem diferente, né, Rê?",
+      "prob_sem_fala": 0.053,
+      "logprob_medio": -0.138,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 118.29,
+          "fim": 118.89,
+          "probabilidade": 0.548
+        },
+        {
+          "palavra": "Natal",
+          "inicio": 118.89,
+          "fim": 119.49,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "na",
+          "inicio": 119.49,
+          "fim": 119.59,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "Fazenda",
+          "inicio": 119.59,
+          "fim": 119.95,
+          "probabilidade": 0.835
+        },
+        {
+          "palavra": "do",
+          "inicio": 119.95,
+          "fim": 120.15,
+          "probabilidade": 0.97
+        },
+        {
+          "palavra": "Rosa",
+          "inicio": 120.15,
+          "fim": 120.43,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "deve",
+          "inicio": 120.43,
+          "fim": 120.83,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "ser",
+          "inicio": 120.83,
+          "fim": 121.17,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "bem",
+          "inicio": 121.17,
+          "fim": 121.67,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "diferente,",
+          "inicio": 121.67,
+          "fim": 122.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "né,",
+          "inicio": 122.43,
+          "fim": 122.57,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "Rê?",
+          "inicio": 122.61,
+          "fim": 122.77,
+          "probabilidade": 0.816
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "inicio": 122.99,
+      "fim": 128.53,
+      "texto": "Como que a família celebra o Natal aqui e o que os hóspedes vivem nessa noite?",
+      "prob_sem_fala": 0.053,
+      "logprob_medio": -0.138,
+      "palavras": [
+        {
+          "palavra": "Como",
+          "inicio": 122.99,
+          "fim": 123.59,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "que",
+          "inicio": 123.59,
+          "fim": 123.85,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "a",
+          "inicio": 123.85,
+          "fim": 123.97,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "família",
+          "inicio": 123.97,
+          "fim": 124.37,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "celebra",
+          "inicio": 124.37,
+          "fim": 125.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 125.03,
+          "fim": 125.15,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Natal",
+          "inicio": 125.15,
+          "fim": 125.47,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 125.47,
+          "fim": 125.71,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "e",
+          "inicio": 125.71,
+          "fim": 125.93,
+          "probabilidade": 0.806
+        },
+        {
+          "palavra": "o",
+          "inicio": 125.93,
+          "fim": 126.03,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "que",
+          "inicio": 126.03,
+          "fim": 126.05,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "os",
+          "inicio": 126.05,
+          "fim": 126.31,
+          "probabilidade": 0.9
+        },
+        {
+          "palavra": "hóspedes",
+          "inicio": 126.31,
+          "fim": 127.53,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "vivem",
+          "inicio": 127.53,
+          "fim": 127.97,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "nessa",
+          "inicio": 127.97,
+          "fim": 128.13,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "noite?",
+          "inicio": 128.13,
+          "fim": 128.53,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "inicio": 128.89,
+      "fim": 135.61,
+      "texto": "O Natal aqui na Fazenda é muito interessante, porque toda a nossa família se reúne,",
+      "prob_sem_fala": 0.053,
+      "logprob_medio": -0.138,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 128.89,
+          "fim": 129.25,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "Natal",
+          "inicio": 129.25,
+          "fim": 129.83,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 129.83,
+          "fim": 130.05,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "na",
+          "inicio": 130.05,
+          "fim": 130.21,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Fazenda",
+          "inicio": 130.21,
+          "fim": 130.67,
+          "probabilidade": 0.853
+        },
+        {
+          "palavra": "é",
+          "inicio": 130.67,
+          "fim": 130.79,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "muito",
+          "inicio": 130.79,
+          "fim": 131.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "interessante,",
+          "inicio": 131.03,
+          "fim": 131.65,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "porque",
+          "inicio": 131.75,
+          "fim": 132.17,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "toda",
+          "inicio": 132.17,
+          "fim": 133.29,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "a",
+          "inicio": 133.29,
+          "fim": 133.63,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "nossa",
+          "inicio": 133.63,
+          "fim": 134.09,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "família",
+          "inicio": 134.09,
+          "fim": 134.61,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "se",
+          "inicio": 134.61,
+          "fim": 134.91,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "reúne,",
+          "inicio": 134.91,
+          "fim": 135.61,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "inicio": 135.67,
+      "fim": 140.63,
+      "texto": "então hoje tem filhos que moram fora, netos que não estão aqui o tempo todo,",
+      "prob_sem_fala": 0.053,
+      "logprob_medio": -0.138,
+      "palavras": [
+        {
+          "palavra": "então",
+          "inicio": 135.67,
+          "fim": 135.93,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "hoje",
+          "inicio": 135.93,
+          "fim": 136.23,
+          "probabilidade": 0.688
+        },
+        {
+          "palavra": "tem",
+          "inicio": 136.23,
+          "fim": 136.45,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "filhos",
+          "inicio": 136.45,
+          "fim": 136.91,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 136.91,
+          "fim": 137.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "moram",
+          "inicio": 137.03,
+          "fim": 137.33,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "fora,",
+          "inicio": 137.33,
+          "fim": 137.65,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "netos",
+          "inicio": 137.75,
+          "fim": 138.61,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "que",
+          "inicio": 138.61,
+          "fim": 138.85,
+          "probabilidade": 0.763
+        },
+        {
+          "palavra": "não",
+          "inicio": 138.85,
+          "fim": 139.41,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "estão",
+          "inicio": 139.41,
+          "fim": 139.59,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 139.59,
+          "fim": 139.85,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 139.85,
+          "fim": 140.01,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tempo",
+          "inicio": 140.01,
+          "fim": 140.17,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "todo,",
+          "inicio": 140.17,
+          "fim": 140.63,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "inicio": 140.63,
+      "fim": 149.17,
+      "texto": "depois estudando, obviamente, aí no Natal nós nos encontramos e é o nosso spoiler de verão.",
+      "prob_sem_fala": 0.017,
+      "logprob_medio": -0.111,
+      "palavras": [
+        {
+          "palavra": "depois",
+          "inicio": 140.63,
+          "fim": 140.81,
+          "probabilidade": 0.531
+        },
+        {
+          "palavra": "estudando,",
+          "inicio": 140.81,
+          "fim": 141.73,
+          "probabilidade": 0.924
+        },
+        {
+          "palavra": "obviamente,",
+          "inicio": 141.77,
+          "fim": 142.03,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "aí",
+          "inicio": 142.57,
+          "fim": 142.69,
+          "probabilidade": 0.84
+        },
+        {
+          "palavra": "no",
+          "inicio": 142.69,
+          "fim": 142.91,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "Natal",
+          "inicio": 142.91,
+          "fim": 143.33,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "nós",
+          "inicio": 143.33,
+          "fim": 143.59,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "nos",
+          "inicio": 143.59,
+          "fim": 143.89,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "encontramos",
+          "inicio": 143.89,
+          "fim": 144.97,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "e",
+          "inicio": 144.97,
+          "fim": 145.97,
+          "probabilidade": 0.658
+        },
+        {
+          "palavra": "é",
+          "inicio": 145.97,
+          "fim": 146.19,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "o",
+          "inicio": 146.19,
+          "fim": 146.57,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "nosso",
+          "inicio": 146.57,
+          "fim": 147.79,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "spoiler",
+          "inicio": 147.79,
+          "fim": 148.37,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "de",
+          "inicio": 148.37,
+          "fim": 148.71,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "verão.",
+          "inicio": 148.71,
+          "fim": 149.17,
+          "probabilidade": 0.996
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "inicio": 149.19,
+      "fim": 157.23,
+      "texto": "A gente começa a se encontrar com aquela temporada quente, com a praia e com a casa da vovó e com as comidinhas,",
+      "prob_sem_fala": 0.017,
+      "logprob_medio": -0.111,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 149.19,
+          "fim": 149.57,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "gente",
+          "inicio": 149.57,
+          "fim": 149.73,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "começa",
+          "inicio": 149.73,
+          "fim": 150.11,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 150.11,
+          "fim": 150.35,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "se",
+          "inicio": 150.35,
+          "fim": 150.45,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "encontrar",
+          "inicio": 150.45,
+          "fim": 150.83,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "com",
+          "inicio": 150.83,
+          "fim": 151.15,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aquela",
+          "inicio": 151.15,
+          "fim": 151.29,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "temporada",
+          "inicio": 151.29,
+          "fim": 151.73,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "quente,",
+          "inicio": 151.73,
+          "fim": 152.21,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "com",
+          "inicio": 152.21,
+          "fim": 152.39,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 152.39,
+          "fim": 152.47,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "praia",
+          "inicio": 152.47,
+          "fim": 153.15,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "e",
+          "inicio": 153.15,
+          "fim": 153.77,
+          "probabilidade": 0.837
+        },
+        {
+          "palavra": "com",
+          "inicio": 153.77,
+          "fim": 153.97,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 153.97,
+          "fim": 154.05,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "casa",
+          "inicio": 154.05,
+          "fim": 154.37,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "da",
+          "inicio": 154.37,
+          "fim": 154.53,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "vovó",
+          "inicio": 154.53,
+          "fim": 155.13,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "e",
+          "inicio": 155.13,
+          "fim": 155.99,
+          "probabilidade": 0.734
+        },
+        {
+          "palavra": "com",
+          "inicio": 155.99,
+          "fim": 156.17,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "as",
+          "inicio": 156.17,
+          "fim": 156.35,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "comidinhas,",
+          "inicio": 156.35,
+          "fim": 157.23,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "inicio": 157.35,
+      "fim": 168.61,
+      "texto": "então é todo aquele encontro dos primos, é muito lindo e eu acho interessante porque as outras famílias também vêm.",
+      "prob_sem_fala": 0.017,
+      "logprob_medio": -0.111,
+      "palavras": [
+        {
+          "palavra": "então",
+          "inicio": 157.35,
+          "fim": 157.71,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 157.71,
+          "fim": 157.93,
+          "probabilidade": 0.962
+        },
+        {
+          "palavra": "todo",
+          "inicio": 157.93,
+          "fim": 158.53,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aquele",
+          "inicio": 158.53,
+          "fim": 158.89,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "encontro",
+          "inicio": 158.89,
+          "fim": 159.69,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "dos",
+          "inicio": 159.69,
+          "fim": 159.89,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "primos,",
+          "inicio": 159.89,
+          "fim": 160.75,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "é",
+          "inicio": 160.75,
+          "fim": 161.31,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 161.31,
+          "fim": 161.61,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "lindo",
+          "inicio": 161.61,
+          "fim": 162.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "e",
+          "inicio": 162.03,
+          "fim": 162.63,
+          "probabilidade": 0.235
+        },
+        {
+          "palavra": "eu",
+          "inicio": 162.63,
+          "fim": 162.77,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "acho",
+          "inicio": 162.77,
+          "fim": 163.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "interessante",
+          "inicio": 163.03,
+          "fim": 163.37,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "porque",
+          "inicio": 163.37,
+          "fim": 164.11,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "as",
+          "inicio": 164.11,
+          "fim": 165.47,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "outras",
+          "inicio": 166.17,
+          "fim": 166.69,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "famílias",
+          "inicio": 166.69,
+          "fim": 167.81,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "também",
+          "inicio": 167.81,
+          "fim": 168.15,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "vêm.",
+          "inicio": 168.15,
+          "fim": 168.61,
+          "probabilidade": 0.98
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "inicio": 168.61,
+      "fim": 175.61,
+      "texto": "Então, em geral, as cabanas são cheias de famílias e rola aquele climão de Natal,",
+      "prob_sem_fala": 0.006,
+      "logprob_medio": -0.193,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 168.61,
+          "fim": 169.29,
+          "probabilidade": 0.857
+        },
+        {
+          "palavra": "em",
+          "inicio": 169.47,
+          "fim": 169.71,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "geral,",
+          "inicio": 169.71,
+          "fim": 170.11,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "as",
+          "inicio": 170.13,
+          "fim": 170.31,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "cabanas",
+          "inicio": 170.31,
+          "fim": 170.89,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "são",
+          "inicio": 170.89,
+          "fim": 171.15,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "cheias",
+          "inicio": 171.15,
+          "fim": 172.17,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "de",
+          "inicio": 172.17,
+          "fim": 172.37,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "famílias",
+          "inicio": 172.37,
+          "fim": 173.27,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "e",
+          "inicio": 173.27,
+          "fim": 173.65,
+          "probabilidade": 0.744
+        },
+        {
+          "palavra": "rola",
+          "inicio": 173.65,
+          "fim": 174.27,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aquele",
+          "inicio": 174.27,
+          "fim": 174.43,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "climão",
+          "inicio": 174.43,
+          "fim": 174.91,
+          "probabilidade": 0.977
+        },
+        {
+          "palavra": "de",
+          "inicio": 174.91,
+          "fim": 175.11,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Natal,",
+          "inicio": 175.11,
+          "fim": 175.61,
+          "probabilidade": 0.99
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "inicio": 175.61,
+      "fim": 182.17,
+      "texto": "vem Papai Noel, se faz o encontro das crianças para a distribuição dos presentes.",
+      "prob_sem_fala": 0.006,
+      "logprob_medio": -0.193,
+      "palavras": [
+        {
+          "palavra": "vem",
+          "inicio": 175.61,
+          "fim": 176.09,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "Papai",
+          "inicio": 176.09,
+          "fim": 176.53,
+          "probabilidade": 0.935
+        },
+        {
+          "palavra": "Noel,",
+          "inicio": 176.53,
+          "fim": 176.77,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "se",
+          "inicio": 176.87,
+          "fim": 177.21,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "faz",
+          "inicio": 177.21,
+          "fim": 177.51,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 177.51,
+          "fim": 177.71,
+          "probabilidade": 0.897
+        },
+        {
+          "palavra": "encontro",
+          "inicio": 177.71,
+          "fim": 178.43,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "das",
+          "inicio": 178.43,
+          "fim": 178.97,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "crianças",
+          "inicio": 178.97,
+          "fim": 179.51,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "para",
+          "inicio": 179.51,
+          "fim": 180.11,
+          "probabilidade": 0.759
+        },
+        {
+          "palavra": "a",
+          "inicio": 180.11,
+          "fim": 180.21,
+          "probabilidade": 0.473
+        },
+        {
+          "palavra": "distribuição",
+          "inicio": 180.21,
+          "fim": 180.75,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "dos",
+          "inicio": 180.75,
+          "fim": 181.07,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "presentes.",
+          "inicio": 181.07,
+          "fim": 182.17,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "inicio": 182.63,
+      "fim": 189.77,
+      "texto": "Então, tem clima de tradição de Natal, Natal Penarim.",
+      "prob_sem_fala": 0.006,
+      "logprob_medio": -0.193,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 182.63,
+          "fim": 183.05,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tem",
+          "inicio": 183.15,
+          "fim": 183.43,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "clima",
+          "inicio": 183.43,
+          "fim": 184.23,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "de",
+          "inicio": 184.23,
+          "fim": 185.31,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tradição",
+          "inicio": 185.63,
+          "fim": 186.27,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 186.27,
+          "fim": 186.51,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Natal,",
+          "inicio": 186.51,
+          "fim": 187.17,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Natal",
+          "inicio": 187.81,
+          "fim": 189.31,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Penarim.",
+          "inicio": 189.31,
+          "fim": 189.77,
+          "probabilidade": 0.49
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "inicio": 193.56,
+      "fim": 207.48,
+      "texto": "E, Ren, se tu pudesse voltar em 1985 e dar um conselho pra Regina que chegou aqui nessa praia que não tinha nada, digamos assim, o que tu diria pra ela?",
+      "prob_sem_fala": 0.102,
+      "logprob_medio": -0.27,
+      "palavras": [
+        {
+          "palavra": "E,",
+          "inicio": 193.56,
+          "fim": 194.24,
+          "probabilidade": 0.208
+        },
+        {
+          "palavra": "Ren,",
+          "inicio": 194.4,
+          "fim": 195.08,
+          "probabilidade": 0.778
+        },
+        {
+          "palavra": "se",
+          "inicio": 195.3,
+          "fim": 196.0,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "tu",
+          "inicio": 196.0,
+          "fim": 196.18,
+          "probabilidade": 0.867
+        },
+        {
+          "palavra": "pudesse",
+          "inicio": 196.18,
+          "fim": 196.6,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "voltar",
+          "inicio": 196.6,
+          "fim": 196.94,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "em",
+          "inicio": 196.94,
+          "fim": 197.38,
+          "probabilidade": 0.724
+        },
+        {
+          "palavra": "1985",
+          "inicio": 197.38,
+          "fim": 197.94,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "e",
+          "inicio": 197.94,
+          "fim": 199.22,
+          "probabilidade": 0.95
+        },
+        {
+          "palavra": "dar",
+          "inicio": 199.22,
+          "fim": 199.48,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "um",
+          "inicio": 199.48,
+          "fim": 199.62,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "conselho",
+          "inicio": 199.62,
+          "fim": 200.38,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "pra",
+          "inicio": 200.38,
+          "fim": 200.52,
+          "probabilidade": 0.53
+        },
+        {
+          "palavra": "Regina",
+          "inicio": 200.52,
+          "fim": 200.8,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "que",
+          "inicio": 200.8,
+          "fim": 201.2,
+          "probabilidade": 0.849
+        },
+        {
+          "palavra": "chegou",
+          "inicio": 201.2,
+          "fim": 201.56,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "aqui",
+          "inicio": 201.56,
+          "fim": 201.96,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "nessa",
+          "inicio": 201.96,
+          "fim": 202.82,
+          "probabilidade": 0.78
+        },
+        {
+          "palavra": "praia",
+          "inicio": 202.82,
+          "fim": 203.34,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "que",
+          "inicio": 203.34,
+          "fim": 203.54,
+          "probabilidade": 0.923
+        },
+        {
+          "palavra": "não",
+          "inicio": 203.54,
+          "fim": 204.5,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "tinha",
+          "inicio": 204.5,
+          "fim": 204.78,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "nada,",
+          "inicio": 204.78,
+          "fim": 205.38,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "digamos",
+          "inicio": 205.44,
+          "fim": 206.12,
+          "probabilidade": 0.892
+        },
+        {
+          "palavra": "assim,",
+          "inicio": 206.12,
+          "fim": 206.4,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "o",
+          "inicio": 206.4,
+          "fim": 206.54,
+          "probabilidade": 0.958
+        },
+        {
+          "palavra": "que",
+          "inicio": 206.54,
+          "fim": 206.62,
+          "probabilidade": 0.976
+        },
+        {
+          "palavra": "tu",
+          "inicio": 206.62,
+          "fim": 206.76,
+          "probabilidade": 0.566
+        },
+        {
+          "palavra": "diria",
+          "inicio": 206.76,
+          "fim": 207.1,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "pra",
+          "inicio": 207.1,
+          "fim": 207.26,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "ela?",
+          "inicio": 207.26,
+          "fim": 207.48,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "inicio": 207.48,
+      "fim": 214.38,
+      "texto": "Se eu pudesse dar um conselho para aquela Regina jovem que chegou aqui, eu diria para ela",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.104,
+      "palavras": [
+        {
+          "palavra": "Se",
+          "inicio": 207.48,
+          "fim": 208.36,
+          "probabilidade": 0.741
+        },
+        {
+          "palavra": "eu",
+          "inicio": 208.62,
+          "fim": 208.8,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "pudesse",
+          "inicio": 208.8,
+          "fim": 209.2,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "dar",
+          "inicio": 209.2,
+          "fim": 209.4,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "um",
+          "inicio": 209.4,
+          "fim": 209.52,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "conselho",
+          "inicio": 209.52,
+          "fim": 210.34,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "para",
+          "inicio": 210.34,
+          "fim": 210.5,
+          "probabilidade": 0.788
+        },
+        {
+          "palavra": "aquela",
+          "inicio": 210.5,
+          "fim": 210.78,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "Regina",
+          "inicio": 210.78,
+          "fim": 211.16,
+          "probabilidade": 0.97
+        },
+        {
+          "palavra": "jovem",
+          "inicio": 211.16,
+          "fim": 211.76,
+          "probabilidade": 0.933
+        },
+        {
+          "palavra": "que",
+          "inicio": 211.76,
+          "fim": 211.88,
+          "probabilidade": 0.967
+        },
+        {
+          "palavra": "chegou",
+          "inicio": 211.88,
+          "fim": 212.14,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "aqui,",
+          "inicio": 212.14,
+          "fim": 212.46,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "eu",
+          "inicio": 212.68,
+          "fim": 213.3,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "diria",
+          "inicio": 213.3,
+          "fim": 213.78,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "para",
+          "inicio": 213.78,
+          "fim": 213.96,
+          "probabilidade": 0.928
+        },
+        {
+          "palavra": "ela",
+          "inicio": 213.96,
+          "fim": 214.38,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "inicio": 214.38,
+      "fim": 223.49,
+      "texto": "Não precisa ficar com medo, não precisa duvidar, porque a natureza realmente corresponde a tudo",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.104,
+      "palavras": [
+        {
+          "palavra": "Não",
+          "inicio": 214.38,
+          "fim": 214.74,
+          "probabilidade": 0.022
+        },
+        {
+          "palavra": "precisa",
+          "inicio": 214.74,
+          "fim": 215.2,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "ficar",
+          "inicio": 215.2,
+          "fim": 215.56,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "com",
+          "inicio": 215.56,
+          "fim": 215.78,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "medo,",
+          "inicio": 215.78,
+          "fim": 216.06,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "não",
+          "inicio": 216.2,
+          "fim": 216.38,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "precisa",
+          "inicio": 216.38,
+          "fim": 216.8,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "duvidar,",
+          "inicio": 216.8,
+          "fim": 217.68,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "porque",
+          "inicio": 217.74,
+          "fim": 218.3,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "a",
+          "inicio": 218.3,
+          "fim": 219.08,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "natureza",
+          "inicio": 219.08,
+          "fim": 219.82,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "realmente",
+          "inicio": 219.82,
+          "fim": 220.26,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "corresponde",
+          "inicio": 220.26,
+          "fim": 221.98,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "a",
+          "inicio": 221.98,
+          "fim": 222.92,
+          "probabilidade": 0.901
+        },
+        {
+          "palavra": "tudo",
+          "inicio": 223.11,
+          "fim": 223.49,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "inicio": 223.49,
+      "fim": 227.87,
+      "texto": "Que consegue solucionar as suas questões",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.104,
+      "palavras": [
+        {
+          "palavra": "Que",
+          "inicio": 223.49,
+          "fim": 224.77,
+          "probabilidade": 0.436
+        },
+        {
+          "palavra": "consegue",
+          "inicio": 224.77,
+          "fim": 225.41,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "solucionar",
+          "inicio": 225.41,
+          "fim": 226.79,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "as",
+          "inicio": 226.79,
+          "fim": 226.93,
+          "probabilidade": 0.973
+        },
+        {
+          "palavra": "suas",
+          "inicio": 226.93,
+          "fim": 227.17,
+          "probabilidade": 0.97
+        },
+        {
+          "palavra": "questões",
+          "inicio": 227.17,
+          "fim": 227.87,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "inicio": 227.87,
+      "fim": 233.39,
+      "texto": "Hoje nós temos esses orgânicos, desde aquela época a gente já tinha uma horta",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.104,
+      "palavras": [
+        {
+          "palavra": "Hoje",
+          "inicio": 227.87,
+          "fim": 228.75,
+          "probabilidade": 0.436
+        },
+        {
+          "palavra": "nós",
+          "inicio": 228.75,
+          "fim": 229.33,
+          "probabilidade": 0.92
+        },
+        {
+          "palavra": "temos",
+          "inicio": 229.33,
+          "fim": 229.73,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "esses",
+          "inicio": 229.73,
+          "fim": 230.03,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "orgânicos,",
+          "inicio": 230.03,
+          "fim": 230.85,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "desde",
+          "inicio": 231.01,
+          "fim": 231.21,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aquela",
+          "inicio": 231.21,
+          "fim": 231.53,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "época",
+          "inicio": 231.53,
+          "fim": 231.95,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 231.95,
+          "fim": 232.07,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "gente",
+          "inicio": 232.07,
+          "fim": 232.23,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "já",
+          "inicio": 232.23,
+          "fim": 232.45,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tinha",
+          "inicio": 232.45,
+          "fim": 232.73,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "uma",
+          "inicio": 232.73,
+          "fim": 232.93,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "horta",
+          "inicio": 232.93,
+          "fim": 233.39,
+          "probabilidade": 0.997
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "inicio": 233.39,
+      "fim": 240.87,
+      "texto": "Então, a gente consegue usar a natureza como um espaço para produzir um alimento de alta qualidade.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.126,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 233.39,
+          "fim": 233.59,
+          "probabilidade": 0.684
+        },
+        {
+          "palavra": "a",
+          "inicio": 233.77,
+          "fim": 233.89,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "gente",
+          "inicio": 233.89,
+          "fim": 234.07,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "consegue",
+          "inicio": 234.07,
+          "fim": 234.55,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "usar",
+          "inicio": 234.55,
+          "fim": 235.43,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "a",
+          "inicio": 235.43,
+          "fim": 235.63,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "natureza",
+          "inicio": 235.63,
+          "fim": 236.37,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "como",
+          "inicio": 236.37,
+          "fim": 237.03,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "um",
+          "inicio": 237.03,
+          "fim": 237.21,
+          "probabilidade": 0.95
+        },
+        {
+          "palavra": "espaço",
+          "inicio": 237.21,
+          "fim": 237.73,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "para",
+          "inicio": 237.73,
+          "fim": 238.13,
+          "probabilidade": 0.904
+        },
+        {
+          "palavra": "produzir",
+          "inicio": 238.13,
+          "fim": 238.79,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 238.79,
+          "fim": 238.89,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "alimento",
+          "inicio": 238.89,
+          "fim": 239.47,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 239.47,
+          "fim": 240.19,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "alta",
+          "inicio": 240.19,
+          "fim": 240.43,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "qualidade.",
+          "inicio": 240.43,
+          "fim": 240.87,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "inicio": 241.71,
+      "fim": 248.81,
+      "texto": "A gente consegue relaxar, consegue contemplar, desenvolver hormônios de bem-estar.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.126,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 241.71,
+          "fim": 242.09,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "gente",
+          "inicio": 242.09,
+          "fim": 242.31,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "consegue",
+          "inicio": 242.31,
+          "fim": 242.81,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "relaxar,",
+          "inicio": 242.81,
+          "fim": 243.69,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "consegue",
+          "inicio": 243.71,
+          "fim": 244.05,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "contemplar,",
+          "inicio": 244.05,
+          "fim": 245.29,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "desenvolver",
+          "inicio": 245.29,
+          "fim": 247.27,
+          "probabilidade": 0.938
+        },
+        {
+          "palavra": "hormônios",
+          "inicio": 247.27,
+          "fim": 248.03,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 248.03,
+          "fim": 248.19,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "bem",
+          "inicio": 248.19,
+          "fim": 248.43,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "-estar.",
+          "inicio": 248.43,
+          "fim": 248.81,
+          "probabilidade": 0.992
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "inicio": 249.31,
+      "fim": 257.89,
+      "texto": "Aquele estresse que a gente chegou da cidade já foi cedendo lugar a essas sensações de saúde, felicidade.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.126,
+      "palavras": [
+        {
+          "palavra": "Aquele",
+          "inicio": 249.31,
+          "fim": 249.69,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "estresse",
+          "inicio": 249.69,
+          "fim": 250.43,
+          "probabilidade": 0.973
+        },
+        {
+          "palavra": "que",
+          "inicio": 250.43,
+          "fim": 251.07,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "a",
+          "inicio": 251.07,
+          "fim": 251.15,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "gente",
+          "inicio": 251.15,
+          "fim": 251.35,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "chegou",
+          "inicio": 251.35,
+          "fim": 251.71,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "da",
+          "inicio": 251.71,
+          "fim": 251.93,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "cidade",
+          "inicio": 251.93,
+          "fim": 252.39,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "já",
+          "inicio": 252.39,
+          "fim": 252.67,
+          "probabilidade": 0.733
+        },
+        {
+          "palavra": "foi",
+          "inicio": 252.67,
+          "fim": 252.89,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "cedendo",
+          "inicio": 252.89,
+          "fim": 253.35,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "lugar",
+          "inicio": 253.35,
+          "fim": 253.67,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 253.67,
+          "fim": 254.55,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "essas",
+          "inicio": 254.55,
+          "fim": 254.93,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "sensações",
+          "inicio": 254.93,
+          "fim": 256.17,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 256.17,
+          "fim": 256.43,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "saúde,",
+          "inicio": 256.43,
+          "fim": 256.87,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "felicidade.",
+          "inicio": 256.91,
+          "fim": 257.89,
+          "probabilidade": 0.88
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "inicio": 257.89,
+      "fim": 262.41,
+      "texto": "A natureza realmente vale a pena, Regina",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.204,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 257.89,
+          "fim": 259.09,
+          "probabilidade": 0.306
+        },
+        {
+          "palavra": "natureza",
+          "inicio": 259.09,
+          "fim": 259.87,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "realmente",
+          "inicio": 259.87,
+          "fim": 260.63,
+          "probabilidade": 0.772
+        },
+        {
+          "palavra": "vale",
+          "inicio": 260.63,
+          "fim": 261.55,
+          "probabilidade": 0.83
+        },
+        {
+          "palavra": "a",
+          "inicio": 261.55,
+          "fim": 261.69,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "pena,",
+          "inicio": 261.69,
+          "fim": 262.07,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "Regina",
+          "inicio": 262.07,
+          "fim": 262.41,
+          "probabilidade": 0.994
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "inicio": 262.41,
+      "fim": 265.41,
+      "texto": "Tu pode fazer a tua aposta incondicional",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.204,
+      "palavras": [
+        {
+          "palavra": "Tu",
+          "inicio": 262.41,
+          "fim": 262.77,
+          "probabilidade": 0.414
+        },
+        {
+          "palavra": "pode",
+          "inicio": 262.77,
+          "fim": 263.15,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "fazer",
+          "inicio": 263.15,
+          "fim": 263.57,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "a",
+          "inicio": 263.57,
+          "fim": 263.71,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "tua",
+          "inicio": 263.71,
+          "fim": 263.83,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "aposta",
+          "inicio": 263.83,
+          "fim": 264.39,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "incondicional",
+          "inicio": 264.39,
+          "fim": 265.41,
+          "probabilidade": 0.995
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "inicio": 269.69,
+      "fim": 272.29,
+      "texto": "Foi, arrasou, foi maravilhoso",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.204,
+      "palavras": [
+        {
+          "palavra": "Foi,",
+          "inicio": 269.69,
+          "fim": 270.49,
+          "probabilidade": 0.922
+        },
+        {
+          "palavra": "arrasou,",
+          "inicio": 270.49,
+          "fim": 271.29,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "foi",
+          "inicio": 271.31,
+          "fim": 271.49,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "maravilhoso",
+          "inicio": 271.49,
+          "fim": 272.29,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "inicio": 272.29,
+      "fim": 274.45,
+      "texto": "Foi maravilhoso, muito bom",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.204,
+      "palavras": [
+        {
+          "palavra": "Foi",
+          "inicio": 272.29,
+          "fim": 272.61,
+          "probabilidade": 0.77
+        },
+        {
+          "palavra": "maravilhoso,",
+          "inicio": 272.61,
+          "fim": 273.27,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "muito",
+          "inicio": 273.35,
+          "fim": 274.05,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "bom",
+          "inicio": 274.05,
+          "fim": 274.45,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "inicio": 274.45,
+      "fim": 275.99,
+      "texto": "Eu me invento na hora",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.204,
+      "palavras": [
+        {
+          "palavra": "Eu",
+          "inicio": 274.45,
+          "fim": 274.85,
+          "probabilidade": 0.594
+        },
+        {
+          "palavra": "me",
+          "inicio": 274.85,
+          "fim": 275.17,
+          "probabilidade": 0.49
+        },
+        {
+          "palavra": "invento",
+          "inicio": 275.17,
+          "fim": 275.69,
+          "probabilidade": 0.722
+        },
+        {
+          "palavra": "na",
+          "inicio": 275.69,
+          "fim": 275.75,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "hora",
+          "inicio": 275.75,
+          "fim": 275.99,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "inicio": 275.99,
+      "fim": 277.41,
+      "texto": "Foi muito bom",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.204,
+      "palavras": [
+        {
+          "palavra": "Foi",
+          "inicio": 275.99,
+          "fim": 276.49,
+          "probabilidade": 0.565
+        },
+        {
+          "palavra": "muito",
+          "inicio": 276.49,
+          "fim": 277.17,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "bom",
+          "inicio": 277.17,
+          "fim": 277.41,
+          "probabilidade": 0.982
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "inicio": 277.41,
+      "fim": 279.19,
+      "texto": "Mas isso é muito importante",
+      "prob_sem_fala": 0.03,
+      "logprob_medio": -0.204,
+      "palavras": [
+        {
+          "palavra": "Mas",
+          "inicio": 277.41,
+          "fim": 278.07,
+          "probabilidade": 0.693
+        },
+        {
+          "palavra": "isso",
+          "inicio": 278.07,
+          "fim": 278.47,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "é",
+          "inicio": 278.47,
+          "fim": 278.57,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito",
+          "inicio": 278.57,
+          "fim": 278.73,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "importante",
+          "inicio": 278.73,
+          "fim": 279.19,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Vamos",
+      "inicio": 0.21,
+      "fim": 0.63,
+      "probabilidade": 0.66
+    },
+    {
+      "palavra": "lá,",
+      "inicio": 0.63,
+      "fim": 0.79,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "então.",
+      "inicio": 0.81,
+      "fim": 1.01,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "Rê,",
+      "inicio": 1.43,
+      "fim": 1.91,
+      "probabilidade": 0.839
+    },
+    {
+      "palavra": "muita",
+      "inicio": 2.01,
+      "fim": 2.35,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "gente",
+      "inicio": 2.35,
+      "fim": 2.63,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "acha",
+      "inicio": 2.63,
+      "fim": 2.97,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.97,
+      "fim": 3.31,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "a",
+      "inicio": 3.31,
+      "fim": 3.41,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "Praia",
+      "inicio": 3.41,
+      "fim": 3.61,
+      "probabilidade": 0.956
+    },
+    {
+      "palavra": "do",
+      "inicio": 3.61,
+      "fim": 3.77,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "Rosa",
+      "inicio": 3.77,
+      "fim": 4.01,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "só",
+      "inicio": 4.01,
+      "fim": 4.31,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "vale",
+      "inicio": 4.31,
+      "fim": 4.55,
+      "probabilidade": 0.893
+    },
+    {
+      "palavra": "no",
+      "inicio": 4.55,
+      "fim": 4.73,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "verão,",
+      "inicio": 4.73,
+      "fim": 5.27,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "né?",
+      "inicio": 5.27,
+      "fim": 5.45,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 5.87,
+      "fim": 6.35,
+      "probabilidade": 0.936
+    },
+    {
+      "palavra": "tu",
+      "inicio": 6.45,
+      "fim": 6.71,
+      "probabilidade": 0.934
+    },
+    {
+      "palavra": "que",
+      "inicio": 6.71,
+      "fim": 6.83,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "vive",
+      "inicio": 6.83,
+      "fim": 7.05,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 7.05,
+      "fim": 7.25,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "o",
+      "inicio": 7.25,
+      "fim": 7.45,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ano",
+      "inicio": 7.45,
+      "fim": 7.59,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "inteiro,",
+      "inicio": 7.59,
+      "fim": 7.97,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 8.13,
+      "fim": 8.19,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "que",
+      "inicio": 8.19,
+      "fim": 8.25,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tu",
+      "inicio": 8.25,
+      "fim": 8.37,
+      "probabilidade": 0.978
+    },
+    {
+      "palavra": "diria",
+      "inicio": 8.37,
+      "fim": 8.83,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "pra",
+      "inicio": 8.83,
+      "fim": 8.97,
+      "probabilidade": 0.581
+    },
+    {
+      "palavra": "quem",
+      "inicio": 8.97,
+      "fim": 9.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "nunca",
+      "inicio": 9.17,
+      "fim": 9.39,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "veio",
+      "inicio": 9.39,
+      "fim": 9.65,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "no",
+      "inicio": 9.65,
+      "fim": 9.83,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "inverno?",
+      "inicio": 9.83,
+      "fim": 10.37,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Sobre",
+      "inicio": 11.8,
+      "fim": 12.28,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "o",
+      "inicio": 12.28,
+      "fim": 12.38,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "inverno",
+      "inicio": 12.38,
+      "fim": 12.96,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "na",
+      "inicio": 12.96,
+      "fim": 13.1,
+      "probabilidade": 0.964
+    },
+    {
+      "palavra": "Praia",
+      "inicio": 13.1,
+      "fim": 13.36,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "do",
+      "inicio": 13.36,
+      "fim": 13.5,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Rosa,",
+      "inicio": 13.5,
+      "fim": 13.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "eu",
+      "inicio": 13.86,
+      "fim": 14.0,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "sou",
+      "inicio": 14.0,
+      "fim": 14.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 14.14,
+      "fim": 14.44,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "suspeita,",
+      "inicio": 14.44,
+      "fim": 15.24,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "porque",
+      "inicio": 15.26,
+      "fim": 15.56,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "quando",
+      "inicio": 15.56,
+      "fim": 16.0,
+      "probabilidade": 0.857
+    },
+    {
+      "palavra": "eu",
+      "inicio": 16.0,
+      "fim": 16.48,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "vivo",
+      "inicio": 16.48,
+      "fim": 17.54,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "aquela",
+      "inicio": 17.54,
+      "fim": 18.14,
+      "probabilidade": 0.421
+    },
+    {
+      "palavra": "Praia",
+      "inicio": 18.14,
+      "fim": 18.62,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "do",
+      "inicio": 18.62,
+      "fim": 18.78,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Rosa,",
+      "inicio": 18.78,
+      "fim": 19.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 19.42,
+      "fim": 19.88,
+      "probabilidade": 0.945
+    },
+    {
+      "palavra": "eu",
+      "inicio": 19.88,
+      "fim": 19.98,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "sempre",
+      "inicio": 19.98,
+      "fim": 20.22,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "sonhei",
+      "inicio": 20.22,
+      "fim": 20.76,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "em",
+      "inicio": 20.76,
+      "fim": 20.88,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "viver,",
+      "inicio": 20.88,
+      "fim": 21.14,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "aquela",
+      "inicio": 21.32,
+      "fim": 22.22,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "Praia",
+      "inicio": 22.35,
+      "fim": 22.91,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "do",
+      "inicio": 22.91,
+      "fim": 23.05,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Rosa,",
+      "inicio": 23.05,
+      "fim": 23.61,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito,",
+      "inicio": 23.69,
+      "fim": 24.95,
+      "probabilidade": 0.819
+    },
+    {
+      "palavra": "pegada",
+      "inicio": 25.31,
+      "fim": 26.03,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "muito",
+      "inicio": 26.03,
+      "fim": 26.29,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "natureza,",
+      "inicio": 26.29,
+      "fim": 27.75,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "muito",
+      "inicio": 27.75,
+      "fim": 28.33,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "roots,",
+      "inicio": 28.33,
+      "fim": 28.95,
+      "probabilidade": 0.283
+    },
+    {
+      "palavra": "que",
+      "inicio": 28.95,
+      "fim": 29.15,
+      "probabilidade": 0.646
+    },
+    {
+      "palavra": "eu",
+      "inicio": 29.15,
+      "fim": 29.33,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "posso",
+      "inicio": 29.33,
+      "fim": 29.65,
+      "probabilidade": 0.575
+    },
+    {
+      "palavra": "ir",
+      "inicio": 29.65,
+      "fim": 29.97,
+      "probabilidade": 0.686
+    },
+    {
+      "palavra": "e",
+      "inicio": 29.97,
+      "fim": 30.35,
+      "probabilidade": 0.678
+    },
+    {
+      "palavra": "explorar",
+      "inicio": 30.35,
+      "fim": 31.63,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 31.63,
+      "fim": 32.21,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "praia,",
+      "inicio": 32.21,
+      "fim": 32.91,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "as",
+      "inicio": 32.91,
+      "fim": 33.19,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "trilhas.",
+      "inicio": 33.19,
+      "fim": 33.99,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Eu",
+      "inicio": 34.11,
+      "fim": 34.57,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "sempre",
+      "inicio": 34.57,
+      "fim": 35.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "imaginei",
+      "inicio": 35.03,
+      "fim": 36.29,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 36.29,
+      "fim": 37.31,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "fosse",
+      "inicio": 37.37,
+      "fim": 37.75,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 37.75,
+      "fim": 37.93,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "lugar",
+      "inicio": 37.93,
+      "fim": 38.13,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 38.13,
+      "fim": 38.49,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "frio,",
+      "inicio": 38.49,
+      "fim": 39.11,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "porque",
+      "inicio": 39.13,
+      "fim": 39.41,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "eu",
+      "inicio": 39.41,
+      "fim": 39.59,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "vim",
+      "inicio": 39.59,
+      "fim": 39.89,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "com",
+      "inicio": 39.89,
+      "fim": 40.09,
+      "probabilidade": 0.887
+    },
+    {
+      "palavra": "toda",
+      "inicio": 40.09,
+      "fim": 40.35,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "essa",
+      "inicio": 40.35,
+      "fim": 40.55,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "experiência",
+      "inicio": 40.55,
+      "fim": 40.99,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "gaúcha,",
+      "inicio": 40.99,
+      "fim": 41.95,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "mas",
+      "inicio": 42.05,
+      "fim": 42.71,
+      "probabilidade": 0.634
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 42.74,
+      "fim": 43.8,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "não",
+      "inicio": 43.8,
+      "fim": 44.04,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 44.04,
+      "fim": 44.24,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "assim.",
+      "inicio": 44.24,
+      "fim": 44.56,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 44.86,
+      "fim": 45.1,
+      "probabilidade": 0.863
+    },
+    {
+      "palavra": "tem",
+      "inicio": 45.14,
+      "fim": 45.62,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "momentos",
+      "inicio": 45.62,
+      "fim": 46.1,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 46.1,
+      "fim": 46.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "frio,",
+      "inicio": 46.42,
+      "fim": 46.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "pode",
+      "inicio": 46.88,
+      "fim": 47.3,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "fazer",
+      "inicio": 47.3,
+      "fim": 47.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 47.6,
+      "fim": 47.86,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "frio,",
+      "inicio": 47.86,
+      "fim": 48.2,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "mas",
+      "inicio": 48.22,
+      "fim": 48.36,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 48.36,
+      "fim": 48.48,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "frio",
+      "inicio": 48.48,
+      "fim": 48.74,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "não",
+      "inicio": 48.74,
+      "fim": 48.92,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "segura.",
+      "inicio": 48.92,
+      "fim": 49.48,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "Já",
+      "inicio": 49.54,
+      "fim": 50.02,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "entra",
+      "inicio": 50.02,
+      "fim": 50.42,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "um",
+      "inicio": 50.42,
+      "fim": 50.54,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "vento",
+      "inicio": 50.54,
+      "fim": 50.86,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "nordeste",
+      "inicio": 50.86,
+      "fim": 51.48,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "e",
+      "inicio": 51.48,
+      "fim": 51.64,
+      "probabilidade": 0.908
+    },
+    {
+      "palavra": "no",
+      "inicio": 51.64,
+      "fim": 51.72,
+      "probabilidade": 0.937
+    },
+    {
+      "palavra": "outro",
+      "inicio": 51.72,
+      "fim": 51.98,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "dia,",
+      "inicio": 51.98,
+      "fim": 52.22,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ao",
+      "inicio": 52.22,
+      "fim": 52.34,
+      "probabilidade": 0.846
+    },
+    {
+      "palavra": "meio",
+      "inicio": 52.34,
+      "fim": 52.44,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "-dia,",
+      "inicio": 52.44,
+      "fim": 52.74,
+      "probabilidade": 0.84
+    },
+    {
+      "palavra": "já",
+      "inicio": 52.76,
+      "fim": 52.94,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "se",
+      "inicio": 52.94,
+      "fim": 53.66,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "pode",
+      "inicio": 53.66,
+      "fim": 54.0,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ir",
+      "inicio": 54.0,
+      "fim": 54.18,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "à",
+      "inicio": 54.18,
+      "fim": 54.28,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "praia.",
+      "inicio": 54.28,
+      "fim": 54.74,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 55.58,
+      "fim": 56.18,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "são",
+      "inicio": 56.18,
+      "fim": 56.78,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "nuances",
+      "inicio": 56.78,
+      "fim": 57.28,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "de",
+      "inicio": 57.28,
+      "fim": 57.78,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "frio.",
+      "inicio": 57.78,
+      "fim": 58.34,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "E",
+      "inicio": 58.34,
+      "fim": 58.92,
+      "probabilidade": 0.859
+    },
+    {
+      "palavra": "aí",
+      "inicio": 58.92,
+      "fim": 59.14,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "nós",
+      "inicio": 59.14,
+      "fim": 59.38,
+      "probabilidade": 0.926
+    },
+    {
+      "palavra": "temos",
+      "inicio": 59.38,
+      "fim": 59.86,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 59.86,
+      "fim": 60.22,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "opção",
+      "inicio": 60.22,
+      "fim": 60.94,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 60.94,
+      "fim": 61.12,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "tomar",
+      "inicio": 61.12,
+      "fim": 61.38,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 61.38,
+      "fim": 61.54,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "vinho,",
+      "inicio": 61.54,
+      "fim": 62.1,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 62.16,
+      "fim": 62.54,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "ligar",
+      "inicio": 62.54,
+      "fim": 63.06,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "o",
+      "inicio": 63.06,
+      "fim": 63.36,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "fogo,",
+      "inicio": 63.36,
+      "fim": 64.18,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "e",
+      "inicio": 64.18,
+      "fim": 64.82,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "fogo,",
+      "inicio": 64.82,
+      "fim": 65.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "mar,",
+      "inicio": 65.7,
+      "fim": 66.04,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "vinho,",
+      "inicio": 66.26,
+      "fim": 67.08,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "é",
+      "inicio": 67.12,
+      "fim": 67.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 67.6,
+      "fim": 68.0,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "civilizado",
+      "inicio": 68.0,
+      "fim": 69.1,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "esse",
+      "inicio": 69.1,
+      "fim": 69.42,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "momento,",
+      "inicio": 69.42,
+      "fim": 69.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 70.2,
+      "fim": 70.56,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 70.56,
+      "fim": 71.04,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aconchegante.",
+      "inicio": 71.04,
+      "fim": 72.16,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Dá",
+      "inicio": 72.18,
+      "fim": 72.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "para",
+      "inicio": 72.7,
+      "fim": 72.92,
+      "probabilidade": 0.415
+    },
+    {
+      "palavra": "a",
+      "inicio": 72.92,
+      "fim": 72.98,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "gente",
+      "inicio": 72.98,
+      "fim": 73.12,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "sentar,",
+      "inicio": 73.12,
+      "fim": 73.74,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "conversar,",
+      "inicio": 73.74,
+      "fim": 74.68,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "não",
+      "inicio": 74.7,
+      "fim": 74.88,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tem",
+      "inicio": 74.88,
+      "fim": 75.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aquele",
+      "inicio": 75.14,
+      "fim": 75.44,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "apelo",
+      "inicio": 75.44,
+      "fim": 76.18,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "da",
+      "inicio": 76.18,
+      "fim": 76.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "praia",
+      "inicio": 76.84,
+      "fim": 77.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "cedo,",
+      "inicio": 77.42,
+      "fim": 78.02,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "é",
+      "inicio": 78.18,
+      "fim": 78.36,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "um",
+      "inicio": 78.36,
+      "fim": 78.46,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "momento",
+      "inicio": 78.46,
+      "fim": 78.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "relax,",
+      "inicio": 78.84,
+      "fim": 79.3,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "maravilhoso.",
+      "inicio": 79.7,
+      "fim": 80.66,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Adorei,",
+      "inicio": 82.04,
+      "fim": 82.8,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "é",
+      "inicio": 82.82,
+      "fim": 82.96,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 82.96,
+      "fim": 83.36,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "civilizado,",
+      "inicio": 83.36,
+      "fim": 84.04,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "adorei,",
+      "inicio": 84.26,
+      "fim": 84.9,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "eu",
+      "inicio": 84.9,
+      "fim": 85.06,
+      "probabilidade": 0.585
+    },
+    {
+      "palavra": "achei",
+      "inicio": 85.06,
+      "fim": 85.26,
+      "probabilidade": 0.977
+    },
+    {
+      "palavra": "muito",
+      "inicio": 85.26,
+      "fim": 85.7,
+      "probabilidade": 0.938
+    },
+    {
+      "palavra": "bom,",
+      "inicio": 85.7,
+      "fim": 86.3,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 86.34,
+      "fim": 86.62,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "bom.",
+      "inicio": 86.62,
+      "fim": 87.04,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Não,",
+      "inicio": 87.58,
+      "fim": 88.06,
+      "probabilidade": 0.527
+    },
+    {
+      "palavra": "esse",
+      "inicio": 88.16,
+      "fim": 88.34,
+      "probabilidade": 0.94
+    },
+    {
+      "palavra": "ano",
+      "inicio": 88.34,
+      "fim": 88.52,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 88.52,
+      "fim": 88.62,
+      "probabilidade": 0.96
+    },
+    {
+      "palavra": "gente",
+      "inicio": 88.62,
+      "fim": 88.74,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "vai",
+      "inicio": 88.74,
+      "fim": 88.96,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "viver",
+      "inicio": 88.96,
+      "fim": 89.14,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "Nossa",
+      "inicio": 89.14,
+      "fim": 89.32,
+      "probabilidade": 0.07
+    },
+    {
+      "palavra": "primeira",
+      "inicio": 89.32,
+      "fim": 89.68,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "experiência",
+      "inicio": 89.68,
+      "fim": 90.1,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 90.1,
+      "fim": 90.42,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "no",
+      "inicio": 90.42,
+      "fim": 90.58,
+      "probabilidade": 0.96
+    },
+    {
+      "palavra": "inverno",
+      "inicio": 90.58,
+      "fim": 91.1,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "A",
+      "inicio": 91.1,
+      "fim": 91.32,
+      "probabilidade": 0.956
+    },
+    {
+      "palavra": "sua,",
+      "inicio": 91.32,
+      "fim": 91.7,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "né,",
+      "inicio": 91.74,
+      "fim": 91.98,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "querida?",
+      "inicio": 92.0,
+      "fim": 92.14,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "Eu",
+      "inicio": 92.24,
+      "fim": 92.46,
+      "probabilidade": 0.714
+    },
+    {
+      "palavra": "já",
+      "inicio": 92.46,
+      "fim": 92.66,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "vi",
+      "inicio": 92.66,
+      "fim": 92.78,
+      "probabilidade": 0.876
+    },
+    {
+      "palavra": "muitos",
+      "inicio": 92.78,
+      "fim": 93.48,
+      "probabilidade": 0.776
+    },
+    {
+      "palavra": "de",
+      "inicio": 93.48,
+      "fim": 93.86,
+      "probabilidade": 0.249
+    },
+    {
+      "palavra": "unha",
+      "inicio": 93.86,
+      "fim": 94.0,
+      "probabilidade": 0.255
+    },
+    {
+      "palavra": "Claro",
+      "inicio": 94.0,
+      "fim": 94.08,
+      "probabilidade": 0.008
+    },
+    {
+      "palavra": "que",
+      "inicio": 94.08,
+      "fim": 94.54,
+      "probabilidade": 0.858
+    },
+    {
+      "palavra": "não",
+      "inicio": 94.54,
+      "fim": 94.6,
+      "probabilidade": 0.67
+    },
+    {
+      "palavra": "diz",
+      "inicio": 94.6,
+      "fim": 94.94,
+      "probabilidade": 0.953
+    },
+    {
+      "palavra": "que",
+      "inicio": 94.94,
+      "fim": 95.18,
+      "probabilidade": 0.613
+    },
+    {
+      "palavra": "pode",
+      "inicio": 95.18,
+      "fim": 95.4,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "chover",
+      "inicio": 95.4,
+      "fim": 95.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Pode",
+      "inicio": 95.84,
+      "fim": 96.16,
+      "probabilidade": 0.819
+    },
+    {
+      "palavra": "dar",
+      "inicio": 96.16,
+      "fim": 96.48,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "um",
+      "inicio": 96.48,
+      "fim": 96.66,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "mau",
+      "inicio": 96.66,
+      "fim": 97.22,
+      "probabilidade": 0.978
+    },
+    {
+      "palavra": "tempo",
+      "inicio": 97.22,
+      "fim": 97.58,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "É",
+      "inicio": 97.58,
+      "fim": 98.24,
+      "probabilidade": 0.659
+    },
+    {
+      "palavra": "o",
+      "inicio": 98.24,
+      "fim": 98.66,
+      "probabilidade": 0.8
+    },
+    {
+      "palavra": "inverno,",
+      "inicio": 98.66,
+      "fim": 99.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 99.42,
+      "fim": 99.5,
+      "probabilidade": 0.558
+    },
+    {
+      "palavra": "quebeira",
+      "inicio": 99.5,
+      "fim": 99.78,
+      "probabilidade": 0.705
+    },
+    {
+      "palavra": "do",
+      "inicio": 99.78,
+      "fim": 99.94,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "mar",
+      "inicio": 99.94,
+      "fim": 100.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Mas,",
+      "inicio": 100.14,
+      "fim": 100.46,
+      "probabilidade": 0.963
+    },
+    {
+      "palavra": "em",
+      "inicio": 100.6,
+      "fim": 101.28,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "geral,",
+      "inicio": 101.28,
+      "fim": 101.68,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "eu",
+      "inicio": 101.7,
+      "fim": 102.0,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "curto",
+      "inicio": 102.0,
+      "fim": 102.46,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "mais",
+      "inicio": 102.46,
+      "fim": 102.66,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "o",
+      "inicio": 102.66,
+      "fim": 102.78,
+      "probabilidade": 0.944
+    },
+    {
+      "palavra": "inverno",
+      "inicio": 102.78,
+      "fim": 103.34,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Tu",
+      "inicio": 104.5,
+      "fim": 104.98,
+      "probabilidade": 0.694
+    },
+    {
+      "palavra": "quer",
+      "inicio": 105.53,
+      "fim": 106.01,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 106.01,
+      "fim": 106.09,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 106.09,
+      "fim": 106.21,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "gente",
+      "inicio": 106.21,
+      "fim": 106.35,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "colhe",
+      "inicio": 106.35,
+      "fim": 106.67,
+      "probabilidade": 0.586
+    },
+    {
+      "palavra": "essa",
+      "inicio": 106.67,
+      "fim": 106.77,
+      "probabilidade": 0.588
+    },
+    {
+      "palavra": "do",
+      "inicio": 106.77,
+      "fim": 106.95,
+      "probabilidade": 0.918
+    },
+    {
+      "palavra": "Natal?",
+      "inicio": 106.95,
+      "fim": 107.33,
+      "probabilidade": 0.976
+    },
+    {
+      "palavra": "Ou",
+      "inicio": 107.41,
+      "fim": 107.51,
+      "probabilidade": 0.777
+    },
+    {
+      "palavra": "fazemos",
+      "inicio": 107.51,
+      "fim": 107.85,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "já?",
+      "inicio": 107.85,
+      "fim": 108.21,
+      "probabilidade": 0.981
+    },
+    {
+      "palavra": "Podemos",
+      "inicio": 109.41,
+      "fim": 109.89,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "fazer,",
+      "inicio": 109.89,
+      "fim": 110.15,
+      "probabilidade": 0.909
+    },
+    {
+      "palavra": "vamos",
+      "inicio": 110.31,
+      "fim": 110.45,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "colocar",
+      "inicio": 110.45,
+      "fim": 110.77,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "do",
+      "inicio": 110.77,
+      "fim": 111.11,
+      "probabilidade": 0.829
+    },
+    {
+      "palavra": "Natal",
+      "inicio": 111.11,
+      "fim": 111.51,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Qualquer",
+      "inicio": 111.51,
+      "fim": 111.91,
+      "probabilidade": 0.983
+    },
+    {
+      "palavra": "outra",
+      "inicio": 111.91,
+      "fim": 112.13,
+      "probabilidade": 0.622
+    },
+    {
+      "palavra": "É",
+      "inicio": 112.13,
+      "fim": 112.47,
+      "probabilidade": 0.526
+    },
+    {
+      "palavra": "o",
+      "inicio": 112.47,
+      "fim": 113.35,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "conselho",
+      "inicio": 113.35,
+      "fim": 113.99,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "pra",
+      "inicio": 113.99,
+      "fim": 114.13,
+      "probabilidade": 0.711
+    },
+    {
+      "palavra": "Regina",
+      "inicio": 114.13,
+      "fim": 114.37,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "Que",
+      "inicio": 114.37,
+      "fim": 114.73,
+      "probabilidade": 0.427
+    },
+    {
+      "palavra": "chegou",
+      "inicio": 114.73,
+      "fim": 115.07,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 115.07,
+      "fim": 115.25,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "no",
+      "inicio": 115.25,
+      "fim": 115.39,
+      "probabilidade": 0.635
+    },
+    {
+      "palavra": "85",
+      "inicio": 115.39,
+      "fim": 115.67,
+      "probabilidade": 0.328
+    },
+    {
+      "palavra": "Esse",
+      "inicio": 115.67,
+      "fim": 116.47,
+      "probabilidade": 0.944
+    },
+    {
+      "palavra": "é",
+      "inicio": 116.47,
+      "fim": 116.61,
+      "probabilidade": 0.981
+    },
+    {
+      "palavra": "bom",
+      "inicio": 116.61,
+      "fim": 116.77,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 118.29,
+      "fim": 118.89,
+      "probabilidade": 0.548
+    },
+    {
+      "palavra": "Natal",
+      "inicio": 118.89,
+      "fim": 119.49,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "na",
+      "inicio": 119.49,
+      "fim": 119.59,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "Fazenda",
+      "inicio": 119.59,
+      "fim": 119.95,
+      "probabilidade": 0.835
+    },
+    {
+      "palavra": "do",
+      "inicio": 119.95,
+      "fim": 120.15,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "Rosa",
+      "inicio": 120.15,
+      "fim": 120.43,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "deve",
+      "inicio": 120.43,
+      "fim": 120.83,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "ser",
+      "inicio": 120.83,
+      "fim": 121.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "bem",
+      "inicio": 121.17,
+      "fim": 121.67,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "diferente,",
+      "inicio": 121.67,
+      "fim": 122.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "né,",
+      "inicio": 122.43,
+      "fim": 122.57,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "Rê?",
+      "inicio": 122.61,
+      "fim": 122.77,
+      "probabilidade": 0.816
+    },
+    {
+      "palavra": "Como",
+      "inicio": 122.99,
+      "fim": 123.59,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "que",
+      "inicio": 123.59,
+      "fim": 123.85,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "a",
+      "inicio": 123.85,
+      "fim": 123.97,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "família",
+      "inicio": 123.97,
+      "fim": 124.37,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "celebra",
+      "inicio": 124.37,
+      "fim": 125.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 125.03,
+      "fim": 125.15,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Natal",
+      "inicio": 125.15,
+      "fim": 125.47,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 125.47,
+      "fim": 125.71,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "e",
+      "inicio": 125.71,
+      "fim": 125.93,
+      "probabilidade": 0.806
+    },
+    {
+      "palavra": "o",
+      "inicio": 125.93,
+      "fim": 126.03,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "que",
+      "inicio": 126.03,
+      "fim": 126.05,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "os",
+      "inicio": 126.05,
+      "fim": 126.31,
+      "probabilidade": 0.9
+    },
+    {
+      "palavra": "hóspedes",
+      "inicio": 126.31,
+      "fim": 127.53,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "vivem",
+      "inicio": 127.53,
+      "fim": 127.97,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "nessa",
+      "inicio": 127.97,
+      "fim": 128.13,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "noite?",
+      "inicio": 128.13,
+      "fim": 128.53,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "O",
+      "inicio": 128.89,
+      "fim": 129.25,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "Natal",
+      "inicio": 129.25,
+      "fim": 129.83,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 129.83,
+      "fim": 130.05,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "na",
+      "inicio": 130.05,
+      "fim": 130.21,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Fazenda",
+      "inicio": 130.21,
+      "fim": 130.67,
+      "probabilidade": 0.853
+    },
+    {
+      "palavra": "é",
+      "inicio": 130.67,
+      "fim": 130.79,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "muito",
+      "inicio": 130.79,
+      "fim": 131.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "interessante,",
+      "inicio": 131.03,
+      "fim": 131.65,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "porque",
+      "inicio": 131.75,
+      "fim": 132.17,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "toda",
+      "inicio": 132.17,
+      "fim": 133.29,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "a",
+      "inicio": 133.29,
+      "fim": 133.63,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "nossa",
+      "inicio": 133.63,
+      "fim": 134.09,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "família",
+      "inicio": 134.09,
+      "fim": 134.61,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "se",
+      "inicio": 134.61,
+      "fim": 134.91,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "reúne,",
+      "inicio": 134.91,
+      "fim": 135.61,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "então",
+      "inicio": 135.67,
+      "fim": 135.93,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "hoje",
+      "inicio": 135.93,
+      "fim": 136.23,
+      "probabilidade": 0.688
+    },
+    {
+      "palavra": "tem",
+      "inicio": 136.23,
+      "fim": 136.45,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "filhos",
+      "inicio": 136.45,
+      "fim": 136.91,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 136.91,
+      "fim": 137.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "moram",
+      "inicio": 137.03,
+      "fim": 137.33,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "fora,",
+      "inicio": 137.33,
+      "fim": 137.65,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "netos",
+      "inicio": 137.75,
+      "fim": 138.61,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "que",
+      "inicio": 138.61,
+      "fim": 138.85,
+      "probabilidade": 0.763
+    },
+    {
+      "palavra": "não",
+      "inicio": 138.85,
+      "fim": 139.41,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "estão",
+      "inicio": 139.41,
+      "fim": 139.59,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 139.59,
+      "fim": 139.85,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 139.85,
+      "fim": 140.01,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tempo",
+      "inicio": 140.01,
+      "fim": 140.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "todo,",
+      "inicio": 140.17,
+      "fim": 140.63,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "depois",
+      "inicio": 140.63,
+      "fim": 140.81,
+      "probabilidade": 0.531
+    },
+    {
+      "palavra": "estudando,",
+      "inicio": 140.81,
+      "fim": 141.73,
+      "probabilidade": 0.924
+    },
+    {
+      "palavra": "obviamente,",
+      "inicio": 141.77,
+      "fim": 142.03,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "aí",
+      "inicio": 142.57,
+      "fim": 142.69,
+      "probabilidade": 0.84
+    },
+    {
+      "palavra": "no",
+      "inicio": 142.69,
+      "fim": 142.91,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "Natal",
+      "inicio": 142.91,
+      "fim": 143.33,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "nós",
+      "inicio": 143.33,
+      "fim": 143.59,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "nos",
+      "inicio": 143.59,
+      "fim": 143.89,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "encontramos",
+      "inicio": 143.89,
+      "fim": 144.97,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "e",
+      "inicio": 144.97,
+      "fim": 145.97,
+      "probabilidade": 0.658
+    },
+    {
+      "palavra": "é",
+      "inicio": 145.97,
+      "fim": 146.19,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "o",
+      "inicio": 146.19,
+      "fim": 146.57,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "nosso",
+      "inicio": 146.57,
+      "fim": 147.79,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "spoiler",
+      "inicio": 147.79,
+      "fim": 148.37,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "de",
+      "inicio": 148.37,
+      "fim": 148.71,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "verão.",
+      "inicio": 148.71,
+      "fim": 149.17,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "A",
+      "inicio": 149.19,
+      "fim": 149.57,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "gente",
+      "inicio": 149.57,
+      "fim": 149.73,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "começa",
+      "inicio": 149.73,
+      "fim": 150.11,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 150.11,
+      "fim": 150.35,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "se",
+      "inicio": 150.35,
+      "fim": 150.45,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "encontrar",
+      "inicio": 150.45,
+      "fim": 150.83,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "com",
+      "inicio": 150.83,
+      "fim": 151.15,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aquela",
+      "inicio": 151.15,
+      "fim": 151.29,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "temporada",
+      "inicio": 151.29,
+      "fim": 151.73,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "quente,",
+      "inicio": 151.73,
+      "fim": 152.21,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "com",
+      "inicio": 152.21,
+      "fim": 152.39,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 152.39,
+      "fim": 152.47,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "praia",
+      "inicio": 152.47,
+      "fim": 153.15,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "e",
+      "inicio": 153.15,
+      "fim": 153.77,
+      "probabilidade": 0.837
+    },
+    {
+      "palavra": "com",
+      "inicio": 153.77,
+      "fim": 153.97,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 153.97,
+      "fim": 154.05,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "casa",
+      "inicio": 154.05,
+      "fim": 154.37,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "da",
+      "inicio": 154.37,
+      "fim": 154.53,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "vovó",
+      "inicio": 154.53,
+      "fim": 155.13,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "e",
+      "inicio": 155.13,
+      "fim": 155.99,
+      "probabilidade": 0.734
+    },
+    {
+      "palavra": "com",
+      "inicio": 155.99,
+      "fim": 156.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "as",
+      "inicio": 156.17,
+      "fim": 156.35,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "comidinhas,",
+      "inicio": 156.35,
+      "fim": 157.23,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "então",
+      "inicio": 157.35,
+      "fim": 157.71,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 157.71,
+      "fim": 157.93,
+      "probabilidade": 0.962
+    },
+    {
+      "palavra": "todo",
+      "inicio": 157.93,
+      "fim": 158.53,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aquele",
+      "inicio": 158.53,
+      "fim": 158.89,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "encontro",
+      "inicio": 158.89,
+      "fim": 159.69,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "dos",
+      "inicio": 159.69,
+      "fim": 159.89,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "primos,",
+      "inicio": 159.89,
+      "fim": 160.75,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "é",
+      "inicio": 160.75,
+      "fim": 161.31,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 161.31,
+      "fim": 161.61,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "lindo",
+      "inicio": 161.61,
+      "fim": 162.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "e",
+      "inicio": 162.03,
+      "fim": 162.63,
+      "probabilidade": 0.235
+    },
+    {
+      "palavra": "eu",
+      "inicio": 162.63,
+      "fim": 162.77,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "acho",
+      "inicio": 162.77,
+      "fim": 163.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "interessante",
+      "inicio": 163.03,
+      "fim": 163.37,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "porque",
+      "inicio": 163.37,
+      "fim": 164.11,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "as",
+      "inicio": 164.11,
+      "fim": 165.47,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "outras",
+      "inicio": 166.17,
+      "fim": 166.69,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "famílias",
+      "inicio": 166.69,
+      "fim": 167.81,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "também",
+      "inicio": 167.81,
+      "fim": 168.15,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "vêm.",
+      "inicio": 168.15,
+      "fim": 168.61,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 168.61,
+      "fim": 169.29,
+      "probabilidade": 0.857
+    },
+    {
+      "palavra": "em",
+      "inicio": 169.47,
+      "fim": 169.71,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "geral,",
+      "inicio": 169.71,
+      "fim": 170.11,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "as",
+      "inicio": 170.13,
+      "fim": 170.31,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "cabanas",
+      "inicio": 170.31,
+      "fim": 170.89,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "são",
+      "inicio": 170.89,
+      "fim": 171.15,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "cheias",
+      "inicio": 171.15,
+      "fim": 172.17,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "de",
+      "inicio": 172.17,
+      "fim": 172.37,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "famílias",
+      "inicio": 172.37,
+      "fim": 173.27,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "e",
+      "inicio": 173.27,
+      "fim": 173.65,
+      "probabilidade": 0.744
+    },
+    {
+      "palavra": "rola",
+      "inicio": 173.65,
+      "fim": 174.27,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aquele",
+      "inicio": 174.27,
+      "fim": 174.43,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "climão",
+      "inicio": 174.43,
+      "fim": 174.91,
+      "probabilidade": 0.977
+    },
+    {
+      "palavra": "de",
+      "inicio": 174.91,
+      "fim": 175.11,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Natal,",
+      "inicio": 175.11,
+      "fim": 175.61,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "vem",
+      "inicio": 175.61,
+      "fim": 176.09,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "Papai",
+      "inicio": 176.09,
+      "fim": 176.53,
+      "probabilidade": 0.935
+    },
+    {
+      "palavra": "Noel,",
+      "inicio": 176.53,
+      "fim": 176.77,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "se",
+      "inicio": 176.87,
+      "fim": 177.21,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "faz",
+      "inicio": 177.21,
+      "fim": 177.51,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 177.51,
+      "fim": 177.71,
+      "probabilidade": 0.897
+    },
+    {
+      "palavra": "encontro",
+      "inicio": 177.71,
+      "fim": 178.43,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "das",
+      "inicio": 178.43,
+      "fim": 178.97,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "crianças",
+      "inicio": 178.97,
+      "fim": 179.51,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "para",
+      "inicio": 179.51,
+      "fim": 180.11,
+      "probabilidade": 0.759
+    },
+    {
+      "palavra": "a",
+      "inicio": 180.11,
+      "fim": 180.21,
+      "probabilidade": 0.473
+    },
+    {
+      "palavra": "distribuição",
+      "inicio": 180.21,
+      "fim": 180.75,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "dos",
+      "inicio": 180.75,
+      "fim": 181.07,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "presentes.",
+      "inicio": 181.07,
+      "fim": 182.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 182.63,
+      "fim": 183.05,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tem",
+      "inicio": 183.15,
+      "fim": 183.43,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "clima",
+      "inicio": 183.43,
+      "fim": 184.23,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "de",
+      "inicio": 184.23,
+      "fim": 185.31,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tradição",
+      "inicio": 185.63,
+      "fim": 186.27,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 186.27,
+      "fim": 186.51,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Natal,",
+      "inicio": 186.51,
+      "fim": 187.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Natal",
+      "inicio": 187.81,
+      "fim": 189.31,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Penarim.",
+      "inicio": 189.31,
+      "fim": 189.77,
+      "probabilidade": 0.49
+    },
+    {
+      "palavra": "E,",
+      "inicio": 193.56,
+      "fim": 194.24,
+      "probabilidade": 0.208
+    },
+    {
+      "palavra": "Ren,",
+      "inicio": 194.4,
+      "fim": 195.08,
+      "probabilidade": 0.778
+    },
+    {
+      "palavra": "se",
+      "inicio": 195.3,
+      "fim": 196.0,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "tu",
+      "inicio": 196.0,
+      "fim": 196.18,
+      "probabilidade": 0.867
+    },
+    {
+      "palavra": "pudesse",
+      "inicio": 196.18,
+      "fim": 196.6,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "voltar",
+      "inicio": 196.6,
+      "fim": 196.94,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "em",
+      "inicio": 196.94,
+      "fim": 197.38,
+      "probabilidade": 0.724
+    },
+    {
+      "palavra": "1985",
+      "inicio": 197.38,
+      "fim": 197.94,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "e",
+      "inicio": 197.94,
+      "fim": 199.22,
+      "probabilidade": 0.95
+    },
+    {
+      "palavra": "dar",
+      "inicio": 199.22,
+      "fim": 199.48,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "um",
+      "inicio": 199.48,
+      "fim": 199.62,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "conselho",
+      "inicio": 199.62,
+      "fim": 200.38,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "pra",
+      "inicio": 200.38,
+      "fim": 200.52,
+      "probabilidade": 0.53
+    },
+    {
+      "palavra": "Regina",
+      "inicio": 200.52,
+      "fim": 200.8,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "que",
+      "inicio": 200.8,
+      "fim": 201.2,
+      "probabilidade": 0.849
+    },
+    {
+      "palavra": "chegou",
+      "inicio": 201.2,
+      "fim": 201.56,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "aqui",
+      "inicio": 201.56,
+      "fim": 201.96,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "nessa",
+      "inicio": 201.96,
+      "fim": 202.82,
+      "probabilidade": 0.78
+    },
+    {
+      "palavra": "praia",
+      "inicio": 202.82,
+      "fim": 203.34,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "que",
+      "inicio": 203.34,
+      "fim": 203.54,
+      "probabilidade": 0.923
+    },
+    {
+      "palavra": "não",
+      "inicio": 203.54,
+      "fim": 204.5,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "tinha",
+      "inicio": 204.5,
+      "fim": 204.78,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "nada,",
+      "inicio": 204.78,
+      "fim": 205.38,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "digamos",
+      "inicio": 205.44,
+      "fim": 206.12,
+      "probabilidade": 0.892
+    },
+    {
+      "palavra": "assim,",
+      "inicio": 206.12,
+      "fim": 206.4,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "o",
+      "inicio": 206.4,
+      "fim": 206.54,
+      "probabilidade": 0.958
+    },
+    {
+      "palavra": "que",
+      "inicio": 206.54,
+      "fim": 206.62,
+      "probabilidade": 0.976
+    },
+    {
+      "palavra": "tu",
+      "inicio": 206.62,
+      "fim": 206.76,
+      "probabilidade": 0.566
+    },
+    {
+      "palavra": "diria",
+      "inicio": 206.76,
+      "fim": 207.1,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "pra",
+      "inicio": 207.1,
+      "fim": 207.26,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "ela?",
+      "inicio": 207.26,
+      "fim": 207.48,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "Se",
+      "inicio": 207.48,
+      "fim": 208.36,
+      "probabilidade": 0.741
+    },
+    {
+      "palavra": "eu",
+      "inicio": 208.62,
+      "fim": 208.8,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "pudesse",
+      "inicio": 208.8,
+      "fim": 209.2,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "dar",
+      "inicio": 209.2,
+      "fim": 209.4,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "um",
+      "inicio": 209.4,
+      "fim": 209.52,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "conselho",
+      "inicio": 209.52,
+      "fim": 210.34,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "para",
+      "inicio": 210.34,
+      "fim": 210.5,
+      "probabilidade": 0.788
+    },
+    {
+      "palavra": "aquela",
+      "inicio": 210.5,
+      "fim": 210.78,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "Regina",
+      "inicio": 210.78,
+      "fim": 211.16,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "jovem",
+      "inicio": 211.16,
+      "fim": 211.76,
+      "probabilidade": 0.933
+    },
+    {
+      "palavra": "que",
+      "inicio": 211.76,
+      "fim": 211.88,
+      "probabilidade": 0.967
+    },
+    {
+      "palavra": "chegou",
+      "inicio": 211.88,
+      "fim": 212.14,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "aqui,",
+      "inicio": 212.14,
+      "fim": 212.46,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "eu",
+      "inicio": 212.68,
+      "fim": 213.3,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "diria",
+      "inicio": 213.3,
+      "fim": 213.78,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "para",
+      "inicio": 213.78,
+      "fim": 213.96,
+      "probabilidade": 0.928
+    },
+    {
+      "palavra": "ela",
+      "inicio": 213.96,
+      "fim": 214.38,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "Não",
+      "inicio": 214.38,
+      "fim": 214.74,
+      "probabilidade": 0.022
+    },
+    {
+      "palavra": "precisa",
+      "inicio": 214.74,
+      "fim": 215.2,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "ficar",
+      "inicio": 215.2,
+      "fim": 215.56,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "com",
+      "inicio": 215.56,
+      "fim": 215.78,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "medo,",
+      "inicio": 215.78,
+      "fim": 216.06,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "não",
+      "inicio": 216.2,
+      "fim": 216.38,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "precisa",
+      "inicio": 216.38,
+      "fim": 216.8,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "duvidar,",
+      "inicio": 216.8,
+      "fim": 217.68,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "porque",
+      "inicio": 217.74,
+      "fim": 218.3,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "a",
+      "inicio": 218.3,
+      "fim": 219.08,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "natureza",
+      "inicio": 219.08,
+      "fim": 219.82,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "realmente",
+      "inicio": 219.82,
+      "fim": 220.26,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "corresponde",
+      "inicio": 220.26,
+      "fim": 221.98,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "a",
+      "inicio": 221.98,
+      "fim": 222.92,
+      "probabilidade": 0.901
+    },
+    {
+      "palavra": "tudo",
+      "inicio": 223.11,
+      "fim": 223.49,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Que",
+      "inicio": 223.49,
+      "fim": 224.77,
+      "probabilidade": 0.436
+    },
+    {
+      "palavra": "consegue",
+      "inicio": 224.77,
+      "fim": 225.41,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "solucionar",
+      "inicio": 225.41,
+      "fim": 226.79,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "as",
+      "inicio": 226.79,
+      "fim": 226.93,
+      "probabilidade": 0.973
+    },
+    {
+      "palavra": "suas",
+      "inicio": 226.93,
+      "fim": 227.17,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "questões",
+      "inicio": 227.17,
+      "fim": 227.87,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Hoje",
+      "inicio": 227.87,
+      "fim": 228.75,
+      "probabilidade": 0.436
+    },
+    {
+      "palavra": "nós",
+      "inicio": 228.75,
+      "fim": 229.33,
+      "probabilidade": 0.92
+    },
+    {
+      "palavra": "temos",
+      "inicio": 229.33,
+      "fim": 229.73,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "esses",
+      "inicio": 229.73,
+      "fim": 230.03,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "orgânicos,",
+      "inicio": 230.03,
+      "fim": 230.85,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "desde",
+      "inicio": 231.01,
+      "fim": 231.21,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aquela",
+      "inicio": 231.21,
+      "fim": 231.53,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "época",
+      "inicio": 231.53,
+      "fim": 231.95,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 231.95,
+      "fim": 232.07,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "gente",
+      "inicio": 232.07,
+      "fim": 232.23,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "já",
+      "inicio": 232.23,
+      "fim": 232.45,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tinha",
+      "inicio": 232.45,
+      "fim": 232.73,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "uma",
+      "inicio": 232.73,
+      "fim": 232.93,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "horta",
+      "inicio": 232.93,
+      "fim": 233.39,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "Então,",
+      "inicio": 233.39,
+      "fim": 233.59,
+      "probabilidade": 0.684
+    },
+    {
+      "palavra": "a",
+      "inicio": 233.77,
+      "fim": 233.89,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "gente",
+      "inicio": 233.89,
+      "fim": 234.07,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "consegue",
+      "inicio": 234.07,
+      "fim": 234.55,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "usar",
+      "inicio": 234.55,
+      "fim": 235.43,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "a",
+      "inicio": 235.43,
+      "fim": 235.63,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "natureza",
+      "inicio": 235.63,
+      "fim": 236.37,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "como",
+      "inicio": 236.37,
+      "fim": 237.03,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "um",
+      "inicio": 237.03,
+      "fim": 237.21,
+      "probabilidade": 0.95
+    },
+    {
+      "palavra": "espaço",
+      "inicio": 237.21,
+      "fim": 237.73,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "para",
+      "inicio": 237.73,
+      "fim": 238.13,
+      "probabilidade": 0.904
+    },
+    {
+      "palavra": "produzir",
+      "inicio": 238.13,
+      "fim": 238.79,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 238.79,
+      "fim": 238.89,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "alimento",
+      "inicio": 238.89,
+      "fim": 239.47,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 239.47,
+      "fim": 240.19,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "alta",
+      "inicio": 240.19,
+      "fim": 240.43,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "qualidade.",
+      "inicio": 240.43,
+      "fim": 240.87,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "A",
+      "inicio": 241.71,
+      "fim": 242.09,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "gente",
+      "inicio": 242.09,
+      "fim": 242.31,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "consegue",
+      "inicio": 242.31,
+      "fim": 242.81,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "relaxar,",
+      "inicio": 242.81,
+      "fim": 243.69,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "consegue",
+      "inicio": 243.71,
+      "fim": 244.05,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "contemplar,",
+      "inicio": 244.05,
+      "fim": 245.29,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "desenvolver",
+      "inicio": 245.29,
+      "fim": 247.27,
+      "probabilidade": 0.938
+    },
+    {
+      "palavra": "hormônios",
+      "inicio": 247.27,
+      "fim": 248.03,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 248.03,
+      "fim": 248.19,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "bem",
+      "inicio": 248.19,
+      "fim": 248.43,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "-estar.",
+      "inicio": 248.43,
+      "fim": 248.81,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "Aquele",
+      "inicio": 249.31,
+      "fim": 249.69,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "estresse",
+      "inicio": 249.69,
+      "fim": 250.43,
+      "probabilidade": 0.973
+    },
+    {
+      "palavra": "que",
+      "inicio": 250.43,
+      "fim": 251.07,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "a",
+      "inicio": 251.07,
+      "fim": 251.15,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "gente",
+      "inicio": 251.15,
+      "fim": 251.35,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "chegou",
+      "inicio": 251.35,
+      "fim": 251.71,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "da",
+      "inicio": 251.71,
+      "fim": 251.93,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "cidade",
+      "inicio": 251.93,
+      "fim": 252.39,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "já",
+      "inicio": 252.39,
+      "fim": 252.67,
+      "probabilidade": 0.733
+    },
+    {
+      "palavra": "foi",
+      "inicio": 252.67,
+      "fim": 252.89,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "cedendo",
+      "inicio": 252.89,
+      "fim": 253.35,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "lugar",
+      "inicio": 253.35,
+      "fim": 253.67,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 253.67,
+      "fim": 254.55,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "essas",
+      "inicio": 254.55,
+      "fim": 254.93,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "sensações",
+      "inicio": 254.93,
+      "fim": 256.17,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 256.17,
+      "fim": 256.43,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "saúde,",
+      "inicio": 256.43,
+      "fim": 256.87,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "felicidade.",
+      "inicio": 256.91,
+      "fim": 257.89,
+      "probabilidade": 0.88
+    },
+    {
+      "palavra": "A",
+      "inicio": 257.89,
+      "fim": 259.09,
+      "probabilidade": 0.306
+    },
+    {
+      "palavra": "natureza",
+      "inicio": 259.09,
+      "fim": 259.87,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "realmente",
+      "inicio": 259.87,
+      "fim": 260.63,
+      "probabilidade": 0.772
+    },
+    {
+      "palavra": "vale",
+      "inicio": 260.63,
+      "fim": 261.55,
+      "probabilidade": 0.83
+    },
+    {
+      "palavra": "a",
+      "inicio": 261.55,
+      "fim": 261.69,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "pena,",
+      "inicio": 261.69,
+      "fim": 262.07,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Regina",
+      "inicio": 262.07,
+      "fim": 262.41,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "Tu",
+      "inicio": 262.41,
+      "fim": 262.77,
+      "probabilidade": 0.414
+    },
+    {
+      "palavra": "pode",
+      "inicio": 262.77,
+      "fim": 263.15,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "fazer",
+      "inicio": 263.15,
+      "fim": 263.57,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "a",
+      "inicio": 263.57,
+      "fim": 263.71,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "tua",
+      "inicio": 263.71,
+      "fim": 263.83,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "aposta",
+      "inicio": 263.83,
+      "fim": 264.39,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "incondicional",
+      "inicio": 264.39,
+      "fim": 265.41,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "Foi,",
+      "inicio": 269.69,
+      "fim": 270.49,
+      "probabilidade": 0.922
+    },
+    {
+      "palavra": "arrasou,",
+      "inicio": 270.49,
+      "fim": 271.29,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "foi",
+      "inicio": 271.31,
+      "fim": 271.49,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "maravilhoso",
+      "inicio": 271.49,
+      "fim": 272.29,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Foi",
+      "inicio": 272.29,
+      "fim": 272.61,
+      "probabilidade": 0.77
+    },
+    {
+      "palavra": "maravilhoso,",
+      "inicio": 272.61,
+      "fim": 273.27,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "muito",
+      "inicio": 273.35,
+      "fim": 274.05,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "bom",
+      "inicio": 274.05,
+      "fim": 274.45,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Eu",
+      "inicio": 274.45,
+      "fim": 274.85,
+      "probabilidade": 0.594
+    },
+    {
+      "palavra": "me",
+      "inicio": 274.85,
+      "fim": 275.17,
+      "probabilidade": 0.49
+    },
+    {
+      "palavra": "invento",
+      "inicio": 275.17,
+      "fim": 275.69,
+      "probabilidade": 0.722
+    },
+    {
+      "palavra": "na",
+      "inicio": 275.69,
+      "fim": 275.75,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "hora",
+      "inicio": 275.75,
+      "fim": 275.99,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Foi",
+      "inicio": 275.99,
+      "fim": 276.49,
+      "probabilidade": 0.565
+    },
+    {
+      "palavra": "muito",
+      "inicio": 276.49,
+      "fim": 277.17,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "bom",
+      "inicio": 277.17,
+      "fim": 277.41,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "Mas",
+      "inicio": 277.41,
+      "fim": 278.07,
+      "probabilidade": 0.693
+    },
+    {
+      "palavra": "isso",
+      "inicio": 278.07,
+      "fim": 278.47,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "é",
+      "inicio": 278.47,
+      "fim": 278.57,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito",
+      "inicio": 278.57,
+      "fim": 278.73,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "importante",
+      "inicio": 278.73,
+      "fim": 279.19,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.21,
+      "fim": 1.01,
+      "texto": "Vamos lá, então."
+    },
+    {
+      "inicio": 1.43,
+      "fim": 4.01,
+      "texto": "Rê, muita gente acha que a Praia do Rosa"
+    },
+    {
+      "inicio": 4.01,
+      "fim": 5.45,
+      "texto": "só vale no verão, né?"
+    },
+    {
+      "inicio": 5.87,
+      "fim": 8.19,
+      "texto": "Então, tu que vive aqui o ano inteiro, o"
+    },
+    {
+      "inicio": 8.19,
+      "fim": 9.83,
+      "texto": "que tu diria pra quem nunca veio no"
+    },
+    {
+      "inicio": 9.83,
+      "fim": 13.82,
+      "texto": "inverno? Sobre o inverno na Praia do Rosa,"
+    },
+    {
+      "inicio": 13.86,
+      "fim": 16.48,
+      "texto": "eu sou muito suspeita, porque quando eu"
+    },
+    {
+      "inicio": 16.48,
+      "fim": 20.22,
+      "texto": "vivo aquela Praia do Rosa, que eu sempre"
+    },
+    {
+      "inicio": 20.22,
+      "fim": 23.61,
+      "texto": "sonhei em viver, aquela Praia do Rosa,"
+    },
+    {
+      "inicio": 23.69,
+      "fim": 28.95,
+      "texto": "muito, pegada muito natureza, muito roots,"
+    },
+    {
+      "inicio": 28.95,
+      "fim": 33.19,
+      "texto": "que eu posso ir e explorar a praia, as"
+    },
+    {
+      "inicio": 33.19,
+      "fim": 37.93,
+      "texto": "trilhas. Eu sempre imaginei que fosse um"
+    },
+    {
+      "inicio": 37.93,
+      "fim": 40.35,
+      "texto": "lugar muito frio, porque eu vim com toda"
+    },
+    {
+      "inicio": 40.35,
+      "fim": 44.24,
+      "texto": "essa experiência gaúcha, mas aqui não é"
+    },
+    {
+      "inicio": 44.24,
+      "fim": 47.3,
+      "texto": "assim. Então, tem momentos de frio, pode"
+    },
+    {
+      "inicio": 47.3,
+      "fim": 49.48,
+      "texto": "fazer muito frio, mas o frio não segura."
+    },
+    {
+      "inicio": 49.54,
+      "fim": 52.22,
+      "texto": "Já entra um vento nordeste e no outro dia,"
+    },
+    {
+      "inicio": 52.22,
+      "fim": 54.74,
+      "texto": "ao meio -dia, já se pode ir à praia."
+    },
+    {
+      "inicio": 55.58,
+      "fim": 58.34,
+      "texto": "Então, são nuances de frio."
+    },
+    {
+      "inicio": 58.34,
+      "fim": 62.1,
+      "texto": "E aí nós temos a opção de tomar um vinho,"
+    },
+    {
+      "inicio": 62.16,
+      "fim": 67.6,
+      "texto": "de ligar o fogo, e fogo, mar, vinho, é"
+    },
+    {
+      "inicio": 67.6,
+      "fim": 71.04,
+      "texto": "muito civilizado esse momento, é muito"
+    },
+    {
+      "inicio": 71.04,
+      "fim": 73.74,
+      "texto": "aconchegante. Dá para a gente sentar,"
+    },
+    {
+      "inicio": 73.74,
+      "fim": 77.42,
+      "texto": "conversar, não tem aquele apelo da praia"
+    },
+    {
+      "inicio": 77.42,
+      "fim": 80.66,
+      "texto": "cedo, é um momento relax, maravilhoso."
+    },
+    {
+      "inicio": 82.04,
+      "fim": 85.06,
+      "texto": "Adorei, é muito civilizado, adorei, eu"
+    },
+    {
+      "inicio": 85.06,
+      "fim": 87.04,
+      "texto": "achei muito bom, muito bom."
+    },
+    {
+      "inicio": 87.58,
+      "fim": 89.32,
+      "texto": "Não, esse ano a gente vai viver Nossa"
+    },
+    {
+      "inicio": 89.32,
+      "fim": 91.32,
+      "texto": "primeira experiência aqui no inverno A"
+    },
+    {
+      "inicio": 91.32,
+      "fim": 92.14,
+      "texto": "sua, né, querida?"
+    },
+    {
+      "inicio": 92.24,
+      "fim": 94.94,
+      "texto": "Eu já vi muitos de unha Claro que não diz"
+    },
+    {
+      "inicio": 94.94,
+      "fim": 98.66,
+      "texto": "que pode chover Pode dar um mau tempo É o"
+    },
+    {
+      "inicio": 98.66,
+      "fim": 101.68,
+      "texto": "inverno, a quebeira do mar Mas, em geral,"
+    },
+    {
+      "inicio": 101.7,
+      "fim": 106.21,
+      "texto": "eu curto mais o inverno Tu quer que a"
+    },
+    {
+      "inicio": 106.21,
+      "fim": 107.33,
+      "texto": "gente colhe essa do Natal?"
+    },
+    {
+      "inicio": 107.41,
+      "fim": 108.21,
+      "texto": "Ou fazemos já?"
+    },
+    {
+      "inicio": 109.41,
+      "fim": 111.51,
+      "texto": "Podemos fazer, vamos colocar do Natal"
+    },
+    {
+      "inicio": 111.51,
+      "fim": 114.73,
+      "texto": "Qualquer outra É o conselho pra Regina Que"
+    },
+    {
+      "inicio": 114.73,
+      "fim": 119.49,
+      "texto": "chegou aqui no 85 Esse é bom Então, Natal"
+    },
+    {
+      "inicio": 119.49,
+      "fim": 122.03,
+      "texto": "na Fazenda do Rosa deve ser bem diferente,"
+    },
+    {
+      "inicio": 122.43,
+      "fim": 122.77,
+      "texto": "né, Rê?"
+    },
+    {
+      "inicio": 122.99,
+      "fim": 125.93,
+      "texto": "Como que a família celebra o Natal aqui e"
+    },
+    {
+      "inicio": 125.93,
+      "fim": 128.53,
+      "texto": "o que os hóspedes vivem nessa noite?"
+    },
+    {
+      "inicio": 128.89,
+      "fim": 131.03,
+      "texto": "O Natal aqui na Fazenda é muito"
+    },
+    {
+      "inicio": 131.03,
+      "fim": 134.61,
+      "texto": "interessante, porque toda a nossa família"
+    },
+    {
+      "inicio": 134.61,
+      "fim": 137.33,
+      "texto": "se reúne, então hoje tem filhos que moram"
+    },
+    {
+      "inicio": 137.33,
+      "fim": 140.17,
+      "texto": "fora, netos que não estão aqui o tempo"
+    },
+    {
+      "inicio": 140.17,
+      "fim": 142.91,
+      "texto": "todo, depois estudando, obviamente, aí no"
+    },
+    {
+      "inicio": 142.91,
+      "fim": 147.79,
+      "texto": "Natal nós nos encontramos e é o nosso"
+    },
+    {
+      "inicio": 147.79,
+      "fim": 149.17,
+      "texto": "spoiler de verão."
+    },
+    {
+      "inicio": 149.19,
+      "fim": 151.29,
+      "texto": "A gente começa a se encontrar com aquela"
+    },
+    {
+      "inicio": 151.29,
+      "fim": 154.37,
+      "texto": "temporada quente, com a praia e com a casa"
+    },
+    {
+      "inicio": 154.37,
+      "fim": 158.53,
+      "texto": "da vovó e com as comidinhas, então é todo"
+    },
+    {
+      "inicio": 158.53,
+      "fim": 162.03,
+      "texto": "aquele encontro dos primos, é muito lindo"
+    },
+    {
+      "inicio": 162.03,
+      "fim": 166.69,
+      "texto": "e eu acho interessante porque as outras"
+    },
+    {
+      "inicio": 166.69,
+      "fim": 168.61,
+      "texto": "famílias também vêm."
+    },
+    {
+      "inicio": 168.61,
+      "fim": 172.37,
+      "texto": "Então, em geral, as cabanas são cheias de"
+    },
+    {
+      "inicio": 172.37,
+      "fim": 175.61,
+      "texto": "famílias e rola aquele climão de Natal,"
+    },
+    {
+      "inicio": 175.61,
+      "fim": 178.97,
+      "texto": "vem Papai Noel, se faz o encontro das"
+    },
+    {
+      "inicio": 178.97,
+      "fim": 181.07,
+      "texto": "crianças para a distribuição dos"
+    },
+    {
+      "inicio": 181.07,
+      "fim": 186.27,
+      "texto": "presentes. Então, tem clima de tradição"
+    },
+    {
+      "inicio": 186.27,
+      "fim": 189.77,
+      "texto": "de Natal, Natal Penarim."
+    },
+    {
+      "inicio": 193.56,
+      "fim": 199.22,
+      "texto": "E, Ren, se tu pudesse voltar em 1985 e"
+    },
+    {
+      "inicio": 199.22,
+      "fim": 201.96,
+      "texto": "dar um conselho pra Regina que chegou aqui"
+    },
+    {
+      "inicio": 201.96,
+      "fim": 206.12,
+      "texto": "nessa praia que não tinha nada, digamos"
+    },
+    {
+      "inicio": 206.12,
+      "fim": 207.48,
+      "texto": "assim, o que tu diria pra ela?"
+    },
+    {
+      "inicio": 207.48,
+      "fim": 210.78,
+      "texto": "Se eu pudesse dar um conselho para aquela"
+    },
+    {
+      "inicio": 210.78,
+      "fim": 213.78,
+      "texto": "Regina jovem que chegou aqui, eu diria"
+    },
+    {
+      "inicio": 213.78,
+      "fim": 216.38,
+      "texto": "para ela Não precisa ficar com medo, não"
+    },
+    {
+      "inicio": 216.38,
+      "fim": 219.82,
+      "texto": "precisa duvidar, porque a natureza"
+    },
+    {
+      "inicio": 219.82,
+      "fim": 225.41,
+      "texto": "realmente corresponde a tudo Que consegue"
+    },
+    {
+      "inicio": 225.41,
+      "fim": 229.73,
+      "texto": "solucionar as suas questões Hoje nós temos"
+    },
+    {
+      "inicio": 229.73,
+      "fim": 232.07,
+      "texto": "esses orgânicos, desde aquela época a"
+    },
+    {
+      "inicio": 232.07,
+      "fim": 234.07,
+      "texto": "gente já tinha uma horta Então, a gente"
+    },
+    {
+      "inicio": 234.07,
+      "fim": 237.73,
+      "texto": "consegue usar a natureza como um espaço"
+    },
+    {
+      "inicio": 237.73,
+      "fim": 240.43,
+      "texto": "para produzir um alimento de alta"
+    },
+    {
+      "inicio": 240.43,
+      "fim": 243.69,
+      "texto": "qualidade. A gente consegue relaxar,"
+    },
+    {
+      "inicio": 243.71,
+      "fim": 248.03,
+      "texto": "consegue contemplar, desenvolver hormônios"
+    },
+    {
+      "inicio": 248.03,
+      "fim": 248.81,
+      "texto": "de bem -estar."
+    },
+    {
+      "inicio": 249.31,
+      "fim": 251.93,
+      "texto": "Aquele estresse que a gente chegou da"
+    },
+    {
+      "inicio": 251.93,
+      "fim": 254.93,
+      "texto": "cidade já foi cedendo lugar a essas"
+    },
+    {
+      "inicio": 254.93,
+      "fim": 257.89,
+      "texto": "sensações de saúde, felicidade."
+    },
+    {
+      "inicio": 257.89,
+      "fim": 262.41,
+      "texto": "A natureza realmente vale a pena, Regina"
+    },
+    {
+      "inicio": 262.41,
+      "fim": 265.41,
+      "texto": "Tu pode fazer a tua aposta incondicional"
+    },
+    {
+      "inicio": 269.69,
+      "fim": 272.61,
+      "texto": "Foi, arrasou, foi maravilhoso Foi"
+    },
+    {
+      "inicio": 272.61,
+      "fim": 275.75,
+      "texto": "maravilhoso, muito bom Eu me invento na"
+    },
+    {
+      "inicio": 275.75,
+      "fim": 278.73,
+      "texto": "hora Foi muito bom Mas isso é muito"
+    },
+    {
+      "inicio": 278.73,
+      "fim": 279.19,
+      "texto": "importante"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "fonte": "OBJECAO\\voz\\p08.wav",
+  "duracao": 8.74,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 8.64,
+      "texto": "A potência médica é uma formação, uma aceleração de resultados na saúde sexual masculina e na estética íntima.",
+      "prob_sem_fala": 0.006,
+      "logprob_medio": -0.122,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 0.0,
+          "fim": 0.8,
+          "probabilidade": 0.542
+        },
+        {
+          "palavra": "potência",
+          "inicio": 0.8,
+          "fim": 1.42,
+          "probabilidade": 0.711
+        },
+        {
+          "palavra": "médica",
+          "inicio": 1.42,
+          "fim": 1.84,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "é",
+          "inicio": 1.84,
+          "fim": 2.06,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "uma",
+          "inicio": 2.06,
+          "fim": 2.54,
+          "probabilidade": 0.981
+        },
+        {
+          "palavra": "formação,",
+          "inicio": 2.54,
+          "fim": 4.04,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "uma",
+          "inicio": 4.04,
+          "fim": 4.48,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aceleração",
+          "inicio": 4.48,
+          "fim": 5.08,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "de",
+          "inicio": 5.08,
+          "fim": 5.14,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "resultados",
+          "inicio": 5.14,
+          "fim": 5.4,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "na",
+          "inicio": 5.4,
+          "fim": 6.04,
+          "probabilidade": 0.962
+        },
+        {
+          "palavra": "saúde",
+          "inicio": 6.04,
+          "fim": 6.52,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "sexual",
+          "inicio": 6.52,
+          "fim": 7.0,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "masculina",
+          "inicio": 7.0,
+          "fim": 7.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "e",
+          "inicio": 7.7,
+          "fim": 7.8,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "na",
+          "inicio": 7.8,
+          "fim": 7.9,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "estética",
+          "inicio": 7.9,
+          "fim": 8.26,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "íntima.",
+          "inicio": 8.26,
+          "fim": 8.64,
+          "probabilidade": 0.981
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "A",
+      "inicio": 0.0,
+      "fim": 0.8,
+      "probabilidade": 0.542
+    },
+    {
+      "palavra": "potência",
+      "inicio": 0.8,
+      "fim": 1.42,
+      "probabilidade": 0.711
+    },
+    {
+      "palavra": "médica",
+      "inicio": 1.42,
+      "fim": 1.84,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "é",
+      "inicio": 1.84,
+      "fim": 2.06,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "uma",
+      "inicio": 2.06,
+      "fim": 2.54,
+      "probabilidade": 0.981
+    },
+    {
+      "palavra": "formação,",
+      "inicio": 2.54,
+      "fim": 4.04,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "uma",
+      "inicio": 4.04,
+      "fim": 4.48,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aceleração",
+      "inicio": 4.48,
+      "fim": 5.08,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "de",
+      "inicio": 5.08,
+      "fim": 5.14,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "resultados",
+      "inicio": 5.14,
+      "fim": 5.4,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "na",
+      "inicio": 5.4,
+      "fim": 6.04,
+      "probabilidade": 0.962
+    },
+    {
+      "palavra": "saúde",
+      "inicio": 6.04,
+      "fim": 6.52,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "sexual",
+      "inicio": 6.52,
+      "fim": 7.0,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "masculina",
+      "inicio": 7.0,
+      "fim": 7.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "e",
+      "inicio": 7.7,
+      "fim": 7.8,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "na",
+      "inicio": 7.8,
+      "fim": 7.9,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "estética",
+      "inicio": 7.9,
+      "fim": 8.26,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "íntima.",
+      "inicio": 8.26,
+      "fim": 8.64,
+      "probabilidade": 0.981
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 4.48,
+      "texto": "A potência médica é uma formação, uma"
+    },
+    {
+      "inicio": 4.48,
+      "fim": 7.0,
+      "texto": "aceleração de resultados na saúde sexual"
+    },
+    {
+      "inicio": 7.0,
+      "fim": 8.64,
+      "texto": "masculina e na estética íntima."
+    }
+  ]
+}

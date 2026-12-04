@@ -1,0 +1,627 @@
+{
+ "duracao": 39.21,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 0.34,
+   "txt": "3,"
+  },
+  {
+   "i": 1,
+   "ini": 0.34,
+   "fim": 1.12,
+   "txt": "2,"
+  },
+  {
+   "i": 2,
+   "ini": 2.22,
+   "fim": 2.22,
+   "txt": "1,"
+  },
+  {
+   "i": 3,
+   "ini": 2.22,
+   "fim": 2.44,
+   "txt": "só"
+  },
+  {
+   "i": 4,
+   "ini": 2.44,
+   "fim": 3.18,
+   "txt": "deixar."
+  },
+  {
+   "i": 5,
+   "ini": 6.76,
+   "fim": 7.32,
+   "txt": "Acabamos"
+  },
+  {
+   "i": 6,
+   "ini": 7.32,
+   "fim": 7.44,
+   "txt": "de"
+  },
+  {
+   "i": 7,
+   "ini": 7.44,
+   "fim": 7.86,
+   "txt": "palestrar"
+  },
+  {
+   "i": 8,
+   "ini": 7.86,
+   "fim": 8.04,
+   "txt": "aqui"
+  },
+  {
+   "i": 9,
+   "ini": 8.04,
+   "fim": 8.2,
+   "txt": "no"
+  },
+  {
+   "i": 10,
+   "ini": 8.2,
+   "fim": 9.0,
+   "txt": "CORE,"
+  },
+  {
+   "i": 11,
+   "ini": 10.24,
+   "fim": 10.48,
+   "txt": "acabamos"
+  },
+  {
+   "i": 12,
+   "ini": 10.48,
+   "fim": 10.56,
+   "txt": "de"
+  },
+  {
+   "i": 13,
+   "ini": 10.56,
+   "fim": 10.98,
+   "txt": "palestrar"
+  },
+  {
+   "i": 14,
+   "ini": 10.98,
+   "fim": 11.12,
+   "txt": "aqui"
+  },
+  {
+   "i": 15,
+   "ini": 11.12,
+   "fim": 11.2,
+   "txt": "no"
+  },
+  {
+   "i": 16,
+   "ini": 11.2,
+   "fim": 11.64,
+   "txt": "CORE,"
+  },
+  {
+   "i": 17,
+   "ini": 11.78,
+   "fim": 12.12,
+   "txt": "terminando"
+  },
+  {
+   "i": 18,
+   "ini": 12.12,
+   "fim": 12.22,
+   "txt": "de"
+  },
+  {
+   "i": 19,
+   "ini": 12.22,
+   "fim": 12.36,
+   "txt": "dar"
+  },
+  {
+   "i": 20,
+   "ini": 12.36,
+   "fim": 12.54,
+   "txt": "uma"
+  },
+  {
+   "i": 21,
+   "ini": 12.54,
+   "fim": 12.7,
+   "txt": "aula"
+  },
+  {
+   "i": 22,
+   "ini": 12.7,
+   "fim": 13.0,
+   "txt": "sobre"
+  },
+  {
+   "i": 23,
+   "ini": 13.0,
+   "fim": 13.46,
+   "txt": "obesidade,"
+  },
+  {
+   "i": 24,
+   "ini": 13.54,
+   "fim": 13.86,
+   "txt": "reposição"
+  },
+  {
+   "i": 25,
+   "ini": 13.86,
+   "fim": 14.2,
+   "txt": "hormonal"
+  },
+  {
+   "i": 26,
+   "ini": 14.2,
+   "fim": 14.62,
+   "txt": "e"
+  },
+  {
+   "i": 27,
+   "ini": 14.62,
+   "fim": 14.98,
+   "txt": "disfunção"
+  },
+  {
+   "i": 28,
+   "ini": 14.98,
+   "fim": 15.62,
+   "txt": "erétil,"
+  },
+  {
+   "i": 29,
+   "ini": 15.9,
+   "fim": 16.06,
+   "txt": "as"
+  },
+  {
+   "i": 30,
+   "ini": 16.06,
+   "fim": 16.36,
+   "txt": "técnicas"
+  },
+  {
+   "i": 31,
+   "ini": 16.36,
+   "fim": 16.7,
+   "txt": "mais"
+  },
+  {
+   "i": 32,
+   "ini": 16.7,
+   "fim": 17.0,
+   "txt": "modernas"
+  },
+  {
+   "i": 33,
+   "ini": 17.0,
+   "fim": 17.74,
+   "txt": "para"
+  },
+  {
+   "i": 34,
+   "ini": 17.74,
+   "fim": 18.52,
+   "txt": "retornar"
+  },
+  {
+   "i": 35,
+   "ini": 18.52,
+   "fim": 18.8,
+   "txt": "e"
+  },
+  {
+   "i": 36,
+   "ini": 18.8,
+   "fim": 19.44,
+   "txt": "devolver"
+  },
+  {
+   "i": 37,
+   "ini": 19.44,
+   "fim": 19.78,
+   "txt": "a"
+  },
+  {
+   "i": 38,
+   "ini": 19.78,
+   "fim": 20.16,
+   "txt": "ereção"
+  },
+  {
+   "i": 39,
+   "ini": 20.16,
+   "fim": 20.38,
+   "txt": "nos"
+  },
+  {
+   "i": 40,
+   "ini": 20.38,
+   "fim": 20.78,
+   "txt": "pacientes"
+  },
+  {
+   "i": 41,
+   "ini": 20.78,
+   "fim": 20.98,
+   "txt": "com"
+  },
+  {
+   "i": 42,
+   "ini": 20.98,
+   "fim": 21.42,
+   "txt": "obesidade,"
+  },
+  {
+   "i": 43,
+   "ini": 21.62,
+   "fim": 21.72,
+   "txt": "que"
+  },
+  {
+   "i": 44,
+   "ini": 21.72,
+   "fim": 21.78,
+   "txt": "a"
+  },
+  {
+   "i": 45,
+   "ini": 21.78,
+   "fim": 21.88,
+   "txt": "gente"
+  },
+  {
+   "i": 46,
+   "ini": 21.88,
+   "fim": 22.06,
+   "txt": "sabe"
+  },
+  {
+   "i": 47,
+   "ini": 22.06,
+   "fim": 22.18,
+   "txt": "que"
+  },
+  {
+   "i": 48,
+   "ini": 22.18,
+   "fim": 22.3,
+   "txt": "é"
+  },
+  {
+   "i": 49,
+   "ini": 22.3,
+   "fim": 22.5,
+   "txt": "um"
+  },
+  {
+   "i": 50,
+   "ini": 22.5,
+   "fim": 22.78,
+   "txt": "dos"
+  },
+  {
+   "i": 51,
+   "ini": 22.78,
+   "fim": 23.16,
+   "txt": "grandes"
+  },
+  {
+   "i": 52,
+   "ini": 23.16,
+   "fim": 23.68,
+   "txt": "problemas"
+  },
+  {
+   "i": 53,
+   "ini": 23.68,
+   "fim": 23.94,
+   "txt": "da"
+  },
+  {
+   "i": 54,
+   "ini": 23.94,
+   "fim": 24.4,
+   "txt": "maioria"
+  },
+  {
+   "i": 55,
+   "ini": 24.4,
+   "fim": 24.9,
+   "txt": "dos"
+  },
+  {
+   "i": 56,
+   "ini": 24.9,
+   "fim": 25.26,
+   "txt": "pacientes"
+  },
+  {
+   "i": 57,
+   "ini": 25.26,
+   "fim": 25.46,
+   "txt": "que"
+  },
+  {
+   "i": 58,
+   "ini": 25.46,
+   "fim": 25.56,
+   "txt": "estão"
+  },
+  {
+   "i": 59,
+   "ini": 25.56,
+   "fim": 25.74,
+   "txt": "com"
+  },
+  {
+   "i": 60,
+   "ini": 25.74,
+   "fim": 25.96,
+   "txt": "isso."
+  },
+  {
+   "i": 61,
+   "ini": 25.96,
+   "fim": 26.48,
+   "txt": "e"
+  },
+  {
+   "i": 62,
+   "ini": 26.48,
+   "fim": 26.64,
+   "txt": "é"
+  },
+  {
+   "i": 63,
+   "ini": 26.64,
+   "fim": 26.8,
+   "txt": "uma"
+  },
+  {
+   "i": 64,
+   "ini": 26.8,
+   "fim": 26.94,
+   "txt": "dor"
+  },
+  {
+   "i": 65,
+   "ini": 26.94,
+   "fim": 27.44,
+   "txt": "grande"
+  },
+  {
+   "i": 66,
+   "ini": 27.44,
+   "fim": 28.0,
+   "txt": "dos"
+  },
+  {
+   "i": 67,
+   "ini": 28.0,
+   "fim": 28.44,
+   "txt": "médicos"
+  },
+  {
+   "i": 68,
+   "ini": 28.44,
+   "fim": 28.76,
+   "txt": "que"
+  },
+  {
+   "i": 69,
+   "ini": 28.76,
+   "fim": 29.0,
+   "txt": "tratam"
+  },
+  {
+   "i": 70,
+   "ini": 29.0,
+   "fim": 29.14,
+   "txt": "esse"
+  },
+  {
+   "i": 71,
+   "ini": 29.14,
+   "fim": 29.38,
+   "txt": "paciente"
+  },
+  {
+   "i": 72,
+   "ini": 29.38,
+   "fim": 29.5,
+   "txt": "da"
+  },
+  {
+   "i": 73,
+   "ini": 29.5,
+   "fim": 29.82,
+   "txt": "obesidade."
+  },
+  {
+   "i": 74,
+   "ini": 29.96,
+   "fim": 30.0,
+   "txt": "Então,"
+  },
+  {
+   "i": 75,
+   "ini": 30.16,
+   "fim": 30.18,
+   "txt": "hoje"
+  },
+  {
+   "i": 76,
+   "ini": 30.18,
+   "fim": 30.38,
+   "txt": "estamos"
+  },
+  {
+   "i": 77,
+   "ini": 30.38,
+   "fim": 30.68,
+   "txt": "aqui"
+  },
+  {
+   "i": 78,
+   "ini": 30.68,
+   "fim": 30.86,
+   "txt": "com"
+  },
+  {
+   "i": 79,
+   "ini": 30.86,
+   "fim": 31.06,
+   "txt": "mais"
+  },
+  {
+   "i": 80,
+   "ini": 31.06,
+   "fim": 31.7,
+   "txt": "de"
+  },
+  {
+   "i": 81,
+   "ini": 31.7,
+   "fim": 31.7,
+   "txt": "200"
+  },
+  {
+   "i": 82,
+   "ini": 31.7,
+   "fim": 32.64,
+   "txt": "médicos"
+  },
+  {
+   "i": 83,
+   "ini": 32.64,
+   "fim": 33.38,
+   "txt": "aprendendo"
+  },
+  {
+   "i": 84,
+   "ini": 33.38,
+   "fim": 33.58,
+   "txt": "a"
+  },
+  {
+   "i": 85,
+   "ini": 33.58,
+   "fim": 33.92,
+   "txt": "tratar"
+  },
+  {
+   "i": 86,
+   "ini": 33.92,
+   "fim": 34.18,
+   "txt": "a"
+  },
+  {
+   "i": 87,
+   "ini": 34.18,
+   "fim": 34.72,
+   "txt": "obesidade"
+  },
+  {
+   "i": 88,
+   "ini": 34.72,
+   "fim": 35.62,
+   "txt": "e"
+  },
+  {
+   "i": 89,
+   "ini": 35.62,
+   "fim": 36.4,
+   "txt": "resolvendo"
+  },
+  {
+   "i": 90,
+   "ini": 36.4,
+   "fim": 36.62,
+   "txt": "a"
+  },
+  {
+   "i": 91,
+   "ini": 36.62,
+   "fim": 36.9,
+   "txt": "disfunção"
+  },
+  {
+   "i": 92,
+   "ini": 36.9,
+   "fim": 37.14,
+   "txt": "erética"
+  },
+  {
+   "i": 93,
+   "ini": 37.14,
+   "fim": 37.36,
+   "txt": "desses"
+  },
+  {
+   "i": 94,
+   "ini": 37.36,
+   "fim": 37.82,
+   "txt": "pacientes."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.18,
+   "txt": "3, 2, 1, só deixar."
+  },
+  {
+   "ini": 6.76,
+   "fim": 9.0,
+   "txt": "Acabamos de palestrar aqui no CORE,"
+  },
+  {
+   "ini": 10.24,
+   "fim": 11.64,
+   "txt": "acabamos de palestrar aqui no CORE,"
+  },
+  {
+   "ini": 11.78,
+   "fim": 15.62,
+   "txt": "terminando de dar uma aula sobre obesidade, reposição hormonal e disfunção erétil,"
+  },
+  {
+   "ini": 15.9,
+   "fim": 21.42,
+   "txt": "as técnicas mais modernas para retornar e devolver a ereção nos pacientes com obesidade,"
+  },
+  {
+   "ini": 21.62,
+   "fim": 25.96,
+   "txt": "que a gente sabe que é um dos grandes problemas da maioria dos pacientes que estão com isso."
+  },
+  {
+   "ini": 25.96,
+   "fim": 29.82,
+   "txt": "e é uma dor grande dos médicos que tratam esse paciente da obesidade."
+  },
+  {
+   "ini": 29.96,
+   "fim": 32.64,
+   "txt": "Então, hoje estamos aqui com mais de 200 médicos"
+  },
+  {
+   "ini": 32.64,
+   "fim": 34.72,
+   "txt": "aprendendo a tratar a obesidade"
+  },
+  {
+   "ini": 34.72,
+   "fim": 37.82,
+   "txt": "e resolvendo a disfunção erética desses pacientes."
+  }
+ ]
+}

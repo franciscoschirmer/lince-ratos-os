@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acomodação · Fazenda do Rosa</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css"></head>
+<body data-cta="reserva">
+
+<section class="bg q-hero">
+  <img class="bgi" id="hero" src="img/d-hero.jpg" alt="">
+  <div class="lbl"><b id="nome">Eco Suíte</b><i id="sub">Vista panorâmica, máxima tranquilidade</i></div>
+</section>
+
+<section class="bg q-body">
+  <img class="bgi" src="img/d-bg-areia.jpg" alt="">
+  <div class="q-gal" id="gal" data-zoom>
+    <img src="img/d-g1.jpg" alt=""><img src="img/d-g2.jpg" alt=""><img src="img/d-g3.jpg" alt=""><img src="img/d-g4.jpg" alt="">
+  </div>
+  <div class="q-row">
+    <div class="gbox q-desc" id="desc">
+      <p>Nossa <b>Eco Suíte</b> representa tudo o que acreditamos: é possível ter conforto excepcional respeitando profundamente a natureza que nos cerca.</p>
+      <p>Desperte com o <b><i>som das ondas</i></b>, contemple o <b><i>nascer do sol</i></b> da sua varanda privativa e sinta a brisa marinha renovando suas energias. <b>Cada detalhe foi pensado</b> para proporcionar uma experiência transformadora.</p>
+    </div>
+    <div class="q-side">
+      <div class="gbox q-amen" id="amen"><b>Amenidades:</b><br>✓ Vista panorâmica do oceano<br>✓ Terraço privativo<br>✓ Materiais sustentáveis locais<br>✓ Ar-condicionado<br>✓ Mini cozinha equipada com chaleira elétrica, frigobar, kit de louças e abridor de vinho, ideal para casais que pedem delivery<br>✓ Banheiro com produtos naturais<br>✓ Wi-Fi<br>✓ Banheira de hidromassagem</div>
+      <a class="pill q-res" id="reservar" href="https://wa.me/5548999632985" target="_blank" rel="noopener">Reservar agora</a>
+    </div>
+  </div>
+</section>
+
+<script src="quartos.js"></script>
+<script>
+// Só a Eco Suíte tem página de detalhe no Figma; as outras usam o mesmo modelo com a foto e o texto do card.
+var id=new URLSearchParams(location.search).get('q')||'eco';
+var q=QUARTOS.filter(function(x){return x.id===id})[0]||QUARTOS[0];
+document.title=q.nome+' · Fazenda do Rosa';
+document.getElementById('nome').textContent=q.nome;
+document.getElementById('sub').textContent=q.sub;
+document.getElementById('reservar').href='https://wa.me/5548999632985?text='+encodeURIComponent('Olá! Quero consultar disponibilidade na '+q.nome+' da Fazenda do Rosa.');
+if(q.id!=='eco'){
+  document.getElementById('hero').src='img/'+q.img;
+  document.getElementById('gal').innerHTML='<img src="img/'+q.img+'" alt="'+q.nome+'" style="width:min(1288px,100%);height:auto;max-height:560px">';
+  document.getElementById('desc').innerHTML='<p>'+q.txt+'</p>';
+  document.getElementById('amen').innerHTML='<b>Detalhes:</b><br>'+q.det.map(function(d){return '✓ '+d}).join('<br>');
+}
+</script>
+<script src="common.js"></script>
+</body></html>

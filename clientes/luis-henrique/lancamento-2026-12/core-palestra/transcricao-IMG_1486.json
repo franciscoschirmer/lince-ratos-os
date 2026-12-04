@@ -1,0 +1,179 @@
+{
+ "duracao": 18.2233125,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 3.34,
+   "fim": 3.74,
+   "txt": "Fiz"
+  },
+  {
+   "i": 1,
+   "ini": 3.74,
+   "fim": 3.92,
+   "txt": "como"
+  },
+  {
+   "i": 2,
+   "ini": 3.92,
+   "fim": 4.02,
+   "txt": "se"
+  },
+  {
+   "i": 3,
+   "ini": 4.02,
+   "fim": 4.26,
+   "txt": "tivesse"
+  },
+  {
+   "i": 4,
+   "ini": 4.26,
+   "fim": 4.78,
+   "txt": "alunado,"
+  },
+  {
+   "i": 5,
+   "ini": 4.82,
+   "fim": 4.96,
+   "txt": "assim"
+  },
+  {
+   "i": 6,
+   "ini": 4.96,
+   "fim": 5.06,
+   "txt": "ela"
+  },
+  {
+   "i": 7,
+   "ini": 5.06,
+   "fim": 5.26,
+   "txt": "to"
+  },
+  {
+   "i": 8,
+   "ini": 5.26,
+   "fim": 5.66,
+   "txt": "aqui,"
+  },
+  {
+   "i": 9,
+   "ini": 5.78,
+   "fim": 6.18,
+   "txt": "arrumando,"
+  },
+  {
+   "i": 10,
+   "ini": 6.3,
+   "fim": 6.42,
+   "txt": "vai"
+  },
+  {
+   "i": 11,
+   "ini": 6.42,
+   "fim": 6.62,
+   "txt": "mexer"
+  },
+  {
+   "i": 12,
+   "ini": 6.62,
+   "fim": 6.84,
+   "txt": "lá"
+  },
+  {
+   "i": 13,
+   "ini": 6.84,
+   "fim": 6.96,
+   "txt": "em"
+  },
+  {
+   "i": 14,
+   "ini": 6.96,
+   "fim": 7.24,
+   "txt": "cima,"
+  },
+  {
+   "i": 15,
+   "ini": 7.42,
+   "fim": 7.54,
+   "txt": "eu"
+  },
+  {
+   "i": 16,
+   "ini": 7.54,
+   "fim": 7.7,
+   "txt": "só"
+  },
+  {
+   "i": 17,
+   "ini": 7.7,
+   "fim": 7.78,
+   "txt": "vou"
+  },
+  {
+   "i": 18,
+   "ini": 7.78,
+   "fim": 7.94,
+   "txt": "começar"
+  },
+  {
+   "i": 19,
+   "ini": 7.94,
+   "fim": 8.18,
+   "txt": "a"
+  },
+  {
+   "i": 20,
+   "ini": 8.18,
+   "fim": 8.2,
+   "txt": "ver"
+  },
+  {
+   "i": 21,
+   "ini": 8.2,
+   "fim": 8.94,
+   "txt": "Não"
+  },
+  {
+   "i": 22,
+   "ini": 8.94,
+   "fim": 9.14,
+   "txt": "mexe,"
+  },
+  {
+   "i": 23,
+   "ini": 9.16,
+   "fim": 9.42,
+   "txt": "mexe,"
+  },
+  {
+   "i": 24,
+   "ini": 9.42,
+   "fim": 9.78,
+   "txt": "mexe,"
+  },
+  {
+   "i": 25,
+   "ini": 9.78,
+   "fim": 10.06,
+   "txt": "mexe,"
+  },
+  {
+   "i": 26,
+   "ini": 10.56,
+   "fim": 11.0,
+   "txt": "mexe"
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 3.34,
+   "fim": 8.2,
+   "txt": "Fiz como se tivesse alunado, assim ela to aqui, arrumando, vai mexer lá em cima, eu só vou começar a ver"
+  },
+  {
+   "ini": 8.2,
+   "fim": 11.0,
+   "txt": "Não mexe, mexe, mexe, mexe, mexe"
+  }
+ ]
+}

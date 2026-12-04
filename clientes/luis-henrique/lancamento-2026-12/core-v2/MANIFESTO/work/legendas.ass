@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Fala,Montserrat SemiBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0.5,0,1,0,3,2,90,90,640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:08.00,Fala,,0,0,0,,{\fad(110,70)}forma geral
+Dialogue: 0,0:00:13.28,0:00:14.66,Fala,,0,0,0,,{\fad(110,70)}{\fnPlayfair Display\i1\fs92\c&H6EA9C9&}consultório{\r} e
+Dialogue: 0,0:00:19.20,0:00:19.76,Fala,,0,0,0,,{\fad(110,70)}Então o paciente
+Dialogue: 0,0:00:19.78,0:00:21.04,Fala,,0,0,0,,{\fad(110,70)}{\fnPlayfair Display\i1\fs92\c&H6EA9C9&}roda{\r} aqui no seu
+Dialogue: 0,0:00:36.50,0:00:37.56,Fala,,0,0,0,,{\fad(110,70)}Então, são {\fnPlayfair Display\i1\fs92\c&H6EA9C9&}procedimentos{\r}
+Dialogue: 0,0:00:37.58,0:00:38.80,Fala,,0,0,0,,{\fad(110,70)}que vão {\fnPlayfair Display\i1\fs92\c&H6EA9C9&}transformar{\r}
+Dialogue: 0,0:00:38.82,0:00:39.80,Fala,,0,0,0,,{\fad(110,70)}o seu consultório

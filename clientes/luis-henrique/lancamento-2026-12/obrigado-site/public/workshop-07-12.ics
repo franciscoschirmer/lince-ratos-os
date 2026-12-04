@@ -2,10 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Potencia Medica//Workshop//PT
 BEGIN:VEVENT
-UID:workshop-potencia-medica-20261207@linceco.com.br
-DTSTAMP:20261117T000000Z
-DTSTART:20261207T230000Z
-DTEND:20261208T003000Z
+UID:workshop-potencia-medica-20261209@linceco.com.br
+DTSTAMP:20261130T000000Z
+DTSTART:20261209T230000Z
+DTEND:20261210T003000Z
 SUMMARY:Workshop Potência Médica (ao vivo)
 DESCRIPTION:Workshop ao vivo com Dr. Luis Henrique Nunes e Gabriel Almeida. O link do Zoom chega por e-mail e WhatsApp no dia.
 LOCATION:Zoom

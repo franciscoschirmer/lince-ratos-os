@@ -1,0 +1,226 @@
+{
+ "duracao": 12.4883125,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.86,
+   "fim": 1.38,
+   "txt": "Fala"
+  },
+  {
+   "i": 1,
+   "ini": 1.38,
+   "fim": 1.64,
+   "txt": "pessoal,"
+  },
+  {
+   "i": 2,
+   "ini": 1.96,
+   "fim": 2.02,
+   "txt": "então"
+  },
+  {
+   "i": 3,
+   "ini": 2.02,
+   "fim": 2.18,
+   "txt": "se"
+  },
+  {
+   "i": 4,
+   "ini": 2.18,
+   "fim": 2.54,
+   "txt": "prestam"
+  },
+  {
+   "i": 5,
+   "ini": 2.54,
+   "fim": 2.68,
+   "txt": "a"
+  },
+  {
+   "i": 6,
+   "ini": 2.68,
+   "fim": 2.82,
+   "txt": "entrar"
+  },
+  {
+   "i": 7,
+   "ini": 2.82,
+   "fim": 3.14,
+   "txt": "aqui"
+  },
+  {
+   "i": 8,
+   "ini": 3.14,
+   "fim": 3.5,
+   "txt": "na"
+  },
+  {
+   "i": 9,
+   "ini": 3.5,
+   "fim": 3.88,
+   "txt": "palestra"
+  },
+  {
+   "i": 10,
+   "ini": 3.88,
+   "fim": 4.04,
+   "txt": "do"
+  },
+  {
+   "i": 11,
+   "ini": 4.04,
+   "fim": 4.34,
+   "txt": "core,"
+  },
+  {
+   "i": 12,
+   "ini": 4.64,
+   "fim": 4.76,
+   "txt": "vou"
+  },
+  {
+   "i": 13,
+   "ini": 4.76,
+   "fim": 4.94,
+   "txt": "falar"
+  },
+  {
+   "i": 14,
+   "ini": 4.94,
+   "fim": 5.2,
+   "txt": "hoje"
+  },
+  {
+   "i": 15,
+   "ini": 5.2,
+   "fim": 5.44,
+   "txt": "sobre"
+  },
+  {
+   "i": 16,
+   "ini": 5.44,
+   "fim": 5.84,
+   "txt": "reposição"
+  },
+  {
+   "i": 17,
+   "ini": 5.84,
+   "fim": 6.18,
+   "txt": "hormonal,"
+  },
+  {
+   "i": 18,
+   "ini": 6.28,
+   "fim": 7.0,
+   "txt": "obesidade"
+  },
+  {
+   "i": 19,
+   "ini": 7.0,
+   "fim": 7.18,
+   "txt": "e"
+  },
+  {
+   "i": 20,
+   "ini": 7.18,
+   "fim": 7.42,
+   "txt": "disse"
+  },
+  {
+   "i": 21,
+   "ini": 7.42,
+   "fim": 7.52,
+   "txt": "um"
+  },
+  {
+   "i": 22,
+   "ini": 7.52,
+   "fim": 7.88,
+   "txt": "sorrete,"
+  },
+  {
+   "i": 23,
+   "ini": 7.94,
+   "fim": 8.02,
+   "txt": "uma"
+  },
+  {
+   "i": 24,
+   "ini": 8.02,
+   "fim": 8.12,
+   "txt": "das"
+  },
+  {
+   "i": 25,
+   "ini": 8.12,
+   "fim": 8.62,
+   "txt": "principais"
+  },
+  {
+   "i": 26,
+   "ini": 8.62,
+   "fim": 9.2,
+   "txt": "dúvidas"
+  },
+  {
+   "i": 27,
+   "ini": 9.2,
+   "fim": 9.34,
+   "txt": "do"
+  },
+  {
+   "i": 28,
+   "ini": 9.34,
+   "fim": 9.78,
+   "txt": "paciente"
+  },
+  {
+   "i": 29,
+   "ini": 9.78,
+   "fim": 9.92,
+   "txt": "que"
+  },
+  {
+   "i": 30,
+   "ini": 9.92,
+   "fim": 10.1,
+   "txt": "está"
+  },
+  {
+   "i": 31,
+   "ini": 10.1,
+   "fim": 10.54,
+   "txt": "com"
+  },
+  {
+   "i": 32,
+   "ini": 10.54,
+   "fim": 10.98,
+   "txt": "a"
+  },
+  {
+   "i": 33,
+   "ini": 10.98,
+   "fim": 11.44,
+   "txt": "obesidade."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.86,
+   "fim": 5.44,
+   "txt": "Fala pessoal, então se prestam a entrar aqui na palestra do core, vou falar hoje sobre"
+  },
+  {
+   "ini": 5.44,
+   "fim": 9.78,
+   "txt": "reposição hormonal, obesidade e disse um sorrete, uma das principais dúvidas do paciente"
+  },
+  {
+   "ini": 9.78,
+   "fim": 11.44,
+   "txt": "que está com a obesidade."
+  }
+ ]
+}

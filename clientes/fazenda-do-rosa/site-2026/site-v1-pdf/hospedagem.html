@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hospedagem · Fazenda do Rosa</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+<section class="hero-s"><img src="img/hosp-hero.jpg" alt=""></section>
+<section class="band"><div class="intro">
+  <h1>Encontre seu<br><b>refúgio</b> ideal</h1>
+  <div><p>Escolha seu refúgio ideal entre nossas <b><em>oito categorias exclusivas</em></b>.</p>
+  <p>Cada acomodação é um convite à desconexão digital e reconexão com o que realmente importa.</p></div>
+</div></section>
+
+<section class="wrap">
+  <div class="filtro"><span>Filtrar por:</span>
+    <label><input type="checkbox" value="casal">Casal</label><label><input type="checkbox" value="familia">Família</label>
+    <label><input type="checkbox" value="celebracao">Celebração</label><label><input type="checkbox" value="pet">Pet-friendly</label></div>
+  <div class="rooms" id="rooms"></div>
+</section>
+
+<script>
+var R=[
+ ['q-eco','Eco Suíte','Vista panorâmica, máxima tranquilidade','Nossa categoria premium combina design sustentável com conforto incomparável. Vista deslumbrante do oceano e comodidades que respeitam a natureza.',['Até 2 pessoas','Varanda privativa frente ao mar','Banheira de hidromassagem','Nossa acomodação mais exclusiva','Experiência premium à beira-mar'],'casal celebracao',1],
+ ['q-bem1','Bem-Estar 1','Equilíbrio perfeito para casais','Projetada especialmente para casais em busca de reconexão. Ambiente íntimo com elementos que favorecem o bem-estar e a tranquilidade.',['Até 2 pessoas','Ambiente íntimo e relaxante com vista para o mar','Ideal para reconexão a dois','Espaço pensado para o bem-estar'],'casal'],
+ ['q-bem2','Bem-Estar 2','Conforto para famílias pequenas','Ideal para famílias que valorizam momentos de qualidade juntas. Vista privilegiada e espaços amplos para criar memórias inesquecíveis.',['Até 4 pessoas','2 quartos privativos com vista para o mar','Ambiente familiar acolhedor','Espaço para relaxar juntos'],'familia'],
+ ['q-mar2','Mar 2','Vista privilegiada para toda família','Inserida em nosso jardim tropical, oferece privacidade e contato direto com a flora nativa. Perfeita para quem busca simplicidade autêntica.',['Até 6 pessoas','2 quartos','Ideal para famílias maiores','Localização frontal ao mar'],'familia celebracao'],
+ ['q-praia2','Praia 2','Diversão em família à beira-mar','Ampla e funcional, ideal para famílias que querem estar próximas do mar e das atividades da fazenda.',['Até 6 pessoas','2 quartos amplos com vista para o mar','Acesso facilitado à praia','Perfeita para crianças','100% térrea com churrasqueira na varanda'],'familia pet'],
+ ['q-praia1','Praia 1','Simplicidade à beira-mar','Funcional e bem posicionada, oferece o essencial com qualidade para uma estadia tranquila.',['Até 4 pessoas','100% térrea','Funcional e bem localizada com vista para o mar','Boa opção para casais ou família pequena','Proximidade da praia'],'casal familia pet'],
+ ['q-jardim2','Jardim 2','Aconchego em meio à natureza','Rodeada pela mata nativa, perfeita para quem busca tranquilidade e contato direto com a natureza.',['Até 6 pessoas','2 quartos rodeados pela mata com vista para o mar','Ambiente tranquilo e natural','Melhor custo-benefício'],'familia pet'],
+ ['q-hibisco1','Hibisco 1','Charme e aconchego','Charmosa e aconchegante, ideal para casais que buscam uma opção romântica com excelente custo-benefício.',['Até 2 pessoas','Ambiente acolhedor e charmoso com vista para o mar','Ideal para casais','Opção com excelente custo-benefício'],'casal']
+];
+var el=document.getElementById('rooms');
+el.innerHTML=R.map(function(r){
+  return '<article class="room" data-t="'+r[5]+'">'+(r[6]?'<div class="flag">⭐ MAIS PROCURADA</div>':'')+
+  '<img src="img/'+r[0]+'.jpg" alt="'+r[1]+'" loading="lazy"><div class="bar">'+r[1]+'<i>'+r[2]+'</i></div>'+
+  '<div class="bd"><p>'+r[3]+'</p><h5>Detalhes:</h5><ul><li>A partir de R$ XXX/noite</li>'+r[4].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+
+  '<div class="acts"><a class="btn" href="'+(r[6]?'eco-suite.html':'#')+'">Ver fotos</a><a class="btn" href="'+(r[6]?'eco-suite.html#reserva':'#')+'">Consultar disponibilidade</a></div></div></article>';
+}).join('');
+document.querySelectorAll('.filtro input').forEach(function(c){c.onchange=function(){
+  var on=[].slice.call(document.querySelectorAll('.filtro input:checked')).map(function(i){return i.value});
+  el.querySelectorAll('.room').forEach(function(a){a.style.display=!on.length||on.some(function(v){return a.dataset.t.indexOf(v)>-1})?'':'none'});
+}});
+</script>
+<script src="common.js"></script>
+</body></html>

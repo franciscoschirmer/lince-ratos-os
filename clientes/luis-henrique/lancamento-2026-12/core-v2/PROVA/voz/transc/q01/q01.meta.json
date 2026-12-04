@@ -1,0 +1,20 @@
+{
+  "fonte": "PROVA\\voz\\q01.wav",
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 2.81,
+  "tempo_carga_s": 11.9,
+  "tempo_transcricao_s": 3.1,
+  "velocidade": "0.9x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "PROVA\\voz\\transc\\q01\\q01.txt",
+    "PROVA\\voz\\transc\\q01\\q01.srt",
+    "PROVA\\voz\\transc\\q01\\q01.vtt",
+    "PROVA\\voz\\transc\\q01\\q01.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

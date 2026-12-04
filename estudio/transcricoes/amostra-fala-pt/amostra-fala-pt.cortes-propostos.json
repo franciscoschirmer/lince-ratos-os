@@ -1,0 +1,16 @@
+{
+  "fonte": "originais\\amostra-fala-pt.mp4",
+  "transcricao": "transcricoes\\amostra-fala-pt\\amostra-fala-pt.json",
+  "pausa_min": 0.7,
+  "margem": 0.08,
+  "aviso": "PROPOSTA: cortes sugeridos por pausa; alguém precisa conferir no vídeo antes de aplicar",
+  "cortes": [
+    {
+      "inicio": 14.4,
+      "fim": 14.96,
+      "motivo": "pausa de 0.72 s entre \"coisa.\" e \"Desidratação.\"",
+      "tipo": "pausa",
+      "pausa_s": 0.72
+    }
+  ]
+}

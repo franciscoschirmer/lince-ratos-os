@@ -1,0 +1,143 @@
+{
+  "fonte": "MANIFESTO\\voz\\p07.wav",
+  "duracao": 3.3,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 3.2,
+      "texto": "Então, são procedimentos que vão transformar o seu consultório.",
+      "prob_sem_fala": 0.027,
+      "logprob_medio": -0.188,
+      "palavras": [
+        {
+          "palavra": "Então,",
+          "inicio": 0.0,
+          "fim": 0.2,
+          "probabilidade": 0.76
+        },
+        {
+          "palavra": "são",
+          "inicio": 0.22,
+          "fim": 0.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "procedimentos",
+          "inicio": 0.42,
+          "fim": 0.88,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "que",
+          "inicio": 0.88,
+          "fim": 1.08,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "vão",
+          "inicio": 1.08,
+          "fim": 1.5,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "transformar",
+          "inicio": 1.5,
+          "fim": 2.32,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "o",
+          "inicio": 2.32,
+          "fim": 2.6,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "seu",
+          "inicio": 2.6,
+          "fim": 2.78,
+          "probabilidade": 0.954
+        },
+        {
+          "palavra": "consultório.",
+          "inicio": 2.78,
+          "fim": 3.2,
+          "probabilidade": 0.851
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Então,",
+      "inicio": 0.0,
+      "fim": 0.2,
+      "probabilidade": 0.76
+    },
+    {
+      "palavra": "são",
+      "inicio": 0.22,
+      "fim": 0.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "procedimentos",
+      "inicio": 0.42,
+      "fim": 0.88,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "que",
+      "inicio": 0.88,
+      "fim": 1.08,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "vão",
+      "inicio": 1.08,
+      "fim": 1.5,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "transformar",
+      "inicio": 1.5,
+      "fim": 2.32,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "o",
+      "inicio": 2.32,
+      "fim": 2.6,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "seu",
+      "inicio": 2.6,
+      "fim": 2.78,
+      "probabilidade": 0.954
+    },
+    {
+      "palavra": "consultório.",
+      "inicio": 2.78,
+      "fim": 3.2,
+      "probabilidade": 0.851
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.5,
+      "texto": "Então, são procedimentos que vão"
+    },
+    {
+      "inicio": 1.5,
+      "fim": 3.2,
+      "texto": "transformar o seu consultório."
+    }
+  ]
+}

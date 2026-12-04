@@ -6,46 +6,49 @@
 > Pendência que sai desta lista sai com motivo (feito, virou projeto, mandaram soltar), nunca em silêncio.
 
 ## Onde paramos
+2026-12-04: Manual Geral de Edição v1 pro editor novo (edições.ag) pronto em `operacao/edicao/` (PDF + HTML); checklist v2 na tarefa 86aj5apdt com o PDF anexo; aba "Manual e projetos" na planilha da edições.ag com o manual novo, o anterior e a pasta dos projetos Premiere.
+2026-11-25: estúdio de edição e motion pronto em `estudio/` (Remotion + HyperFrames + Whisper na GPU + ferramentas de corte e áudio); prévias em localhost:3010 (Remotion) e 127.0.0.1:3002 (HyperFrames); relatório em `estudio/RELATORIO-instalacao.md`, regras em `estudio/AGENTS.md`.
+2026-11-04: Fazenda Black: LP no ar redirecionando o formulário pro Grupo VIP 2 (o 1 lotou); BF09 v2 ("família" sem DEMO, "até 50% OFF") no Drive e em revisão da Marina na 5.4; BF07 e BF08 em campanha de tráfego; estáticos ajustados pela Pâmela (5.1) entregues desde 27/10.
+2026-11-02: Mariana: F3 · Opus (17trfwhnu97, Giovanna) com todo o material na descrição (drive da cliente, diagnóstico, Opus Executivo de 30/10, transcrição de 14/10, Banco de Ativos e fotos de estúdio).
+2026-10-30: Otorrinos POA com grade completa no ClickUp: 178 vídeos de 27/10/2026 a 03/05/2028 (Mateus e capas da Pâmela cadastrados, link do arquivo nos vídeos) e 13 carrosséis semana sim, semana não, de 11/11/2026 a 28/04/2027. PDF em `clientes/otorrinos-poa/2026-10-22-grade-videos-otorrinos-poa.pdf`.
+2026-10-28: LP da Black da Fazenda refeita no RD (copy nova, dobras em PNG vertical, contador 11/11, versão celular corrigida) e publicada pelo Francisco em materiais.fazendadorosa.com.br/black-friday; formulário → Grupo VIP 1, botão verde → formulário, GTM fora da LP. Redação em `black-2026/Black-2026-Fazenda-LP-redacao.pdf`.
 2026-10-27: vídeos do Dr. Walter no Drive transcritos e cruzados com o documento de roteiros de testes de perfil; 4 roteiros gravados (fungo, ereção matinal, preenchimento, insulina), os takes curtos de 02/10 e os bastidores do evento de 09/10 cadastrados no Calendário Editorial dele (86akbndg2), em "disponível para edição", sem data de postagem nem editor.
-2026-10-23: fila da Pâmela redistribuída no ClickUp (210 prazos): datas de postagem primeiro, 4 carrosséis + 3 capas/cards por dia, sem feriado nem fim de semana, sem data de postagem a partir de 12/11. PDF de 23/10 desatualizado.
-2026-10-21: ffmpeg-skill instalada e plugada como camada de conferência da `edicao-completa` (check, look com zona segura, loudness). BF08 da Black da Fazenda montado em v2 (texto sobre vídeo, `black-2026/reels-black/plano-bf08-v2.json`), aguardando upload no Drive e comentário na subtarefa 5.3; BF07 v1 em revisão interna (comentário de 10h40 na 5.2). Brutos da Eco suíte e takes de casal ainda não chegaram.
-2026-10-20: Black da Fazenda estruturada no ClickUp (tarefa-mãe 17trfwhp3n3 em 🎯 Projetos Especiais, 11 subtarefas): 50% OFF, antecipação no ar em 28/10, carrinho em 11/11, debriefing em 19/11. Tarefas soltas da Planning fechadas. Criativos antigos triados em três camadas (`clientes/fazenda-do-rosa/black-2026/`), subtarefas 5.1, 12, 13 e 14 criadas, rotina de ajuste dos vídeos às 23h.
-2026-10-19 (tarde): Lince mídia própria com Data de Postagem lançada de 20/10 a 01/12 (terça 12h denso, quinta 18h30 leve). Urocenter novembro no ClickUp: 10 vídeos (Murilo, William, Ricardo) com prazo 5 dias úteis antes, Mateus nos vídeos e capas "CAPA: <nome>" pra Pâmela; outubro intocado.
-2026-10-19: skill /onboarding criada (onboarding completo em módulos, contrato decide o que entra, prazos em dias úteis desde o D0 = reunião de onboarding). Onboarding da Dra. Mariana Fontana no ClickUp (tarefa-mãe 17trfwhnu88, 10 subtarefas, Go Live 18/11). Tudo em `operacao/onboarding/`.
-2026-10-14: formulário de diagnóstico (diagnostico-lince.pages.dev) revisado de ponta a ponta e pronto pra enviar a clientes; falta o Francisco conferir o login e a planilha no painel.
-2026-10-16: sessão de extração da Simone transcrita e minutada (20 vídeos, `clientes/simone-do-valle/extracao/2026-09-16-extracao/` + 2 Google Docs na pasta "Vídeos - 25-09") e cadastrada no ClickUp (tarefa-mãe 17trfwhndxr, 18 vídeos, Reels Dia do Médico movido pra dentro, 19 capas pra Pâmela). Dia do Médico: IMG_0486.MOV 7:07–9:05.
-2026-10-07 (noite): postagem automática no ar no Worker `filas-lince` (Instagram ligado pelo app Meta, 14 clientes mapeados, trava `POSTAR_APENAS` = só Lince & Co., que aponta pro @francisco.schirmer). Teste de carrossel marcado pra 07/10 20h00 na tarefa 17trfwhkv88. Falta o Google (Drive e GMN) e o TikTok. Plano: `operacao/postagem-automatica/plano.md`.
-2026-10-06 (noite): Farol de Clientes no ClickUp (`🚦 Farol de Clientes`, 901329216299) com histórico de mar a set/26 da planilha; postados e farol automáticos (Worker, 7h) e leads lidos dos relatórios da Jenifer (rotina diária 9h). Falta o dashboard, montado à mão pelo passo a passo.
-2026-10-06: captura de reuniões reescrita: a transcrição inteira é a fonte (o Gemini só confere), critério dos containers feitos à mão, conta fechando e lista "Pra você decidir". Planning de 05/10 refeita: 22 tarefas no lugar de 6.
-2026-10-05 (noite): análise de capacidade da semana (`operacao/capacidade/2026-10-05-capacidade-semana.md`) e datas redistribuídas no ClickUp: Fazenda até 31/10, Gabriel 2 por semana até 10/11, Cristiano 3 por semana até 19/11, Karinna 2 vídeos + 1 estático até 21/12.
-2026-10-05: programação da semana de 06 a 12/10 feita no ClickUp (3 por cliente, começa terça, formatos alternados) e mensagens de cada cliente montadas no modelo (`operacao/programacao-semanal/modelo-mensagem.md`). Piltcher com programação macro aplicada de 20/10 a 25/12.
-2026-10-02 (tarde): filas de aprovação e revisão rodam num Worker da Cloudflare (`filas-lince`, seg-sex 10h e 16h30), sem depender do note nem do conector; rotinas das filas no Claude e tarefas do Windows desligadas.
-2026-10-02: captura de reuniões e filas passam a falar com o ClickUp pela API direta com o token do Francisco (variável no ambiente de nuvem, `api.clickup.com` liberado), fora do limite do conector; testado na nuvem. A captura ganhou o filtro do que vira tarefa (na dúvida não cria), o bloco "Filtrado" no relatório, o banco de ideias (💡 Ideias e combinados das reuniões, `86akru8d2`) e aviso no celular a cada execução.
-2026-10-01: produtividade migrada para o Supabase próprio do Francisco (projeto "Chico"). Formulário de acessos do cliente no ar (acessos-lince.pages.dev, painel em /painel).
 
 ## Pendências
+- Edição: liberar o PDF do Manual Geral no Drive (id 1gZmgWUFg2xfTSdTOnpnD8Z6gz0yTUQZ8) como "Qualquer pessoa com o link: leitor"; sem isso o link da planilha da edições.ag não abre (2026-12-04)
+- Edição: avisar o editor da edições.ag do manual e da aba "Manual e projetos" na planilha deles (2026-12-04)
+- Edição: conflito no Luis Henrique: o manual do cliente pede legenda em caixa alta, a regra de revisão pede maiúscula só no começo da frase; decidir e ajustar um dos dois (2026-12-04)
+- Edição: clientes sem vídeo na amostra do manual (Lince/Vic, Simone, Walter, Mariana, Cavalheiros); conferir se o Manual Geral serve pra eles quando o primeiro vídeo voltar (2026-12-04)
+- Estúdio: baixar e abrir o app desktop do HyperFrames Studio (zip Windows x64 em hyperframes.studio/studio/download?os=windows, login HeyGen), depois `open .` no projeto (2026-11-25)
+- Estúdio: Victoria decidir a Company License do Remotion antes de usar em peça de cliente (empresa com 4+ pessoas) (2026-11-25)
+- Estúdio: atualizar o HyperFrames 0.9.67 → 0.9.96 (`npx hyperframes skills update` e o launcher com `--cli-version latest upgrade --project .`) (2026-11-25)
+- Estúdio: decidir se o venv e os node_modules saem do OneDrive (ex. `C:\estudio-env`) por causa do sync de arquivos pequenos (2026-11-25)
+- Otorrinos: 37 capas com headline provisória (vídeo sem pergunta no roteiro); conferir com a Marina (2026-10-30)
+- Otorrinos: os carrosséis concluídos do Geraldo (Pigarro 17trfwhm2kc, Laser 17trfwhm2kh) foram apagados do ClickUp entre 29 e 30/10; ver se foi engano (lixeira) e, se voltarem, encaixar na grade (2026-10-30)
+- Otorrinos: avisar a equipe que o carrossel da conexina (Miura) saiu de 31/10 pra 27/11 (2026-10-30)
+- Otorrinos: carrosséis acabam em 28/04/2027, produzir leva nova antes; vídeos de prioritário acabam (Miura fev, Geraldo mar, Lubianca jun, Otávio out/2027), pedir gravação nova (2026-10-30)
+- Fazenda Black: subir o master do BF09 v2 (47 MB, `reels-black/BF09-fim-de-semana-em-familia-v2.mp4`) na pasta BF09 do Drive e renomear ou apagar a v1 de nome aleatório (`zxhNnTjTs84PdBzBqTv8Yw.mp4`) pra Marina não abrir a errada (2026-11-04)
+- Fazenda Black: Jenifer pausar no GTM-P9NDB6DN (site da Fazenda) as 2 tags de Lead por URL e deixar uma só no clique de WhatsApp como Contact; ligar a API de Conversões no RD (Integrações > Eventos do Facebook Ads, token do Gerenciador de Eventos); depois testar com o Pixel Helper: 1 PageView ao abrir, 1 Lead só no formulário (2026-10-28)
+- Fazenda Black: atualizar os outros canais pro Grupo VIP 2 (bio, stories, e-mail, mensagem fixada no grupo 1): tarefa 17trfwhthja, prazo 06/11 (2026-11-04)
+- Fazenda Black: BF09 com cenas da Regina e da Erika só se o Francisco abrir os dois arquivos restritos no Chrome (v3) (2026-10-29)
 - Walter: dar data de postagem e editor às 6 tarefas novas de vídeo (17trfwhqtgk, tgm, tgp, tgt, tgx, th6); confirmar com ele que evento foi o de 09/10 e se os bastidores podem ir ao ar (aparecem outros médicos e paciente coberto) (2026-10-27)
 - Walter: cobrar a gravação dos roteiros 19 (disfunção erétil) e 41 (aumento peniano), os temas que ficaram sem vídeo (2026-10-27)
-- Fazenda Black: subir o BF08 v2 na pasta Black 2026 do Drive e comentar na subtarefa 5.3 (17trfwhp8r4) marcando Marina e Vic, no formato do BF07 (2026-10-21)
-- Fazenda Black: baixar a pasta Eco suíte do Drive (10 MOV, 229 MB) e os takes de casal pra `black-2026/reels-black/takes/eco-suite/` e `takes/casal/`; depois trocar as placas da jacuzzi e das cabanas no `plano-bf08-v2.json` (2026-10-21)
-- Fazenda Black: decidir "até 50% OFF" (briefing) ou "50% OFF" (áudio da Vic) nos criativos BF07 e BF08 (2026-10-21)
+- Fazenda Black: a Marina pediu "até 50% OFF" no BF09 (03/11); decidir se BF07, BF08 e a LP alinham pra "até" ou se fica só no BF09 (a LP eu troco em minutos) (2026-11-04)
 - Trocar a senha do painel do diagnóstico (apareceu em print) com `node operacao/diagnostico/configurar.mjs` (2026-10-06)
 - Entrar em diagnostico-lince.pages.dev/painel, marcar "Mostrar arquivados" e abrir a planilha do "TESTE CLAUDE revisão final" (2026-10-14)
-- Fazenda Black: colocar os originais em `clientes/fazenda-do-rosa/black-2026/videos-ajuste/originais/` antes das 23h e conferir o recado da rotina (2026-10-20)
 - ClickUp: ligar "Múltiplos responsáveis" em Performance & Tráfego e Administrativo & Financeiro, com a conta Admin Lince & Co (2026-10-20)
 - Fazenda Black: assistir os vídeos do Drive "a conferir" (Teka, Jupiter, POVs, contagem 2025, vídeos do carrinho de inverno); depende do Chrome conectado (2026-10-20)
 - Fazenda Black: decidir se a subtarefa 2 (documento da campanha) também é só interna (2026-10-20)
 - Fazenda Black: Marina fechar as condições com o Arthur até 2026-10-22 (períodos, regras, duração do carrinho, oferta secundária, orçamento); todo o cronograma depende disso (2026-10-20)
-- Fazenda Black: definir quem dispara os e-mails e em qual ferramenta (em 2024 era o RD Station, com o João Vitor) (2026-10-20)
+- Fazenda Black: e-mail marketing (subtarefa 8, Marina) ainda sem disparo definido; o e-mail automático da LP no RD depende de um Fluxo de Automação (boas-vindas com o link do grupo, lembrete dia 10, "é hoje" dia 11) (2026-11-04)
 - Fazenda Black: o doc das mensagens do Grupo VIP 2025 (1oXfuWAw...) não abre pelo Drive; pedir acesso ou cópia (2026-10-20)
 - Urocenter: 3 carrosséis de novembro sem conteúdo (07, 14 e 21/11); sugestão: perguntas 05, 13 e 15 do Novembro Azul (2026-10-19)
 - Urocenter: remarcar a postagem de "Coisas que os homens fazem" (86ak7m6z5, era 23/10) e "Coisas que parecem não ter nada a ver com a sua cirurgia" (86akkx6za, era 24/10); as duas em alteração interna com prazo 26/10 (2026-10-23)
 - Pâmela: fechar as capas de vídeos já postados (86akaapu6 Esvaziadores, 86akrev7j LH 25 kg, 17trfwhm9rc Maysa caixinha) e decidir se o Fixado 2 do Otorrinos (86aj5v8y6) refaz ou arquiva (2026-10-23)
-- Otorrinos: confirmar se a grade de 179 capas com postagem até maio/2028 é real (2026-10-23)
 - Urocenter: sobram 9 vídeos de Novembro Azul + a reserva; decidir se vão pra dezembro sem o selo (2026-10-19)
 - Lince: vídeos acabam em 03/12, gravar pauta de vídeo leve (22, 32, 36 ou 42); 6 carrosséis leves sem data; tema "Não gosto de produzir conteúdo" repete no VGC da Vic (2026-10-19)
 - Mariana: criar a opção "Mariana Fontana" no campo 👔 Clientes do ClickUp, à mão (a API não cria opção de lista) (2026-10-19)
-- Mariana: mandar as respostas dos formulários de investigação e de acessos pro Opus, que vence em 27/10 (2026-10-19)
+- Mariana: compartilhar com a Gio (giovanna.k.campelo@gmail.com) a transcrição de 14/10 e o Opus v0.9, que estão só no Drive do operacional (2026-11-02)
 - Mariana: criar a pasta da cliente com /novo-projeto (2026-10-19)
 - Onboarding: confirmar com a Júlia onde ficam os contratos assinados (não estão no Drive operacional), pra skill /onboarding ler direto (2026-10-19)
 - Simone: Marina decide a V06 (17trfwhndy3, cita Veoza, preço e Mounjaro): versão curta sem nome (3:55–4:16 + 4:44–4:56) ou regravar (2026-10-16)
@@ -61,7 +64,6 @@
 - Farol: montar o dashboard no ClickUp (passo a passo da conversa de 2026-10-06); encaminhar à Jenifer o pedido do bloco fixo no relatório; cobrar relatório de setembro do Piltcher, Aragão (Logan) e Otorrinos na tarefa [RELATÓRIO]; criar as opções Jan/27 em diante no campo Mês até dez/26 (2026-10-06)
 - Piltcher: passar pro ClickUp os conteúdos aprovados na reunião de 02/10 (Francisco faz em outra conversa); ver a alteração do CNPJ na Hotmart do Dr. Luis Henrique (tarefa 86akm4vqc, vencida desde 30/09) (2026-10-05)
 - Piltcher: decisão da Vic e da Marina sobre Saúde Bucal, Consciência Negra e Pessoas com Deficiência até 2026-10-09 (tarefa 86akt98hj); pautas novas do Cartão até 2026-11-13 (86akt9hkj); Curiosidades do robô (17/11) depende do OK do Dr. Rodrigo; Outubro Rosa espera gravações, sem data (2026-10-05)
-- Programação: Otorrinos com 1 conteúdo por semana e nada depois de 18/10, tem estoque pra distribuir (2026-10-05)
 - Karinna gravar os Roteiros 7, 8 e 10 até 2026-10-20: a partir de 28/10 os vídeos dela dependem disso (2026-10-05)
 - Fazenda: decidir a troca do Reels do porquê com o Carrossel Saudade do verão na semana de 06/10, e se o Takes Feriadinho é pro feriado de 12/10 ou de 20/11 (2026-10-05)
 - Cadastrar no ClickUp os roteiros da Maysa (enviados no grupo) e o conteúdo do Aragão quando o Francisco mandar (2026-10-05)
@@ -92,13 +94,11 @@
 - Criar a pasta do Dr. Walter Pinto com /novo-projeto (2026-09-29)
 
 ## Quente agora
-- Black da Fazenda: BF07 e BF08 em revisão interna; antecipação no ar em 28/10
-- Black da Fazenda: carrinho em 11/11
-- Mariana Fontana: Opus pronto 27/10 e reunião de aprovação na quarta 28/10
-- Simone: Reels Dia do Médico sai 18/10 (Mateus edita, prazo 16/10; capa da Pâmela 17/10)
+- Editor novo (edições.ag) trabalhando no padrão do Manual Geral, com autoconferência no checklist v2 antes da revisão Marina + Francisco
+- Estúdio: primeira peça real pra validar o fluxo (bruto → transcrição → cortes → legendas → render)
+- Black da Fazenda: LP no ar (Grupo VIP 2), BF07 e BF08 em tráfego, BF09 v2 em revisão da Marina, "até 50% OFF" a alinhar
+- Black da Fazenda: carrinho em 11/11 (war room, 17trfwhp3ne) e teste de ponta a ponta antes (17trfwhp53e, 09/11)
 - Postagem automática: resultado do teste das 20h e autorização do Google
-- Farol de Clientes: conferir a 1ª execução do Worker (07/10 7h) e da rotina dos relatórios (07/10 9h)
 - Fechamento de setembro e Health Score de outubro
-- Piltcher: inauguração da casa do Cartão em 2026-10-08
 - Captura de reuniões: calibrar pelo "Pra você decidir" e pela conta nas primeiras execuções
 - Painel de produtividade da equipe de conteúdo

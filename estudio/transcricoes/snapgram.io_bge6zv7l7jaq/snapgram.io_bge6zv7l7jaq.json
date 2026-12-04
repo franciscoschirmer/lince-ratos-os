@@ -1,0 +1,862 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\snapgram.io_bge6zv7l7jaq.mp4",
+  "duracao": 22.802,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "medium",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 3.24,
+      "texto": "Em 2026, o método de auto-padrão não é aquele que atende mais,",
+      "prob_sem_fala": 0.022,
+      "logprob_medio": -0.302,
+      "palavras": [
+        {
+          "palavra": "Em",
+          "inicio": 0.0,
+          "fim": 0.24,
+          "probabilidade": 0.758
+        },
+        {
+          "palavra": "2026,",
+          "inicio": 0.24,
+          "fim": 0.86,
+          "probabilidade": 0.956
+        },
+        {
+          "palavra": "o",
+          "inicio": 0.94,
+          "fim": 1.04,
+          "probabilidade": 0.523
+        },
+        {
+          "palavra": "método",
+          "inicio": 1.04,
+          "fim": 1.3,
+          "probabilidade": 0.922
+        },
+        {
+          "palavra": "de",
+          "inicio": 1.3,
+          "fim": 1.4,
+          "probabilidade": 0.917
+        },
+        {
+          "palavra": "auto",
+          "inicio": 1.4,
+          "fim": 1.5,
+          "probabilidade": 0.474
+        },
+        {
+          "palavra": "-padrão",
+          "inicio": 1.5,
+          "fim": 1.82,
+          "probabilidade": 0.8
+        },
+        {
+          "palavra": "não",
+          "inicio": 1.82,
+          "fim": 2.04,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "é",
+          "inicio": 2.04,
+          "fim": 2.2,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "aquele",
+          "inicio": 2.2,
+          "fim": 2.5,
+          "probabilidade": 0.974
+        },
+        {
+          "palavra": "que",
+          "inicio": 2.5,
+          "fim": 2.74,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "atende",
+          "inicio": 2.74,
+          "fim": 2.94,
+          "probabilidade": 0.671
+        },
+        {
+          "palavra": "mais,",
+          "inicio": 2.94,
+          "fim": 3.24,
+          "probabilidade": 0.986
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 3.4,
+      "fim": 8.02,
+      "texto": "é aquele que constrói uma prática mais rentável e com maior valor percebido,",
+      "prob_sem_fala": 0.022,
+      "logprob_medio": -0.302,
+      "palavras": [
+        {
+          "palavra": "é",
+          "inicio": 3.4,
+          "fim": 3.54,
+          "probabilidade": 0.951
+        },
+        {
+          "palavra": "aquele",
+          "inicio": 3.54,
+          "fim": 3.8,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "que",
+          "inicio": 3.8,
+          "fim": 4.12,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "constrói",
+          "inicio": 4.12,
+          "fim": 4.62,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "uma",
+          "inicio": 4.62,
+          "fim": 4.98,
+          "probabilidade": 0.703
+        },
+        {
+          "palavra": "prática",
+          "inicio": 4.98,
+          "fim": 5.6,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "mais",
+          "inicio": 5.6,
+          "fim": 6.1,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "rentável",
+          "inicio": 6.1,
+          "fim": 6.66,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "e",
+          "inicio": 6.66,
+          "fim": 6.9,
+          "probabilidade": 0.968
+        },
+        {
+          "palavra": "com",
+          "inicio": 6.9,
+          "fim": 7.04,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "maior",
+          "inicio": 7.04,
+          "fim": 7.24,
+          "probabilidade": 0.963
+        },
+        {
+          "palavra": "valor",
+          "inicio": 7.24,
+          "fim": 7.52,
+          "probabilidade": 0.896
+        },
+        {
+          "palavra": "percebido,",
+          "inicio": 7.52,
+          "fim": 8.02,
+          "probabilidade": 0.992
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 8.44,
+      "fim": 12.18,
+      "texto": "com procedimentos de alta demanda e com poucos profissionais capacitados nessa área,",
+      "prob_sem_fala": 0.022,
+      "logprob_medio": -0.302,
+      "palavras": [
+        {
+          "palavra": "com",
+          "inicio": 8.44,
+          "fim": 8.54,
+          "probabilidade": 0.873
+        },
+        {
+          "palavra": "procedimentos",
+          "inicio": 8.54,
+          "fim": 9.2,
+          "probabilidade": 0.808
+        },
+        {
+          "palavra": "de",
+          "inicio": 9.2,
+          "fim": 9.48,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "alta",
+          "inicio": 9.48,
+          "fim": 9.66,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "demanda",
+          "inicio": 9.66,
+          "fim": 10.14,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "e",
+          "inicio": 10.14,
+          "fim": 10.3,
+          "probabilidade": 0.945
+        },
+        {
+          "palavra": "com",
+          "inicio": 10.3,
+          "fim": 10.52,
+          "probabilidade": 0.964
+        },
+        {
+          "palavra": "poucos",
+          "inicio": 10.52,
+          "fim": 10.78,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "profissionais",
+          "inicio": 10.78,
+          "fim": 11.2,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "capacitados",
+          "inicio": 11.2,
+          "fim": 11.8,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "nessa",
+          "inicio": 11.8,
+          "fim": 12.02,
+          "probabilidade": 0.615
+        },
+        {
+          "palavra": "área,",
+          "inicio": 12.02,
+          "fim": 12.18,
+          "probabilidade": 0.997
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 12.44,
+      "fim": 17.64,
+      "texto": "como aumentos penianos, botoxes penianos, implantes hormonais, sinicotômenos, vasectomia sem agulha sem estourir,",
+      "prob_sem_fala": 0.022,
+      "logprob_medio": -0.302,
+      "palavras": [
+        {
+          "palavra": "como",
+          "inicio": 12.44,
+          "fim": 12.54,
+          "probabilidade": 0.976
+        },
+        {
+          "palavra": "aumentos",
+          "inicio": 12.54,
+          "fim": 12.98,
+          "probabilidade": 0.572
+        },
+        {
+          "palavra": "penianos,",
+          "inicio": 12.98,
+          "fim": 13.42,
+          "probabilidade": 0.757
+        },
+        {
+          "palavra": "botoxes",
+          "inicio": 13.54,
+          "fim": 13.94,
+          "probabilidade": 0.548
+        },
+        {
+          "palavra": "penianos,",
+          "inicio": 13.94,
+          "fim": 14.54,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "implantes",
+          "inicio": 14.7,
+          "fim": 14.94,
+          "probabilidade": 0.898
+        },
+        {
+          "palavra": "hormonais,",
+          "inicio": 14.94,
+          "fim": 15.48,
+          "probabilidade": 0.882
+        },
+        {
+          "palavra": "sinicotômenos,",
+          "inicio": 15.58,
+          "fim": 16.1,
+          "probabilidade": 0.574
+        },
+        {
+          "palavra": "vasectomia",
+          "inicio": 16.16,
+          "fim": 16.7,
+          "probabilidade": 0.969
+        },
+        {
+          "palavra": "sem",
+          "inicio": 16.7,
+          "fim": 16.88,
+          "probabilidade": 0.24
+        },
+        {
+          "palavra": "agulha",
+          "inicio": 16.88,
+          "fim": 17.12,
+          "probabilidade": 0.676
+        },
+        {
+          "palavra": "sem",
+          "inicio": 17.12,
+          "fim": 17.22,
+          "probabilidade": 0.556
+        },
+        {
+          "palavra": "estourir,",
+          "inicio": 17.22,
+          "fim": 17.64,
+          "probabilidade": 0.404
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "inicio": 17.86,
+      "fim": 19.2,
+      "texto": "circuncisão com grampiador.",
+      "prob_sem_fala": 0.022,
+      "logprob_medio": -0.302,
+      "palavras": [
+        {
+          "palavra": "circuncisão",
+          "inicio": 17.86,
+          "fim": 18.52,
+          "probabilidade": 0.891
+        },
+        {
+          "palavra": "com",
+          "inicio": 18.52,
+          "fim": 18.72,
+          "probabilidade": 0.772
+        },
+        {
+          "palavra": "grampiador.",
+          "inicio": 18.72,
+          "fim": 19.2,
+          "probabilidade": 0.678
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "inicio": 19.38,
+      "fim": 22.56,
+      "texto": "Isto é saúde masculina de auto-padrão.",
+      "prob_sem_fala": 0.022,
+      "logprob_medio": -0.302,
+      "palavras": [
+        {
+          "palavra": "Isto",
+          "inicio": 19.38,
+          "fim": 19.9,
+          "probabilidade": 0.959
+        },
+        {
+          "palavra": "é",
+          "inicio": 19.9,
+          "fim": 20.28,
+          "probabilidade": 0.981
+        },
+        {
+          "palavra": "saúde",
+          "inicio": 20.28,
+          "fim": 20.68,
+          "probabilidade": 0.484
+        },
+        {
+          "palavra": "masculina",
+          "inicio": 20.68,
+          "fim": 21.46,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "de",
+          "inicio": 21.46,
+          "fim": 22.02,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "auto",
+          "inicio": 22.02,
+          "fim": 22.24,
+          "probabilidade": 0.928
+        },
+        {
+          "palavra": "-padrão.",
+          "inicio": 22.24,
+          "fim": 22.56,
+          "probabilidade": 0.976
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Em",
+      "inicio": 0.0,
+      "fim": 0.24,
+      "probabilidade": 0.758
+    },
+    {
+      "palavra": "2026,",
+      "inicio": 0.24,
+      "fim": 0.86,
+      "probabilidade": 0.956
+    },
+    {
+      "palavra": "o",
+      "inicio": 0.94,
+      "fim": 1.04,
+      "probabilidade": 0.523
+    },
+    {
+      "palavra": "método",
+      "inicio": 1.04,
+      "fim": 1.3,
+      "probabilidade": 0.922
+    },
+    {
+      "palavra": "de",
+      "inicio": 1.3,
+      "fim": 1.4,
+      "probabilidade": 0.917
+    },
+    {
+      "palavra": "auto",
+      "inicio": 1.4,
+      "fim": 1.5,
+      "probabilidade": 0.474
+    },
+    {
+      "palavra": "-padrão",
+      "inicio": 1.5,
+      "fim": 1.82,
+      "probabilidade": 0.8
+    },
+    {
+      "palavra": "não",
+      "inicio": 1.82,
+      "fim": 2.04,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "é",
+      "inicio": 2.04,
+      "fim": 2.2,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "aquele",
+      "inicio": 2.2,
+      "fim": 2.5,
+      "probabilidade": 0.974
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.5,
+      "fim": 2.74,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "atende",
+      "inicio": 2.74,
+      "fim": 2.94,
+      "probabilidade": 0.671
+    },
+    {
+      "palavra": "mais,",
+      "inicio": 2.94,
+      "fim": 3.24,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "é",
+      "inicio": 3.4,
+      "fim": 3.54,
+      "probabilidade": 0.951
+    },
+    {
+      "palavra": "aquele",
+      "inicio": 3.54,
+      "fim": 3.8,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "que",
+      "inicio": 3.8,
+      "fim": 4.12,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "constrói",
+      "inicio": 4.12,
+      "fim": 4.62,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "uma",
+      "inicio": 4.62,
+      "fim": 4.98,
+      "probabilidade": 0.703
+    },
+    {
+      "palavra": "prática",
+      "inicio": 4.98,
+      "fim": 5.6,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "mais",
+      "inicio": 5.6,
+      "fim": 6.1,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "rentável",
+      "inicio": 6.1,
+      "fim": 6.66,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "e",
+      "inicio": 6.66,
+      "fim": 6.9,
+      "probabilidade": 0.968
+    },
+    {
+      "palavra": "com",
+      "inicio": 6.9,
+      "fim": 7.04,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "maior",
+      "inicio": 7.04,
+      "fim": 7.24,
+      "probabilidade": 0.963
+    },
+    {
+      "palavra": "valor",
+      "inicio": 7.24,
+      "fim": 7.52,
+      "probabilidade": 0.896
+    },
+    {
+      "palavra": "percebido,",
+      "inicio": 7.52,
+      "fim": 8.02,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "com",
+      "inicio": 8.44,
+      "fim": 8.54,
+      "probabilidade": 0.873
+    },
+    {
+      "palavra": "procedimentos",
+      "inicio": 8.54,
+      "fim": 9.2,
+      "probabilidade": 0.808
+    },
+    {
+      "palavra": "de",
+      "inicio": 9.2,
+      "fim": 9.48,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "alta",
+      "inicio": 9.48,
+      "fim": 9.66,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "demanda",
+      "inicio": 9.66,
+      "fim": 10.14,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "e",
+      "inicio": 10.14,
+      "fim": 10.3,
+      "probabilidade": 0.945
+    },
+    {
+      "palavra": "com",
+      "inicio": 10.3,
+      "fim": 10.52,
+      "probabilidade": 0.964
+    },
+    {
+      "palavra": "poucos",
+      "inicio": 10.52,
+      "fim": 10.78,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "profissionais",
+      "inicio": 10.78,
+      "fim": 11.2,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "capacitados",
+      "inicio": 11.2,
+      "fim": 11.8,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "nessa",
+      "inicio": 11.8,
+      "fim": 12.02,
+      "probabilidade": 0.615
+    },
+    {
+      "palavra": "área,",
+      "inicio": 12.02,
+      "fim": 12.18,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "como",
+      "inicio": 12.44,
+      "fim": 12.54,
+      "probabilidade": 0.976
+    },
+    {
+      "palavra": "aumentos",
+      "inicio": 12.54,
+      "fim": 12.98,
+      "probabilidade": 0.572
+    },
+    {
+      "palavra": "penianos,",
+      "inicio": 12.98,
+      "fim": 13.42,
+      "probabilidade": 0.757
+    },
+    {
+      "palavra": "botoxes",
+      "inicio": 13.54,
+      "fim": 13.94,
+      "probabilidade": 0.548
+    },
+    {
+      "palavra": "penianos,",
+      "inicio": 13.94,
+      "fim": 14.54,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "implantes",
+      "inicio": 14.7,
+      "fim": 14.94,
+      "probabilidade": 0.898
+    },
+    {
+      "palavra": "hormonais,",
+      "inicio": 14.94,
+      "fim": 15.48,
+      "probabilidade": 0.882
+    },
+    {
+      "palavra": "sinicotômenos,",
+      "inicio": 15.58,
+      "fim": 16.1,
+      "probabilidade": 0.574
+    },
+    {
+      "palavra": "vasectomia",
+      "inicio": 16.16,
+      "fim": 16.7,
+      "probabilidade": 0.969
+    },
+    {
+      "palavra": "sem",
+      "inicio": 16.7,
+      "fim": 16.88,
+      "probabilidade": 0.24
+    },
+    {
+      "palavra": "agulha",
+      "inicio": 16.88,
+      "fim": 17.12,
+      "probabilidade": 0.676
+    },
+    {
+      "palavra": "sem",
+      "inicio": 17.12,
+      "fim": 17.22,
+      "probabilidade": 0.556
+    },
+    {
+      "palavra": "estourir,",
+      "inicio": 17.22,
+      "fim": 17.64,
+      "probabilidade": 0.404
+    },
+    {
+      "palavra": "circuncisão",
+      "inicio": 17.86,
+      "fim": 18.52,
+      "probabilidade": 0.891
+    },
+    {
+      "palavra": "com",
+      "inicio": 18.52,
+      "fim": 18.72,
+      "probabilidade": 0.772
+    },
+    {
+      "palavra": "grampiador.",
+      "inicio": 18.72,
+      "fim": 19.2,
+      "probabilidade": 0.678
+    },
+    {
+      "palavra": "Isto",
+      "inicio": 19.38,
+      "fim": 19.9,
+      "probabilidade": 0.959
+    },
+    {
+      "palavra": "é",
+      "inicio": 19.9,
+      "fim": 20.28,
+      "probabilidade": 0.981
+    },
+    {
+      "palavra": "saúde",
+      "inicio": 20.28,
+      "fim": 20.68,
+      "probabilidade": 0.484
+    },
+    {
+      "palavra": "masculina",
+      "inicio": 20.68,
+      "fim": 21.46,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "de",
+      "inicio": 21.46,
+      "fim": 22.02,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "auto",
+      "inicio": 22.02,
+      "fim": 22.24,
+      "probabilidade": 0.928
+    },
+    {
+      "palavra": "-padrão.",
+      "inicio": 22.24,
+      "fim": 22.56,
+      "probabilidade": 0.976
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.2,
+      "texto": "Em 2026, o método de auto -padrão não é"
+    },
+    {
+      "inicio": 2.2,
+      "fim": 4.12,
+      "texto": "aquele que atende mais, é aquele que"
+    },
+    {
+      "inicio": 4.12,
+      "fim": 7.04,
+      "texto": "constrói uma prática mais rentável e com"
+    },
+    {
+      "inicio": 7.04,
+      "fim": 9.2,
+      "texto": "maior valor percebido, com procedimentos"
+    },
+    {
+      "inicio": 9.2,
+      "fim": 11.2,
+      "texto": "de alta demanda e com poucos profissionais"
+    },
+    {
+      "inicio": 11.2,
+      "fim": 12.98,
+      "texto": "capacitados nessa área, como aumentos"
+    },
+    {
+      "inicio": 12.98,
+      "fim": 14.94,
+      "texto": "penianos, botoxes penianos, implantes"
+    },
+    {
+      "inicio": 14.94,
+      "fim": 16.88,
+      "texto": "hormonais, sinicotômenos, vasectomia sem"
+    },
+    {
+      "inicio": 16.88,
+      "fim": 18.72,
+      "texto": "agulha sem estourir, circuncisão com"
+    },
+    {
+      "inicio": 18.72,
+      "fim": 22.24,
+      "texto": "grampiador. Isto é saúde masculina de auto"
+    },
+    {
+      "inicio": 22.24,
+      "fim": 22.56,
+      "texto": "-padrão."
+    }
+  ]
+}

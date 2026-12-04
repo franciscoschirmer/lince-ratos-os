@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Montserrat", sans-serif; color: var(--ink, #fff); }
+    #midia-video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #midia-video-wrap { position: absolute; inset: 0; }
+    #midia-scrim { position: absolute; left: 0; right: 0; top: 940px; bottom: 0; background: linear-gradient(to bottom, rgba(15,20,32,0) 0px, rgba(15,20,32,0.94) 90px, rgba(15,20,32,0.94) 100%); }
+    #midia-legenda { position: absolute; left: 120px; right: 120px; top: 990px; font-size: 44px; font-weight: 600; letter-spacing: 0.01em; }
+    #midia-fecho { position: absolute; left: 120px; right: 160px; top: 1060px; font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -0.03em; }
+    #midia-fecho .acento { color: var(--acento, #ffd166); }
+  </style>
+  <div id="root" data-composition-id="midia" data-width="1080" data-height="1920">
+    <video id="midia-video" class="clip" data-start="0" data-duration="2.5" data-track-index="0" muted playsinline src="assets/midia-teste.mp4"></video>
+    <div id="midia-scrim" class="clip" data-start="0" data-duration="2.5" data-track-index="1" data-layout-ignore></div>
+    <div id="midia-legenda" class="clip" data-start="0.2" data-duration="2.3" data-track-index="2" data-var-text="legenda_midia">mídia de teste local</div>
+    <div id="midia-fecho" class="clip" data-start="0.4" data-duration="2.1" data-track-index="3">Remotion e <span class="acento">HyperFrames</span> prontos</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // entrada da cena (lado de dentro do blur swap; o ding toca na raiz em 2.533)
+    tl.fromTo("#midia-scrim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#midia-legenda", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 0.2);
+    tl.fromTo("#midia-fecho", { opacity: 0, y: 30, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.4);
+    // estado final fica parado até o fim (o último frame segura)
+    window.__timelines["midia"] = tl;
+  </script>
+</template>

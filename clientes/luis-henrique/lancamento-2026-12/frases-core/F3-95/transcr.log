@@ -1,0 +1,3 @@
+sem cuda: Library cublas64_12.dll is not found or cannot be loaded
+motor: large-v3 em cpu/int8
+38 palavras, 14.3s -> clientes/luis-henrique/lancamento-2026-12/frases-core/F3-95/transcricao-corte.json

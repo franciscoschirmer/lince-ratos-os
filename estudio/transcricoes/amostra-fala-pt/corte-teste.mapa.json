@@ -1,0 +1,30 @@
+{
+  "fonte": "originais\\amostra-fala-pt.mp4",
+  "saida": "renders\\amostra-fala-pt-cortada.mp4",
+  "fps": 30.0,
+  "cortes": [
+    {
+      "inicio": 14.4,
+      "fim": 14.9667,
+      "motivo": "pausa de 0.72 s entre \"coisa.\" e \"Desidratação.\" (escolhido da proposta do cortes.py propor)"
+    }
+  ],
+  "segmentos_mantidos": [
+    {
+      "orig_inicio": 0.0,
+      "orig_fim": 14.4,
+      "novo_inicio": 0.0,
+      "novo_fim": 14.4
+    },
+    {
+      "orig_inicio": 14.9667,
+      "orig_fim": 16.0,
+      "novo_inicio": 14.4,
+      "novo_fim": 15.4333
+    }
+  ],
+  "duracao_original": 16.0,
+  "duracao_nova": 15.433,
+  "duracao_esperada": 15.433,
+  "nota": "tempos em segundos; orig_* no vídeo original, novo_* no vídeo cortado. Use 'cortes.py mapear' pra converter."
+}

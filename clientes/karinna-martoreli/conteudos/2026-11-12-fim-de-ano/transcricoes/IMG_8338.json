@@ -1,0 +1,1065 @@
+{
+ "duracao": 60.35,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 0.94,
+   "txt": "Me"
+  },
+  {
+   "i": 1,
+   "ini": 0.94,
+   "fim": 1.32,
+   "txt": "responde"
+  },
+  {
+   "i": 2,
+   "ini": 1.32,
+   "fim": 1.42,
+   "txt": "uma"
+  },
+  {
+   "i": 3,
+   "ini": 1.42,
+   "fim": 1.82,
+   "txt": "coisa,"
+  },
+  {
+   "i": 4,
+   "ini": 2.38,
+   "fim": 2.7,
+   "txt": "você"
+  },
+  {
+   "i": 5,
+   "ini": 2.7,
+   "fim": 2.96,
+   "txt": "vai"
+  },
+  {
+   "i": 6,
+   "ini": 2.96,
+   "fim": 3.36,
+   "txt": "terminar"
+  },
+  {
+   "i": 7,
+   "ini": 3.36,
+   "fim": 3.62,
+   "txt": "mais"
+  },
+  {
+   "i": 8,
+   "ini": 3.62,
+   "fim": 3.82,
+   "txt": "um"
+  },
+  {
+   "i": 9,
+   "ini": 3.82,
+   "fim": 3.98,
+   "txt": "ano"
+  },
+  {
+   "i": 10,
+   "ini": 3.98,
+   "fim": 4.12,
+   "txt": "sem"
+  },
+  {
+   "i": 11,
+   "ini": 4.12,
+   "fim": 4.32,
+   "txt": "passar"
+  },
+  {
+   "i": 12,
+   "ini": 4.32,
+   "fim": 4.52,
+   "txt": "no"
+  },
+  {
+   "i": 13,
+   "ini": 4.52,
+   "fim": 5.08,
+   "txt": "dentista?"
+  },
+  {
+   "i": 14,
+   "ini": 5.48,
+   "fim": 5.88,
+   "txt": "Porque"
+  },
+  {
+   "i": 15,
+   "ini": 5.88,
+   "fim": 6.06,
+   "txt": "eu"
+  },
+  {
+   "i": 16,
+   "ini": 6.06,
+   "fim": 6.26,
+   "txt": "sei"
+  },
+  {
+   "i": 17,
+   "ini": 6.26,
+   "fim": 6.46,
+   "txt": "como"
+  },
+  {
+   "i": 18,
+   "ini": 6.46,
+   "fim": 6.86,
+   "txt": "funciona."
+  },
+  {
+   "i": 19,
+   "ini": 7.36,
+   "fim": 7.5,
+   "txt": "Você"
+  },
+  {
+   "i": 20,
+   "ini": 7.5,
+   "fim": 7.8,
+   "txt": "começa"
+  },
+  {
+   "i": 21,
+   "ini": 7.8,
+   "fim": 8.08,
+   "txt": "o"
+  },
+  {
+   "i": 22,
+   "ini": 8.08,
+   "fim": 8.18,
+   "txt": "ano"
+  },
+  {
+   "i": 23,
+   "ini": 8.18,
+   "fim": 8.38,
+   "txt": "dizendo"
+  },
+  {
+   "i": 24,
+   "ini": 8.38,
+   "fim": 8.66,
+   "txt": "que"
+  },
+  {
+   "i": 25,
+   "ini": 8.66,
+   "fim": 8.8,
+   "txt": "vai"
+  },
+  {
+   "i": 26,
+   "ini": 8.8,
+   "fim": 9.16,
+   "txt": "marcar,"
+  },
+  {
+   "i": 27,
+   "ini": 9.52,
+   "fim": 9.62,
+   "txt": "aí"
+  },
+  {
+   "i": 28,
+   "ini": 9.62,
+   "fim": 9.7,
+   "txt": "vem"
+  },
+  {
+   "i": 29,
+   "ini": 9.7,
+   "fim": 10.2,
+   "txt": "trabalho,"
+  },
+  {
+   "i": 30,
+   "ini": 10.94,
+   "fim": 11.7,
+   "txt": "viagem,"
+  },
+  {
+   "i": 31,
+   "ini": 12.02,
+   "fim": 12.54,
+   "txt": "reunião,"
+  },
+  {
+   "i": 32,
+   "ini": 12.98,
+   "fim": 13.46,
+   "txt": "compromisso"
+  },
+  {
+   "i": 33,
+   "ini": 13.46,
+   "fim": 13.62,
+   "txt": "com"
+  },
+  {
+   "i": 34,
+   "ini": 13.62,
+   "fim": 13.78,
+   "txt": "os"
+  },
+  {
+   "i": 35,
+   "ini": 13.78,
+   "fim": 14.22,
+   "txt": "filhos,"
+  },
+  {
+   "i": 36,
+   "ini": 14.4,
+   "fim": 14.46,
+   "txt": "a"
+  },
+  {
+   "i": 37,
+   "ini": 14.46,
+   "fim": 14.74,
+   "txt": "escola"
+  },
+  {
+   "i": 38,
+   "ini": 14.74,
+   "fim": 15.14,
+   "txt": "deles"
+  },
+  {
+   "i": 39,
+   "ini": 15.14,
+   "fim": 15.6,
+   "txt": "e"
+  },
+  {
+   "i": 40,
+   "ini": 15.6,
+   "fim": 15.76,
+   "txt": "quando"
+  },
+  {
+   "i": 41,
+   "ini": 15.76,
+   "fim": 16.36,
+   "txt": "percebe,"
+  },
+  {
+   "i": 42,
+   "ini": 16.98,
+   "fim": 17.24,
+   "txt": "já"
+  },
+  {
+   "i": 43,
+   "ini": 17.24,
+   "fim": 17.64,
+   "txt": "chegou"
+  },
+  {
+   "i": 44,
+   "ini": 17.64,
+   "fim": 18.36,
+   "txt": "no"
+  },
+  {
+   "i": 45,
+   "ini": 18.36,
+   "fim": 18.82,
+   "txt": "dezembro."
+  },
+  {
+   "i": 46,
+   "ini": 19.42,
+   "fim": 19.8,
+   "txt": "E"
+  },
+  {
+   "i": 47,
+   "ini": 19.8,
+   "fim": 20.26,
+   "txt": "como"
+  },
+  {
+   "i": 48,
+   "ini": 20.26,
+   "fim": 20.44,
+   "txt": "não"
+  },
+  {
+   "i": 49,
+   "ini": 20.44,
+   "fim": 20.66,
+   "txt": "está"
+  },
+  {
+   "i": 50,
+   "ini": 20.66,
+   "fim": 20.92,
+   "txt": "sentido"
+  },
+  {
+   "i": 51,
+   "ini": 20.92,
+   "fim": 21.16,
+   "txt": "nada"
+  },
+  {
+   "i": 52,
+   "ini": 21.16,
+   "fim": 21.4,
+   "txt": "vai"
+  },
+  {
+   "i": 53,
+   "ini": 21.4,
+   "fim": 21.92,
+   "txt": "deixando,"
+  },
+  {
+   "i": 54,
+   "ini": 22.02,
+   "fim": 22.14,
+   "txt": "mas"
+  },
+  {
+   "i": 55,
+   "ini": 22.14,
+   "fim": 22.3,
+   "txt": "uma"
+  },
+  {
+   "i": 56,
+   "ini": 22.3,
+   "fim": 22.58,
+   "txt": "consulta"
+  },
+  {
+   "i": 57,
+   "ini": 22.58,
+   "fim": 22.7,
+   "txt": "do"
+  },
+  {
+   "i": 58,
+   "ini": 22.7,
+   "fim": 23.1,
+   "txt": "otológico"
+  },
+  {
+   "i": 59,
+   "ini": 23.1,
+   "fim": 23.24,
+   "txt": "ela"
+  },
+  {
+   "i": 60,
+   "ini": 23.24,
+   "fim": 23.36,
+   "txt": "não"
+  },
+  {
+   "i": 61,
+   "ini": 23.36,
+   "fim": 23.74,
+   "txt": "serve"
+  },
+  {
+   "i": 62,
+   "ini": 23.74,
+   "fim": 23.98,
+   "txt": "só"
+  },
+  {
+   "i": 63,
+   "ini": 23.98,
+   "fim": 24.08,
+   "txt": "para"
+  },
+  {
+   "i": 64,
+   "ini": 24.08,
+   "fim": 24.3,
+   "txt": "resolver"
+  },
+  {
+   "i": 65,
+   "ini": 24.3,
+   "fim": 24.44,
+   "txt": "um"
+  },
+  {
+   "i": 66,
+   "ini": 24.44,
+   "fim": 24.72,
+   "txt": "problema"
+  },
+  {
+   "i": 67,
+   "ini": 24.72,
+   "fim": 24.92,
+   "txt": "quando"
+  },
+  {
+   "i": 68,
+   "ini": 24.92,
+   "fim": 25.04,
+   "txt": "ele"
+  },
+  {
+   "i": 69,
+   "ini": 25.04,
+   "fim": 25.36,
+   "txt": "aparece."
+  },
+  {
+   "i": 70,
+   "ini": 25.36,
+   "fim": 26.2,
+   "txt": "É"
+  },
+  {
+   "i": 71,
+   "ini": 26.2,
+   "fim": 26.28,
+   "txt": "um"
+  },
+  {
+   "i": 72,
+   "ini": 26.28,
+   "fim": 26.58,
+   "txt": "momento"
+  },
+  {
+   "i": 73,
+   "ini": 26.58,
+   "fim": 26.8,
+   "txt": "de"
+  },
+  {
+   "i": 74,
+   "ini": 26.8,
+   "fim": 27.16,
+   "txt": "avaliar"
+  },
+  {
+   "i": 75,
+   "ini": 27.16,
+   "fim": 27.3,
+   "txt": "os"
+  },
+  {
+   "i": 76,
+   "ini": 27.3,
+   "fim": 27.36,
+   "txt": "seus"
+  },
+  {
+   "i": 77,
+   "ini": 27.36,
+   "fim": 27.92,
+   "txt": "dentes,"
+  },
+  {
+   "i": 78,
+   "ini": 28.02,
+   "fim": 28.04,
+   "txt": "a"
+  },
+  {
+   "i": 79,
+   "ini": 28.04,
+   "fim": 28.16,
+   "txt": "sua"
+  },
+  {
+   "i": 80,
+   "ini": 28.16,
+   "fim": 28.76,
+   "txt": "gengiva,"
+  },
+  {
+   "i": 81,
+   "ini": 29.22,
+   "fim": 29.48,
+   "txt": "entender"
+  },
+  {
+   "i": 82,
+   "ini": 29.48,
+   "fim": 29.92,
+   "txt": "como"
+  },
+  {
+   "i": 83,
+   "ini": 29.92,
+   "fim": 30.18,
+   "txt": "está"
+  },
+  {
+   "i": 84,
+   "ini": 30.18,
+   "fim": 30.32,
+   "txt": "a"
+  },
+  {
+   "i": 85,
+   "ini": 30.32,
+   "fim": 30.34,
+   "txt": "sua"
+  },
+  {
+   "i": 86,
+   "ini": 30.34,
+   "fim": 30.66,
+   "txt": "saúde"
+  },
+  {
+   "i": 87,
+   "ini": 30.66,
+   "fim": 31.06,
+   "txt": "bucal"
+  },
+  {
+   "i": 88,
+   "ini": 31.06,
+   "fim": 31.54,
+   "txt": "e"
+  },
+  {
+   "i": 89,
+   "ini": 31.54,
+   "fim": 31.62,
+   "txt": "ver"
+  },
+  {
+   "i": 90,
+   "ini": 31.62,
+   "fim": 31.74,
+   "txt": "se"
+  },
+  {
+   "i": 91,
+   "ini": 31.74,
+   "fim": 32.04,
+   "txt": "existe"
+  },
+  {
+   "i": 92,
+   "ini": 32.04,
+   "fim": 32.26,
+   "txt": "alguma"
+  },
+  {
+   "i": 93,
+   "ini": 32.26,
+   "fim": 32.66,
+   "txt": "coisa"
+  },
+  {
+   "i": 94,
+   "ini": 32.66,
+   "fim": 32.82,
+   "txt": "que"
+  },
+  {
+   "i": 95,
+   "ini": 32.82,
+   "fim": 33.1,
+   "txt": "precisa"
+  },
+  {
+   "i": 96,
+   "ini": 33.1,
+   "fim": 33.26,
+   "txt": "de"
+  },
+  {
+   "i": 97,
+   "ini": 33.26,
+   "fim": 33.68,
+   "txt": "atenção."
+  },
+  {
+   "i": 98,
+   "ini": 34.34,
+   "fim": 34.7,
+   "txt": "Às"
+  },
+  {
+   "i": 99,
+   "ini": 34.7,
+   "fim": 34.94,
+   "txt": "vezes,"
+  },
+  {
+   "i": 100,
+   "ini": 35.06,
+   "fim": 35.14,
+   "txt": "o"
+  },
+  {
+   "i": 101,
+   "ini": 35.14,
+   "fim": 35.18,
+   "txt": "que"
+  },
+  {
+   "i": 102,
+   "ini": 35.18,
+   "fim": 35.38,
+   "txt": "você"
+  },
+  {
+   "i": 103,
+   "ini": 35.38,
+   "fim": 35.72,
+   "txt": "precisa"
+  },
+  {
+   "i": 104,
+   "ini": 35.72,
+   "fim": 35.92,
+   "txt": "é"
+  },
+  {
+   "i": 105,
+   "ini": 35.92,
+   "fim": 35.94,
+   "txt": "uma"
+  },
+  {
+   "i": 106,
+   "ini": 35.94,
+   "fim": 36.24,
+   "txt": "simples"
+  },
+  {
+   "i": 107,
+   "ini": 36.24,
+   "fim": 36.8,
+   "txt": "limpeza"
+  },
+  {
+   "i": 108,
+   "ini": 36.8,
+   "fim": 36.92,
+   "txt": "e"
+  },
+  {
+   "i": 109,
+   "ini": 36.92,
+   "fim": 36.98,
+   "txt": "uma"
+  },
+  {
+   "i": 110,
+   "ini": 36.98,
+   "fim": 37.54,
+   "txt": "orientação,"
+  },
+  {
+   "i": 111,
+   "ini": 38.02,
+   "fim": 38.28,
+   "txt": "outras"
+  },
+  {
+   "i": 112,
+   "ini": 38.28,
+   "fim": 38.68,
+   "txt": "vezes"
+  },
+  {
+   "i": 113,
+   "ini": 38.68,
+   "fim": 39.32,
+   "txt": "investigar"
+  },
+  {
+   "i": 114,
+   "ini": 39.32,
+   "fim": 39.78,
+   "txt": "melhora"
+  },
+  {
+   "i": 115,
+   "ini": 39.78,
+   "fim": 40.04,
+   "txt": "alguma"
+  },
+  {
+   "i": 116,
+   "ini": 40.04,
+   "fim": 40.6,
+   "txt": "alteração."
+  },
+  {
+   "i": 117,
+   "ini": 41.42,
+   "fim": 41.56,
+   "txt": "O"
+  },
+  {
+   "i": 118,
+   "ini": 41.56,
+   "fim": 42.02,
+   "txt": "importante"
+  },
+  {
+   "i": 119,
+   "ini": 42.02,
+   "fim": 42.52,
+   "txt": "é"
+  },
+  {
+   "i": 120,
+   "ini": 42.52,
+   "fim": 42.76,
+   "txt": "não"
+  },
+  {
+   "i": 121,
+   "ini": 42.76,
+   "fim": 43.28,
+   "txt": "continuar"
+  },
+  {
+   "i": 122,
+   "ini": 43.28,
+   "fim": 43.78,
+   "txt": "adiando"
+  },
+  {
+   "i": 123,
+   "ini": 43.78,
+   "fim": 44.02,
+   "txt": "sem"
+  },
+  {
+   "i": 124,
+   "ini": 44.02,
+   "fim": 44.4,
+   "txt": "saber."
+  },
+  {
+   "i": 125,
+   "ini": 45.32,
+   "fim": 45.62,
+   "txt": "Se"
+  },
+  {
+   "i": 126,
+   "ini": 45.62,
+   "fim": 46.02,
+   "txt": "você"
+  },
+  {
+   "i": 127,
+   "ini": 46.02,
+   "fim": 46.48,
+   "txt": "passou"
+  },
+  {
+   "i": 128,
+   "ini": 46.48,
+   "fim": 46.6,
+   "txt": "o"
+  },
+  {
+   "i": 129,
+   "ini": 46.6,
+   "fim": 47.22,
+   "txt": "2026"
+  },
+  {
+   "i": 130,
+   "ini": 47.22,
+   "fim": 47.92,
+   "txt": "inteiro"
+  },
+  {
+   "i": 131,
+   "ini": 47.92,
+   "fim": 48.28,
+   "txt": "dizendo"
+  },
+  {
+   "i": 132,
+   "ini": 48.28,
+   "fim": 48.46,
+   "txt": "que"
+  },
+  {
+   "i": 133,
+   "ini": 48.46,
+   "fim": 48.96,
+   "txt": "precisava"
+  },
+  {
+   "i": 134,
+   "ini": 48.96,
+   "fim": 49.3,
+   "txt": "marcar"
+  },
+  {
+   "i": 135,
+   "ini": 49.3,
+   "fim": 49.38,
+   "txt": "a"
+  },
+  {
+   "i": 136,
+   "ini": 49.38,
+   "fim": 49.78,
+   "txt": "dentista,"
+  },
+  {
+   "i": 137,
+   "ini": 50.08,
+   "fim": 50.34,
+   "txt": "aproveita"
+  },
+  {
+   "i": 138,
+   "ini": 50.34,
+   "fim": 50.46,
+   "txt": "que"
+  },
+  {
+   "i": 139,
+   "ini": 50.46,
+   "fim": 50.62,
+   "txt": "ainda"
+  },
+  {
+   "i": 140,
+   "ini": 50.62,
+   "fim": 50.76,
+   "txt": "dá"
+  },
+  {
+   "i": 141,
+   "ini": 50.76,
+   "fim": 51.12,
+   "txt": "tempo."
+  },
+  {
+   "i": 142,
+   "ini": 51.12,
+   "fim": 52.16,
+   "txt": "A"
+  },
+  {
+   "i": 143,
+   "ini": 52.16,
+   "fim": 52.3,
+   "txt": "minha"
+  },
+  {
+   "i": 144,
+   "ini": 52.3,
+   "fim": 52.7,
+   "txt": "equipe"
+  },
+  {
+   "i": 145,
+   "ini": 52.7,
+   "fim": 52.86,
+   "txt": "está"
+  },
+  {
+   "i": 146,
+   "ini": 52.86,
+   "fim": 53.48,
+   "txt": "organizando"
+  },
+  {
+   "i": 147,
+   "ini": 53.48,
+   "fim": 53.6,
+   "txt": "os"
+  },
+  {
+   "i": 148,
+   "ini": 53.6,
+   "fim": 54.1,
+   "txt": "atendimentos"
+  },
+  {
+   "i": 149,
+   "ini": 54.1,
+   "fim": 54.34,
+   "txt": "de"
+  },
+  {
+   "i": 150,
+   "ini": 54.34,
+   "fim": 54.48,
+   "txt": "fim"
+  },
+  {
+   "i": 151,
+   "ini": 54.48,
+   "fim": 54.64,
+   "txt": "de"
+  },
+  {
+   "i": 152,
+   "ini": 54.64,
+   "fim": 55.08,
+   "txt": "ano,"
+  },
+  {
+   "i": 153,
+   "ini": 55.4,
+   "fim": 55.82,
+   "txt": "entre"
+  },
+  {
+   "i": 154,
+   "ini": 55.82,
+   "fim": 56.0,
+   "txt": "em"
+  },
+  {
+   "i": 155,
+   "ini": 56.0,
+   "fim": 56.54,
+   "txt": "contato"
+  },
+  {
+   "i": 156,
+   "ini": 56.54,
+   "fim": 57.16,
+   "txt": "e"
+  },
+  {
+   "i": 157,
+   "ini": 57.16,
+   "fim": 57.58,
+   "txt": "agende"
+  },
+  {
+   "i": 158,
+   "ini": 57.58,
+   "fim": 57.72,
+   "txt": "a"
+  },
+  {
+   "i": 159,
+   "ini": 57.72,
+   "fim": 57.8,
+   "txt": "sua"
+  },
+  {
+   "i": 160,
+   "ini": 57.8,
+   "fim": 58.34,
+   "txt": "avaliação."
+  },
+  {
+   "i": 161,
+   "ini": 58.98,
+   "fim": 59.16,
+   "txt": "Tô"
+  },
+  {
+   "i": 162,
+   "ini": 59.16,
+   "fim": 59.68,
+   "txt": "desferando."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.08,
+   "txt": "Me responde uma coisa, você vai terminar mais um ano sem passar no dentista?"
+  },
+  {
+   "ini": 5.48,
+   "fim": 6.86,
+   "txt": "Porque eu sei como funciona."
+  },
+  {
+   "ini": 7.36,
+   "fim": 13.46,
+   "txt": "Você começa o ano dizendo que vai marcar, aí vem trabalho, viagem, reunião, compromisso"
+  },
+  {
+   "ini": 13.46,
+   "fim": 18.82,
+   "txt": "com os filhos, a escola deles e quando percebe, já chegou no dezembro."
+  },
+  {
+   "ini": 19.42,
+   "fim": 23.74,
+   "txt": "E como não está sentido nada vai deixando, mas uma consulta do otológico ela não serve"
+  },
+  {
+   "ini": 23.74,
+   "fim": 25.36,
+   "txt": "só para resolver um problema quando ele aparece."
+  },
+  {
+   "ini": 25.36,
+   "fim": 30.66,
+   "txt": "É um momento de avaliar os seus dentes, a sua gengiva, entender como está a sua saúde"
+  },
+  {
+   "ini": 30.66,
+   "fim": 33.68,
+   "txt": "bucal e ver se existe alguma coisa que precisa de atenção."
+  },
+  {
+   "ini": 34.34,
+   "fim": 39.32,
+   "txt": "Às vezes, o que você precisa é uma simples limpeza e uma orientação, outras vezes investigar"
+  },
+  {
+   "ini": 39.32,
+   "fim": 40.6,
+   "txt": "melhora alguma alteração."
+  },
+  {
+   "ini": 41.42,
+   "fim": 44.4,
+   "txt": "O importante é não continuar adiando sem saber."
+  },
+  {
+   "ini": 45.32,
+   "fim": 50.46,
+   "txt": "Se você passou o 2026 inteiro dizendo que precisava marcar a dentista, aproveita que"
+  },
+  {
+   "ini": 50.46,
+   "fim": 51.12,
+   "txt": "ainda dá tempo."
+  },
+  {
+   "ini": 51.12,
+   "fim": 55.08,
+   "txt": "A minha equipe está organizando os atendimentos de fim de ano,"
+  },
+  {
+   "ini": 55.4,
+   "fim": 58.34,
+   "txt": "entre em contato e agende a sua avaliação."
+  },
+  {
+   "ini": 58.98,
+   "fim": 59.68,
+   "txt": "Tô desferando."
+  }
+ ]
+}

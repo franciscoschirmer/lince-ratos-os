@@ -1,0 +1,368 @@
+{
+  "nome": "F5 · protocolo estruturado",
+  "versao": 1,
+  "saida": "F5-protocolo-estruturado-v1.mp4",
+  "brutos": "C:/Users/ASUSB/Videos/lince-brutos/luis-henrique-core",
+  "fontes": "C:/Users/ASUSB/OneDrive/Área de Trabalho/CLAUDE CODE/ratos-os/.claude/skills/edicao-completa/fontes",
+  "planos": [
+    {
+      "arquivo": "A001_08281818_C701.mov",
+      "src": 0.4,
+      "ini": 0.0,
+      "fim": 1.5,
+      "grade": "pb",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281913_C716.mov",
+      "src": 10.2,
+      "ini": 1.5,
+      "fim": 4.05,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "preto": true,
+      "ini": 4.05,
+      "fim": 4.55
+    },
+    {
+      "arquivo": "A001_08281929_C729.mov",
+      "src": 9.5,
+      "ini": 4.55,
+      "fim": 7.0,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "arquivo": "A001_08281908_C707.mov",
+      "src": 4.5,
+      "ini": 7.0,
+      "fim": 10.4,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ],
+      "recorte": "auto"
+    },
+    {
+      "arquivo": "A001_08281934_C734.mov",
+      "src": 48.3,
+      "ini": 10.4,
+      "fim": 12.7,
+      "grade": "cor",
+      "zoom": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "falas": [
+    {
+      "arquivo": "voz/e02.wav",
+      "ini": 1.6,
+      "db": 0
+    },
+    {
+      "arquivo": "voz/e03.wav",
+      "ini": 4.65,
+      "db": 0
+    }
+  ],
+  "legendas": [
+    {
+      "ini": 1.6,
+      "fim": 1.8,
+      "txt": "O que você"
+    },
+    {
+      "ini": 1.82,
+      "fim": 2.24,
+      "txt": "tem que ter"
+    },
+    {
+      "ini": 2.26,
+      "fim": 2.9,
+      "txt": "é {expertise}"
+    },
+    {
+      "ini": 2.92,
+      "fim": 3.6,
+      "txt": "pra isso"
+    },
+    {
+      "ini": 4.65,
+      "fim": 5.37,
+      "txt": "E o que"
+    },
+    {
+      "ini": 5.39,
+      "fim": 5.91,
+      "txt": "a gente faz"
+    },
+    {
+      "ini": 5.93,
+      "fim": 6.61,
+      "txt": "é um"
+    },
+    {
+      "ini": 6.63,
+      "fim": 7.61,
+      "txt": "{protocolo} estruturado"
+    },
+    {
+      "ini": 7.63,
+      "fim": 9.21,
+      "txt": "pra trazer você"
+    },
+    {
+      "ini": 9.23,
+      "fim": 10.19,
+      "txt": "a virar {expert}"
+    },
+    {
+      "ini": 10.21,
+      "fim": 11.07,
+      "txt": "nesses procedimentos"
+    },
+    {
+      "ini": 11.09,
+      "fim": 12.17,
+      "txt": "na {saúde} sexual"
+    },
+    {
+      "ini": 12.19,
+      "fim": 12.55,
+      "txt": "masculina"
+    }
+  ],
+  "textos": {
+    "total": 15.2,
+    "lockups": [
+      {
+        "ini": 1.65,
+        "fim": 4.05,
+        "x": 80,
+        "y": 640,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "o que você",
+                1.68
+              ],
+              [
+                "tem que ter",
+                1.82
+              ],
+              [
+                "é",
+                2.26
+              ]
+            ]
+          },
+          {
+            "tipo": "serif",
+            "texto": "expertise",
+            "t": 2.48,
+            "tamanho": 200,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "pra isso",
+                2.92
+              ]
+            ],
+            "alinhar": "direita",
+            "css": "width:620px;margin-top:4px"
+          }
+        ]
+      },
+      {
+        "ini": 4.6,
+        "fim": 7.8,
+        "x": 80,
+        "y": 640,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "e o que",
+                4.66
+              ],
+              [
+                "a gente faz",
+                5.39
+              ],
+              [
+                "é um",
+                5.93
+              ]
+            ]
+          },
+          {
+            "tipo": "bold",
+            "texto": "protocolo",
+            "t": 6.63,
+            "tamanho": 150,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "bold",
+            "texto": "estruturado",
+            "t": 7.13,
+            "tamanho": 140,
+            "cor": "#FFFFFF",
+            "css": "margin-top:-8px"
+          }
+        ]
+      },
+      {
+        "ini": 7.8,
+        "fim": 10.4,
+        "x": 80,
+        "y": 880,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "pra trazer",
+                7.83
+              ],
+              [
+                "você a virar",
+                8.53
+              ]
+            ]
+          },
+          {
+            "tipo": "serif",
+            "texto": "expert",
+            "t": 9.77,
+            "tamanho": 230,
+            "cor": "#C9A96E"
+          }
+        ]
+      },
+      {
+        "ini": 10.4,
+        "fim": 12.65,
+        "x": 80,
+        "y": 700,
+        "largura": 940,
+        "linhas": [
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "nesses procedimentos",
+                10.42
+              ],
+              [
+                "na",
+                11.09
+              ]
+            ]
+          },
+          {
+            "tipo": "serif",
+            "texto": "saúde sexual",
+            "t": 11.51,
+            "tamanho": 150,
+            "cor": "#FFFFFF"
+          },
+          {
+            "tipo": "pequeno",
+            "palavras": [
+              [
+                "masculina",
+                12.19
+              ]
+            ],
+            "alinhar": "direita",
+            "css": "width:700px;margin-top:4px"
+          }
+        ]
+      }
+    ],
+    "atras": [
+      {
+        "ini": 7.0,
+        "fim": 10.4,
+        "texto": "EXPERT",
+        "tamanho": 190,
+        "cor": "#DDB15B",
+        "y": 250,
+        "atraso": 2.77
+      }
+    ],
+    "cartela": {
+      "ini": 12.7,
+      "fim": 15.2
+    }
+  },
+  "cartela": {
+    "ini": 12.7,
+    "fim": 15.2
+  },
+  "ambiente": [
+    {
+      "arquivo": "A001_08281818_C701.mov",
+      "stream": 1,
+      "src": 0.4,
+      "ini": 0.0,
+      "fim": 1.5,
+      "db": -22
+    }
+  ],
+  "trilha": {
+    "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/trilha/lote2/mixkit-64.mp3",
+    "bater_em": 1.5,
+    "db": -9,
+    "duck_db": -9,
+    "silencio": [
+      [
+        4.05,
+        4.55
+      ]
+    ],
+    "fade_out": 1.2
+  },
+  "sfx": [
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-784-impact-reverse-riser.wav",
+      "fim_em": 1.5,
+      "db": -12
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-1143-impact-whoosh-deep.mp3",
+      "bater_em": 1.5,
+      "db": -6
+    },
+    {
+      "arquivo": "C:/Users/ASUSB/Documents/Estudio-Motion/assets/potencia-medica/sfx/mixkit-2908-impact-trailer-epic.wav",
+      "t": 4.55,
+      "db": -9,
+      "dur": 1.8
+    }
+  ]
+}

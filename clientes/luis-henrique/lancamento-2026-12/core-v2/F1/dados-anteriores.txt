@@ -1,0 +1,17 @@
+# pmf1 · duração antiga 12.0 s
+
+## fala p05.wav (antiga t=1.600, dur=3.200) → F1\voz\p05.wav
+   E@0.10 não@0.50 é@0.68 apenas@0.86 o@1.26 procedimento,@1.38 é@2.06 criar@2.14 um@2.38 ecossistema.@2.50
+
+## fala p07.wav (antiga t=5.700, dur=3.300) → F1\voz\p07.wav
+   Então,@0.10 são@0.26 procedimentos@0.46 que@0.96 vão@1.12 transformar@1.56 o@2.30 seu@2.68 consultório.@2.82
+
+## shots antigos (referência dos arquivos)
+   A001_08281806_C694.mp4  in=1.0  t=0.0  dur=1.5  grade=pb
+   A001_08281929_C729.mp4  in=0.0  t=1.5  dur=2.11  grade=cor
+   A001_08281929_C729.mp4  in=2.2  t=3.61  dur=0.49  grade=cor
+   A001_08281929_C729.mp4  in=3.6  t=5.35  dur=2.65  grade=cor
+   A001_08281929_C729.mp4  in=9.6  t=8.0  dur=1.5  grade=cor
+
+## textos antigos
+    {'tipo': 'cartao', 'texto': 'ECOSSISTEMA', 't': 4.1, 'dur': 0.72}

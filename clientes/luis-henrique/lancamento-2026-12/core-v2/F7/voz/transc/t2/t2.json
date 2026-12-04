@@ -1,0 +1,303 @@
+{
+  "fonte": "F7\\voz\\t2.wav",
+  "duracao": 9.2,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.75,
+      "fim": 3.27,
+      "texto": "vasectomia sem agulha, você faz no consultório",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.136,
+      "palavras": [
+        {
+          "palavra": "vasectomia",
+          "inicio": 0.75,
+          "fim": 1.19,
+          "probabilidade": 0.847
+        },
+        {
+          "palavra": "sem",
+          "inicio": 1.19,
+          "fim": 1.39,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "agulha,",
+          "inicio": 1.39,
+          "fim": 1.93,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "você",
+          "inicio": 1.95,
+          "fim": 2.33,
+          "probabilidade": 0.966
+        },
+        {
+          "palavra": "faz",
+          "inicio": 2.33,
+          "fim": 2.55,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "no",
+          "inicio": 2.55,
+          "fim": 2.67,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "consultório",
+          "inicio": 2.67,
+          "fim": 3.27,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 3.27,
+      "fim": 3.91,
+      "texto": "em 15 minutos",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.136,
+      "palavras": [
+        {
+          "palavra": "em",
+          "inicio": 3.27,
+          "fim": 3.35,
+          "probabilidade": 0.738
+        },
+        {
+          "palavra": "15",
+          "inicio": 3.35,
+          "fim": 3.57,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "minutos",
+          "inicio": 3.57,
+          "fim": 3.91,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 5.51,
+      "fim": 7.33,
+      "texto": "circuncisão grampeador, 5 a 10 minutos",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.136,
+      "palavras": [
+        {
+          "palavra": "circuncisão",
+          "inicio": 5.51,
+          "fim": 5.95,
+          "probabilidade": 0.773
+        },
+        {
+          "palavra": "grampeador,",
+          "inicio": 5.95,
+          "fim": 6.37,
+          "probabilidade": 0.918
+        },
+        {
+          "palavra": "5",
+          "inicio": 6.57,
+          "fim": 6.81,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "a",
+          "inicio": 6.81,
+          "fim": 6.97,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "10",
+          "inicio": 6.97,
+          "fim": 7.09,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "minutos",
+          "inicio": 7.09,
+          "fim": 7.33,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 7.33,
+      "fim": 8.31,
+      "texto": "no consultório também",
+      "prob_sem_fala": 0.02,
+      "logprob_medio": -0.136,
+      "palavras": [
+        {
+          "palavra": "no",
+          "inicio": 7.33,
+          "fim": 7.53,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "consultório",
+          "inicio": 7.53,
+          "fim": 8.09,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "também",
+          "inicio": 8.09,
+          "fim": 8.31,
+          "probabilidade": 0.999
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "vasectomia",
+      "inicio": 0.75,
+      "fim": 1.19,
+      "probabilidade": 0.847
+    },
+    {
+      "palavra": "sem",
+      "inicio": 1.19,
+      "fim": 1.39,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "agulha,",
+      "inicio": 1.39,
+      "fim": 1.93,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "você",
+      "inicio": 1.95,
+      "fim": 2.33,
+      "probabilidade": 0.966
+    },
+    {
+      "palavra": "faz",
+      "inicio": 2.33,
+      "fim": 2.55,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "no",
+      "inicio": 2.55,
+      "fim": 2.67,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "consultório",
+      "inicio": 2.67,
+      "fim": 3.27,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "em",
+      "inicio": 3.27,
+      "fim": 3.35,
+      "probabilidade": 0.738
+    },
+    {
+      "palavra": "15",
+      "inicio": 3.35,
+      "fim": 3.57,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "minutos",
+      "inicio": 3.57,
+      "fim": 3.91,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "circuncisão",
+      "inicio": 5.51,
+      "fim": 5.95,
+      "probabilidade": 0.773
+    },
+    {
+      "palavra": "grampeador,",
+      "inicio": 5.95,
+      "fim": 6.37,
+      "probabilidade": 0.918
+    },
+    {
+      "palavra": "5",
+      "inicio": 6.57,
+      "fim": 6.81,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "a",
+      "inicio": 6.81,
+      "fim": 6.97,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "10",
+      "inicio": 6.97,
+      "fim": 7.09,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "minutos",
+      "inicio": 7.09,
+      "fim": 7.33,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "no",
+      "inicio": 7.33,
+      "fim": 7.53,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "consultório",
+      "inicio": 7.53,
+      "fim": 8.09,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "também",
+      "inicio": 8.09,
+      "fim": 8.31,
+      "probabilidade": 0.999
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.75,
+      "fim": 2.67,
+      "texto": "vasectomia sem agulha, você faz no"
+    },
+    {
+      "inicio": 2.67,
+      "fim": 5.95,
+      "texto": "consultório em 15 minutos circuncisão"
+    },
+    {
+      "inicio": 5.95,
+      "fim": 8.09,
+      "texto": "grampeador, 5 a 10 minutos no consultório"
+    },
+    {
+      "inicio": 8.09,
+      "fim": 8.31,
+      "texto": "também"
+    }
+  ]
+}

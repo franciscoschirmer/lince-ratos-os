@@ -1,0 +1,45 @@
+# ambientes e dependências (cada máquina instala)
+.venv/
+node_modules/
+tools/node_modules/
+projects/*/node_modules/
+projects/*/out/
+projects/*/.hyperframes/
+projects/*/dist/
+projects/*/.cache/
+
+# mídia pesada fica só no computador
+originais/*
+!originais/.gitkeep
+renders/*
+!renders/.gitkeep
+previews/*
+!previews/.gitkeep
+assets/musicas/*
+!assets/musicas/.gitkeep
+refs/*
+!refs/.gitkeep
+*.mp4
+*.mov
+*.MOV
+*.wav
+*.m4a
+*.mp3
+
+# segredos e caches
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.playwright/
+
+# caches do Studio do HyperFrames e renders dentro dos projetos
+projects/*/.thumbnails/
+projects/*/renders/
+projects/*/out/
+projects/*/.waveform-cache/
+projects/*/.transcode-cache/
+transcricoes/_teste-cpu/
+
+# o exemplo de .env entra no git (a raiz ignora .env.*)
+!.env.example

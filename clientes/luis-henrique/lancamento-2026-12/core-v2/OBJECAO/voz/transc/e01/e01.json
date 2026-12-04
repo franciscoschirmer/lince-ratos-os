@@ -1,0 +1,232 @@
+{
+  "fonte": "OBJECAO\\voz\\e01.wav",
+  "duracao": 5.58,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 5.46,
+      "texto": "O CFM tem um ato médico, então não é necessário ter especialista para executar os procedimentos.",
+      "prob_sem_fala": 0.028,
+      "logprob_medio": -0.119,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 0.0,
+          "fim": 0.18,
+          "probabilidade": 0.881
+        },
+        {
+          "palavra": "CFM",
+          "inicio": 0.18,
+          "fim": 0.74,
+          "probabilidade": 0.858
+        },
+        {
+          "palavra": "tem",
+          "inicio": 0.74,
+          "fim": 1.24,
+          "probabilidade": 0.667
+        },
+        {
+          "palavra": "um",
+          "inicio": 1.24,
+          "fim": 1.44,
+          "probabilidade": 0.96
+        },
+        {
+          "palavra": "ato",
+          "inicio": 1.44,
+          "fim": 1.68,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "médico,",
+          "inicio": 1.68,
+          "fim": 1.92,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "então",
+          "inicio": 2.06,
+          "fim": 2.26,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "não",
+          "inicio": 2.26,
+          "fim": 2.78,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "é",
+          "inicio": 2.78,
+          "fim": 2.94,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "necessário",
+          "inicio": 2.94,
+          "fim": 3.36,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "ter",
+          "inicio": 3.36,
+          "fim": 3.44,
+          "probabilidade": 0.674
+        },
+        {
+          "palavra": "especialista",
+          "inicio": 3.44,
+          "fim": 4.28,
+          "probabilidade": 0.874
+        },
+        {
+          "palavra": "para",
+          "inicio": 4.28,
+          "fim": 4.62,
+          "probabilidade": 0.942
+        },
+        {
+          "palavra": "executar",
+          "inicio": 4.62,
+          "fim": 5.02,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "os",
+          "inicio": 5.02,
+          "fim": 5.08,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "procedimentos.",
+          "inicio": 5.08,
+          "fim": 5.46,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "O",
+      "inicio": 0.0,
+      "fim": 0.18,
+      "probabilidade": 0.881
+    },
+    {
+      "palavra": "CFM",
+      "inicio": 0.18,
+      "fim": 0.74,
+      "probabilidade": 0.858
+    },
+    {
+      "palavra": "tem",
+      "inicio": 0.74,
+      "fim": 1.24,
+      "probabilidade": 0.667
+    },
+    {
+      "palavra": "um",
+      "inicio": 1.24,
+      "fim": 1.44,
+      "probabilidade": 0.96
+    },
+    {
+      "palavra": "ato",
+      "inicio": 1.44,
+      "fim": 1.68,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "médico,",
+      "inicio": 1.68,
+      "fim": 1.92,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "então",
+      "inicio": 2.06,
+      "fim": 2.26,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "não",
+      "inicio": 2.26,
+      "fim": 2.78,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "é",
+      "inicio": 2.78,
+      "fim": 2.94,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "necessário",
+      "inicio": 2.94,
+      "fim": 3.36,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "ter",
+      "inicio": 3.36,
+      "fim": 3.44,
+      "probabilidade": 0.674
+    },
+    {
+      "palavra": "especialista",
+      "inicio": 3.44,
+      "fim": 4.28,
+      "probabilidade": 0.874
+    },
+    {
+      "palavra": "para",
+      "inicio": 4.28,
+      "fim": 4.62,
+      "probabilidade": 0.942
+    },
+    {
+      "palavra": "executar",
+      "inicio": 4.62,
+      "fim": 5.02,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "os",
+      "inicio": 5.02,
+      "fim": 5.08,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "procedimentos.",
+      "inicio": 5.08,
+      "fim": 5.46,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.94,
+      "texto": "O CFM tem um ato médico, então não é"
+    },
+    {
+      "inicio": 2.94,
+      "fim": 5.02,
+      "texto": "necessário ter especialista para executar"
+    },
+    {
+      "inicio": 5.02,
+      "fim": 5.46,
+      "texto": "os procedimentos."
+    }
+  ]
+}

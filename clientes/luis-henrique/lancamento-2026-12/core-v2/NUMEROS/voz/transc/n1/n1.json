@@ -1,0 +1,269 @@
+{
+  "fonte": "NUMEROS\\voz\\n1.wav",
+  "duracao": 6.31,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 2.64,
+      "texto": "Trouxe alimentos ambulatoriais, paciente na segunda-feira",
+      "prob_sem_fala": 0.007,
+      "logprob_medio": -0.242,
+      "palavras": [
+        {
+          "palavra": "Trouxe",
+          "inicio": 0.0,
+          "fim": 0.18,
+          "probabilidade": 0.711
+        },
+        {
+          "palavra": "alimentos",
+          "inicio": 0.18,
+          "fim": 0.34,
+          "probabilidade": 0.285
+        },
+        {
+          "palavra": "ambulatoriais,",
+          "inicio": 0.34,
+          "fim": 1.32,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "paciente",
+          "inicio": 1.34,
+          "fim": 1.92,
+          "probabilidade": 0.836
+        },
+        {
+          "palavra": "na",
+          "inicio": 1.92,
+          "fim": 2.04,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "segunda",
+          "inicio": 2.04,
+          "fim": 2.3,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "-feira",
+          "inicio": 2.3,
+          "fim": 2.64,
+          "probabilidade": 0.987
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 2.64,
+      "fim": 4.66,
+      "texto": "que fez aumento peniano e fez botox.",
+      "prob_sem_fala": 0.007,
+      "logprob_medio": -0.242,
+      "palavras": [
+        {
+          "palavra": "que",
+          "inicio": 2.64,
+          "fim": 2.72,
+          "probabilidade": 0.362
+        },
+        {
+          "palavra": "fez",
+          "inicio": 2.72,
+          "fim": 3.1,
+          "probabilidade": 0.955
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 3.1,
+          "fim": 3.46,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "peniano",
+          "inicio": 3.46,
+          "fim": 3.92,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "e",
+          "inicio": 3.92,
+          "fim": 4.04,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "fez",
+          "inicio": 4.04,
+          "fim": 4.18,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "botox.",
+          "inicio": 4.18,
+          "fim": 4.66,
+          "probabilidade": 0.699
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 4.92,
+      "fim": 5.92,
+      "texto": "14 mil reais.",
+      "prob_sem_fala": 0.007,
+      "logprob_medio": -0.242,
+      "palavras": [
+        {
+          "palavra": "14",
+          "inicio": 4.92,
+          "fim": 5.44,
+          "probabilidade": 0.721
+        },
+        {
+          "palavra": "mil",
+          "inicio": 5.44,
+          "fim": 5.76,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "reais.",
+          "inicio": 5.76,
+          "fim": 5.92,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Trouxe",
+      "inicio": 0.0,
+      "fim": 0.18,
+      "probabilidade": 0.711
+    },
+    {
+      "palavra": "alimentos",
+      "inicio": 0.18,
+      "fim": 0.34,
+      "probabilidade": 0.285
+    },
+    {
+      "palavra": "ambulatoriais,",
+      "inicio": 0.34,
+      "fim": 1.32,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "paciente",
+      "inicio": 1.34,
+      "fim": 1.92,
+      "probabilidade": 0.836
+    },
+    {
+      "palavra": "na",
+      "inicio": 1.92,
+      "fim": 2.04,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "segunda",
+      "inicio": 2.04,
+      "fim": 2.3,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "-feira",
+      "inicio": 2.3,
+      "fim": 2.64,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.64,
+      "fim": 2.72,
+      "probabilidade": 0.362
+    },
+    {
+      "palavra": "fez",
+      "inicio": 2.72,
+      "fim": 3.1,
+      "probabilidade": 0.955
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 3.1,
+      "fim": 3.46,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "peniano",
+      "inicio": 3.46,
+      "fim": 3.92,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "e",
+      "inicio": 3.92,
+      "fim": 4.04,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "fez",
+      "inicio": 4.04,
+      "fim": 4.18,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "botox.",
+      "inicio": 4.18,
+      "fim": 4.66,
+      "probabilidade": 0.699
+    },
+    {
+      "palavra": "14",
+      "inicio": 4.92,
+      "fim": 5.44,
+      "probabilidade": 0.721
+    },
+    {
+      "palavra": "mil",
+      "inicio": 5.44,
+      "fim": 5.76,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "reais.",
+      "inicio": 5.76,
+      "fim": 5.92,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.92,
+      "texto": "Trouxe alimentos ambulatoriais, paciente"
+    },
+    {
+      "inicio": 1.92,
+      "fim": 3.92,
+      "texto": "na segunda -feira que fez aumento peniano"
+    },
+    {
+      "inicio": 3.92,
+      "fim": 4.66,
+      "texto": "e fez botox."
+    },
+    {
+      "inicio": 4.92,
+      "fim": 5.92,
+      "texto": "14 mil reais."
+    }
+  ]
+}

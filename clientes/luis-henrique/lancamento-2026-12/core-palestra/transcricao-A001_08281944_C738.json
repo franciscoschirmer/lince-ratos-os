@@ -1,0 +1,628 @@
+{
+ "duracao": 36.0733125,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 0.42,
+   "txt": "Eu"
+  },
+  {
+   "i": 1,
+   "ini": 0.42,
+   "fim": 0.64,
+   "txt": "estava"
+  },
+  {
+   "i": 2,
+   "ini": 0.64,
+   "fim": 0.94,
+   "txt": "mais"
+  },
+  {
+   "i": 3,
+   "ini": 0.94,
+   "fim": 1.06,
+   "txt": "na"
+  },
+  {
+   "i": 4,
+   "ini": 1.06,
+   "fim": 1.18,
+   "txt": "de"
+  },
+  {
+   "i": 5,
+   "ini": 1.18,
+   "fim": 1.52,
+   "txt": "boa."
+  },
+  {
+   "i": 6,
+   "ini": 2.04,
+   "fim": 2.26,
+   "txt": "Deve"
+  },
+  {
+   "i": 7,
+   "ini": 2.26,
+   "fim": 2.5,
+   "txt": "ser"
+  },
+  {
+   "i": 8,
+   "ini": 2.5,
+   "fim": 2.66,
+   "txt": "por"
+  },
+  {
+   "i": 9,
+   "ini": 2.66,
+   "fim": 2.82,
+   "txt": "causa"
+  },
+  {
+   "i": 10,
+   "ini": 2.82,
+   "fim": 3.04,
+   "txt": "da"
+  },
+  {
+   "i": 11,
+   "ini": 3.04,
+   "fim": 3.28,
+   "txt": "atraso"
+  },
+  {
+   "i": 12,
+   "ini": 3.28,
+   "fim": 3.44,
+   "txt": "que"
+  },
+  {
+   "i": 13,
+   "ini": 3.44,
+   "fim": 3.6,
+   "txt": "teve."
+  },
+  {
+   "i": 14,
+   "ini": 4.5,
+   "fim": 4.94,
+   "txt": "O"
+  },
+  {
+   "i": 15,
+   "ini": 4.94,
+   "fim": 5.38,
+   "txt": "professor"
+  },
+  {
+   "i": 16,
+   "ini": 5.38,
+   "fim": 5.66,
+   "txt": "também"
+  },
+  {
+   "i": 17,
+   "ini": 5.66,
+   "fim": 5.96,
+   "txt": "falou"
+  },
+  {
+   "i": 18,
+   "ini": 5.96,
+   "fim": 6.08,
+   "txt": "aí."
+  },
+  {
+   "i": 19,
+   "ini": 6.52,
+   "fim": 6.56,
+   "txt": "Eu"
+  },
+  {
+   "i": 20,
+   "ini": 6.56,
+   "fim": 6.56,
+   "txt": "acho"
+  },
+  {
+   "i": 21,
+   "ini": 6.56,
+   "fim": 6.82,
+   "txt": "que"
+  },
+  {
+   "i": 22,
+   "ini": 6.82,
+   "fim": 7.44,
+   "txt": "cortaram"
+  },
+  {
+   "i": 23,
+   "ini": 7.44,
+   "fim": 7.72,
+   "txt": "ali."
+  },
+  {
+   "i": 24,
+   "ini": 9.14,
+   "fim": 9.4,
+   "txt": "Mas"
+  },
+  {
+   "i": 25,
+   "ini": 9.4,
+   "fim": 9.54,
+   "txt": "o"
+  },
+  {
+   "i": 26,
+   "ini": 9.54,
+   "fim": 9.68,
+   "txt": "final"
+  },
+  {
+   "i": 27,
+   "ini": 9.68,
+   "fim": 9.84,
+   "txt": "ficou"
+  },
+  {
+   "i": 28,
+   "ini": 9.84,
+   "fim": 10.06,
+   "txt": "muito"
+  },
+  {
+   "i": 29,
+   "ini": 10.06,
+   "fim": 10.62,
+   "txt": "enrolado?"
+  },
+  {
+   "i": 30,
+   "ini": 10.82,
+   "fim": 11.1,
+   "txt": "Não,"
+  },
+  {
+   "i": 31,
+   "ini": 11.3,
+   "fim": 11.52,
+   "txt": "eu"
+  },
+  {
+   "i": 32,
+   "ini": 11.52,
+   "fim": 11.72,
+   "txt": "acho"
+  },
+  {
+   "i": 33,
+   "ini": 11.72,
+   "fim": 12.1,
+   "txt": "que"
+  },
+  {
+   "i": 34,
+   "ini": 12.1,
+   "fim": 12.42,
+   "txt": "sim."
+  },
+  {
+   "i": 35,
+   "ini": 12.42,
+   "fim": 12.68,
+   "txt": "Ficou"
+  },
+  {
+   "i": 36,
+   "ini": 12.68,
+   "fim": 12.78,
+   "txt": "um"
+  },
+  {
+   "i": 37,
+   "ini": 12.78,
+   "fim": 13.08,
+   "txt": "pouco"
+  },
+  {
+   "i": 38,
+   "ini": 13.08,
+   "fim": 13.62,
+   "txt": "o"
+  },
+  {
+   "i": 39,
+   "ini": 13.62,
+   "fim": 13.78,
+   "txt": "final."
+  },
+  {
+   "i": 40,
+   "ini": 15.14,
+   "fim": 15.62,
+   "txt": "Eu"
+  },
+  {
+   "i": 41,
+   "ini": 15.62,
+   "fim": 15.8,
+   "txt": "acho"
+  },
+  {
+   "i": 42,
+   "ini": 15.8,
+   "fim": 15.98,
+   "txt": "que"
+  },
+  {
+   "i": 43,
+   "ini": 15.98,
+   "fim": 16.02,
+   "txt": "a"
+  },
+  {
+   "i": 44,
+   "ini": 16.02,
+   "fim": 16.28,
+   "txt": "ideia"
+  },
+  {
+   "i": 45,
+   "ini": 16.28,
+   "fim": 16.62,
+   "txt": "se"
+  },
+  {
+   "i": 46,
+   "ini": 16.62,
+   "fim": 17.12,
+   "txt": "passou."
+  },
+  {
+   "i": 47,
+   "ini": 18.76,
+   "fim": 18.76,
+   "txt": "E"
+  },
+  {
+   "i": 48,
+   "ini": 18.76,
+   "fim": 18.92,
+   "txt": "a"
+  },
+  {
+   "i": 49,
+   "ini": 18.92,
+   "fim": 19.06,
+   "txt": "ideia"
+  },
+  {
+   "i": 50,
+   "ini": 19.06,
+   "fim": 19.38,
+   "txt": "básica"
+  },
+  {
+   "i": 51,
+   "ini": 19.38,
+   "fim": 19.5,
+   "txt": "é"
+  },
+  {
+   "i": 52,
+   "ini": 19.5,
+   "fim": 19.7,
+   "txt": "aquela"
+  },
+  {
+   "i": 53,
+   "ini": 19.7,
+   "fim": 20.0,
+   "txt": "mesmo."
+  },
+  {
+   "i": 54,
+   "ini": 20.42,
+   "fim": 20.9,
+   "txt": "Levar"
+  },
+  {
+   "i": 55,
+   "ini": 20.9,
+   "fim": 21.08,
+   "txt": "pra"
+  },
+  {
+   "i": 56,
+   "ini": 21.08,
+   "fim": 21.66,
+   "txt": "reunião"
+  },
+  {
+   "i": 57,
+   "ini": 21.66,
+   "fim": 21.84,
+   "txt": "pra"
+  },
+  {
+   "i": 58,
+   "ini": 21.84,
+   "fim": 22.0,
+   "txt": "gente"
+  },
+  {
+   "i": 59,
+   "ini": 22.0,
+   "fim": 22.66,
+   "txt": "conversar."
+  },
+  {
+   "i": 60,
+   "ini": 24.12,
+   "fim": 24.6,
+   "txt": "Fodeu,"
+  },
+  {
+   "i": 61,
+   "ini": 24.74,
+   "fim": 24.8,
+   "txt": "eu"
+  },
+  {
+   "i": 62,
+   "ini": 24.8,
+   "fim": 25.28,
+   "txt": "nem"
+  },
+  {
+   "i": 63,
+   "ini": 25.28,
+   "fim": 25.64,
+   "txt": "terminei"
+  },
+  {
+   "i": 64,
+   "ini": 25.64,
+   "fim": 25.7,
+   "txt": "a"
+  },
+  {
+   "i": 65,
+   "ini": 25.7,
+   "fim": 25.84,
+   "txt": "parte"
+  },
+  {
+   "i": 66,
+   "ini": 25.84,
+   "fim": 25.98,
+   "txt": "de"
+  },
+  {
+   "i": 67,
+   "ini": 25.98,
+   "fim": 26.24,
+   "txt": "cela"
+  },
+  {
+   "i": 68,
+   "ini": 26.24,
+   "fim": 26.5,
+   "txt": "-tronco."
+  },
+  {
+   "i": 69,
+   "ini": 26.58,
+   "fim": 26.7,
+   "txt": "Eu"
+  },
+  {
+   "i": 70,
+   "ini": 26.7,
+   "fim": 26.84,
+   "txt": "tinha"
+  },
+  {
+   "i": 71,
+   "ini": 26.84,
+   "fim": 26.98,
+   "txt": "feito"
+  },
+  {
+   "i": 72,
+   "ini": 26.98,
+   "fim": 27.12,
+   "txt": "um"
+  },
+  {
+   "i": 73,
+   "ini": 27.12,
+   "fim": 27.3,
+   "txt": "negócio"
+  },
+  {
+   "i": 74,
+   "ini": 27.3,
+   "fim": 27.54,
+   "txt": "massa"
+  },
+  {
+   "i": 75,
+   "ini": 27.54,
+   "fim": 27.72,
+   "txt": "se"
+  },
+  {
+   "i": 76,
+   "ini": 27.72,
+   "fim": 27.96,
+   "txt": "ela"
+  },
+  {
+   "i": 77,
+   "ini": 27.96,
+   "fim": 28.32,
+   "txt": "tronca"
+  },
+  {
+   "i": 78,
+   "ini": 28.32,
+   "fim": 28.5,
+   "txt": "pra"
+  },
+  {
+   "i": 79,
+   "ini": 28.5,
+   "fim": 28.72,
+   "txt": "falar,"
+  },
+  {
+   "i": 80,
+   "ini": 28.8,
+   "fim": 28.82,
+   "txt": "tem"
+  },
+  {
+   "i": 81,
+   "ini": 28.82,
+   "fim": 28.94,
+   "txt": "que"
+  },
+  {
+   "i": 82,
+   "ini": 28.94,
+   "fim": 29.32,
+   "txt": "correr"
+  },
+  {
+   "i": 83,
+   "ini": 29.32,
+   "fim": 29.78,
+   "txt": "pra"
+  },
+  {
+   "i": 84,
+   "ini": 29.78,
+   "fim": 29.88,
+   "txt": "eu"
+  },
+  {
+   "i": 85,
+   "ini": 29.88,
+   "fim": 30.04,
+   "txt": "poder,"
+  },
+  {
+   "i": 86,
+   "ini": 30.04,
+   "fim": 30.14,
+   "txt": "pelo"
+  },
+  {
+   "i": 87,
+   "ini": 30.14,
+   "fim": 30.24,
+   "txt": "menos,"
+  },
+  {
+   "i": 88,
+   "ini": 30.4,
+   "fim": 30.56,
+   "txt": "falar"
+  },
+  {
+   "i": 89,
+   "ini": 30.56,
+   "fim": 30.92,
+   "txt": "da"
+  },
+  {
+   "i": 90,
+   "ini": 30.92,
+   "fim": 31.34,
+   "txt": "mentoria."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.52,
+   "txt": "Eu estava mais na de boa."
+  },
+  {
+   "ini": 2.04,
+   "fim": 3.6,
+   "txt": "Deve ser por causa da atraso que teve."
+  },
+  {
+   "ini": 4.5,
+   "fim": 6.08,
+   "txt": "O professor também falou aí."
+  },
+  {
+   "ini": 6.52,
+   "fim": 7.72,
+   "txt": "Eu acho que cortaram ali."
+  },
+  {
+   "ini": 9.14,
+   "fim": 10.62,
+   "txt": "Mas o final ficou muito enrolado?"
+  },
+  {
+   "ini": 10.82,
+   "fim": 12.42,
+   "txt": "Não, eu acho que sim."
+  },
+  {
+   "ini": 12.42,
+   "fim": 13.78,
+   "txt": "Ficou um pouco o final."
+  },
+  {
+   "ini": 15.14,
+   "fim": 16.28,
+   "txt": "Eu acho que a ideia"
+  },
+  {
+   "ini": 16.28,
+   "fim": 17.12,
+   "txt": "se passou."
+  },
+  {
+   "ini": 18.76,
+   "fim": 20.0,
+   "txt": "E a ideia básica é aquela mesmo."
+  },
+  {
+   "ini": 20.42,
+   "fim": 22.0,
+   "txt": "Levar pra reunião pra gente"
+  },
+  {
+   "ini": 22.0,
+   "fim": 22.66,
+   "txt": "conversar."
+  },
+  {
+   "ini": 24.12,
+   "fim": 25.84,
+   "txt": "Fodeu, eu nem terminei a parte"
+  },
+  {
+   "ini": 25.84,
+   "fim": 27.54,
+   "txt": "de cela-tronco. Eu tinha feito um negócio massa"
+  },
+  {
+   "ini": 27.54,
+   "fim": 31.34,
+   "txt": "se ela tronca pra falar, tem que correr pra eu poder, pelo menos, falar da mentoria."
+  }
+ ]
+}

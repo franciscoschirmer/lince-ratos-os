@@ -1,0 +1,13 @@
+# pm_f4 · duração antiga 13.532 s
+
+## fala f04.wav (antiga t=1.500, dur=8.532) → F4\voz\f04.wav
+   O@0.00 paciente@0.14 que@0.64 você@0.80 investiga,@1.07 o@1.69 cara@1.75 está@1.91 com@2.05 disfunção@2.21 erétil@2.49 e@2.87 a@2.98 disfunção@3.06 erétil@3.46 é@3.86 de@3.96 causa@4.08 orgânica,@4.30 você@5.14 pode@5.44 estar@6.04 evitando@6.24 o@6.59 cara@6.67 ter@6.81 um@6.99 infarto@7.07 daqui@7.49 a@7.69 dois@7.81 a@7.96 três@8.06 anos.@8.22
+
+## shots antigos (referência dos arquivos)
+   A001_08281807_C697.mp4  in=10.0  t=0.0  dur=1.4  grade=pb
+   A001_08281913_C716.mp4  in=2.0  t=1.4  dur=4.566  grade=cor
+   A001_08281913_C715.mp4  in=0.0  t=5.696  dur=2.794  grade=cor
+   A001_08281912_C713.mp4  in=1.0  t=8.49  dur=2.442  grade=cor
+
+## textos antigos
+    {'tipo': 'tag', 'texto': 'causa orgânica · sinal de alerta', 't': 5.796, 'dur': 2.674, 'pos': 'esq'}

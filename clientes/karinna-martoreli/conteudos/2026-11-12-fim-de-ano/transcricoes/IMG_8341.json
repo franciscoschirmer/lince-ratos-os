@@ -1,0 +1,1060 @@
+{
+ "duracao": 64.28,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.0,
+   "fim": 0.92,
+   "txt": "Seu"
+  },
+  {
+   "i": 1,
+   "ini": 0.92,
+   "fim": 1.22,
+   "txt": "filho"
+  },
+  {
+   "i": 2,
+   "ini": 1.22,
+   "fim": 1.44,
+   "txt": "vai"
+  },
+  {
+   "i": 3,
+   "ini": 1.44,
+   "fim": 1.7,
+   "txt": "entrar"
+  },
+  {
+   "i": 4,
+   "ini": 1.7,
+   "fim": 1.9,
+   "txt": "de"
+  },
+  {
+   "i": 5,
+   "ini": 1.9,
+   "fim": 2.36,
+   "txt": "férias"
+  },
+  {
+   "i": 6,
+   "ini": 2.36,
+   "fim": 2.44,
+   "txt": "e"
+  },
+  {
+   "i": 7,
+   "ini": 2.44,
+   "fim": 2.54,
+   "txt": "eu"
+  },
+  {
+   "i": 8,
+   "ini": 2.54,
+   "fim": 2.64,
+   "txt": "tenho"
+  },
+  {
+   "i": 9,
+   "ini": 2.64,
+   "fim": 2.8,
+   "txt": "uma"
+  },
+  {
+   "i": 10,
+   "ini": 2.8,
+   "fim": 3.5,
+   "txt": "sugestão"
+  },
+  {
+   "i": 11,
+   "ini": 3.5,
+   "fim": 3.7,
+   "txt": "para"
+  },
+  {
+   "i": 12,
+   "ini": 3.7,
+   "fim": 4.08,
+   "txt": "você,"
+  },
+  {
+   "i": 13,
+   "ini": 4.22,
+   "fim": 4.92,
+   "txt": "aproveite"
+  },
+  {
+   "i": 14,
+   "ini": 4.92,
+   "fim": 5.08,
+   "txt": "para"
+  },
+  {
+   "i": 15,
+   "ini": 5.08,
+   "fim": 5.42,
+   "txt": "marcar"
+  },
+  {
+   "i": 16,
+   "ini": 5.42,
+   "fim": 5.66,
+   "txt": "aquela"
+  },
+  {
+   "i": 17,
+   "ini": 5.66,
+   "fim": 5.96,
+   "txt": "consulta"
+  },
+  {
+   "i": 18,
+   "ini": 5.96,
+   "fim": 6.66,
+   "txt": "ontológica"
+  },
+  {
+   "i": 19,
+   "ini": 6.66,
+   "fim": 6.8,
+   "txt": "que"
+  },
+  {
+   "i": 20,
+   "ini": 6.8,
+   "fim": 7.08,
+   "txt": "ficou"
+  },
+  {
+   "i": 21,
+   "ini": 7.08,
+   "fim": 7.24,
+   "txt": "para"
+  },
+  {
+   "i": 22,
+   "ini": 7.24,
+   "fim": 7.6,
+   "txt": "depois."
+  },
+  {
+   "i": 23,
+   "ini": 8.18,
+   "fim": 8.46,
+   "txt": "Eu"
+  },
+  {
+   "i": 24,
+   "ini": 8.46,
+   "fim": 8.74,
+   "txt": "sou"
+  },
+  {
+   "i": 25,
+   "ini": 8.74,
+   "fim": 9.08,
+   "txt": "mãe,"
+  },
+  {
+   "i": 26,
+   "ini": 9.38,
+   "fim": 9.58,
+   "txt": "olha"
+  },
+  {
+   "i": 27,
+   "ini": 9.58,
+   "fim": 9.8,
+   "txt": "eles"
+  },
+  {
+   "i": 28,
+   "ini": 9.8,
+   "fim": 10.06,
+   "txt": "aqui,"
+  },
+  {
+   "i": 29,
+   "ini": 10.24,
+   "fim": 10.46,
+   "txt": "e"
+  },
+  {
+   "i": 30,
+   "ini": 10.46,
+   "fim": 10.6,
+   "txt": "sei"
+  },
+  {
+   "i": 31,
+   "ini": 10.6,
+   "fim": 11.02,
+   "txt": "como"
+  },
+  {
+   "i": 32,
+   "ini": 11.02,
+   "fim": 11.46,
+   "txt": "é"
+  },
+  {
+   "i": 33,
+   "ini": 11.46,
+   "fim": 12.02,
+   "txt": "a"
+  },
+  {
+   "i": 34,
+   "ini": 12.02,
+   "fim": 12.18,
+   "txt": "sua"
+  },
+  {
+   "i": 35,
+   "ini": 12.18,
+   "fim": 12.7,
+   "txt": "rotina."
+  },
+  {
+   "i": 36,
+   "ini": 13.08,
+   "fim": 13.2,
+   "txt": "É"
+  },
+  {
+   "i": 37,
+   "ini": 13.2,
+   "fim": 13.56,
+   "txt": "escola,"
+  },
+  {
+   "i": 38,
+   "ini": 13.98,
+   "fim": 14.28,
+   "txt": "atividade,"
+  },
+  {
+   "i": 39,
+   "ini": 14.6,
+   "fim": 15.02,
+   "txt": "tarefa,"
+  },
+  {
+   "i": 40,
+   "ini": 15.22,
+   "fim": 15.78,
+   "txt": "aniversário,"
+  },
+  {
+   "i": 41,
+   "ini": 15.94,
+   "fim": 16.34,
+   "txt": "médica,"
+  },
+  {
+   "i": 42,
+   "ini": 16.44,
+   "fim": 16.44,
+   "txt": "a"
+  },
+  {
+   "i": 43,
+   "ini": 16.44,
+   "fim": 16.54,
+   "txt": "gente"
+  },
+  {
+   "i": 44,
+   "ini": 16.54,
+   "fim": 16.72,
+   "txt": "vai"
+  },
+  {
+   "i": 45,
+   "ini": 16.72,
+   "fim": 17.08,
+   "txt": "deixando"
+  },
+  {
+   "i": 46,
+   "ini": 17.08,
+   "fim": 17.5,
+   "txt": "encaixar"
+  },
+  {
+   "i": 47,
+   "ini": 17.5,
+   "fim": 18.04,
+   "txt": "tudo."
+  },
+  {
+   "i": 48,
+   "ini": 18.78,
+   "fim": 19.04,
+   "txt": "Quando"
+  },
+  {
+   "i": 49,
+   "ini": 19.04,
+   "fim": 19.46,
+   "txt": "chegam"
+  },
+  {
+   "i": 50,
+   "ini": 19.46,
+   "fim": 19.66,
+   "txt": "as"
+  },
+  {
+   "i": 51,
+   "ini": 19.66,
+   "fim": 20.04,
+   "txt": "férias,"
+  },
+  {
+   "i": 52,
+   "ini": 20.24,
+   "fim": 20.7,
+   "txt": "finalmente"
+  },
+  {
+   "i": 53,
+   "ini": 20.7,
+   "fim": 21.2,
+   "txt": "temos"
+  },
+  {
+   "i": 54,
+   "ini": 21.2,
+   "fim": 21.4,
+   "txt": "um"
+  },
+  {
+   "i": 55,
+   "ini": 21.4,
+   "fim": 21.64,
+   "txt": "pouco"
+  },
+  {
+   "i": 56,
+   "ini": 21.64,
+   "fim": 22.06,
+   "txt": "mais"
+  },
+  {
+   "i": 57,
+   "ini": 22.06,
+   "fim": 22.28,
+   "txt": "de"
+  },
+  {
+   "i": 58,
+   "ini": 22.28,
+   "fim": 22.86,
+   "txt": "liberdade"
+  },
+  {
+   "i": 59,
+   "ini": 22.86,
+   "fim": 23.12,
+   "txt": "para"
+  },
+  {
+   "i": 60,
+   "ini": 23.12,
+   "fim": 23.7,
+   "txt": "organizar"
+  },
+  {
+   "i": 61,
+   "ini": 23.7,
+   "fim": 23.94,
+   "txt": "esses"
+  },
+  {
+   "i": 62,
+   "ini": 23.94,
+   "fim": 24.72,
+   "txt": "compromissos."
+  },
+  {
+   "i": 63,
+   "ini": 24.72,
+   "fim": 25.34,
+   "txt": "E"
+  },
+  {
+   "i": 64,
+   "ini": 25.34,
+   "fim": 25.46,
+   "txt": "a"
+  },
+  {
+   "i": 65,
+   "ini": 25.46,
+   "fim": 25.92,
+   "txt": "avaliação"
+  },
+  {
+   "i": 66,
+   "ini": 25.92,
+   "fim": 26.58,
+   "txt": "odontológica"
+  },
+  {
+   "i": 67,
+   "ini": 26.58,
+   "fim": 26.64,
+   "txt": "é"
+  },
+  {
+   "i": 68,
+   "ini": 26.64,
+   "fim": 27.1,
+   "txt": "importante,"
+  },
+  {
+   "i": 69,
+   "ini": 27.1,
+   "fim": 28.0,
+   "txt": "mesmo"
+  },
+  {
+   "i": 70,
+   "ini": 28.0,
+   "fim": 28.26,
+   "txt": "quando"
+  },
+  {
+   "i": 71,
+   "ini": 28.26,
+   "fim": 28.38,
+   "txt": "a"
+  },
+  {
+   "i": 72,
+   "ini": 28.38,
+   "fim": 28.64,
+   "txt": "criança"
+  },
+  {
+   "i": 73,
+   "ini": 28.64,
+   "fim": 28.86,
+   "txt": "não"
+  },
+  {
+   "i": 74,
+   "ini": 28.86,
+   "fim": 29.14,
+   "txt": "está"
+  },
+  {
+   "i": 75,
+   "ini": 29.14,
+   "fim": 29.56,
+   "txt": "reclamando"
+  },
+  {
+   "i": 76,
+   "ini": 29.56,
+   "fim": 29.78,
+   "txt": "de"
+  },
+  {
+   "i": 77,
+   "ini": 29.78,
+   "fim": 30.04,
+   "txt": "nada."
+  },
+  {
+   "i": 78,
+   "ini": 30.46,
+   "fim": 30.68,
+   "txt": "A"
+  },
+  {
+   "i": 79,
+   "ini": 30.68,
+   "fim": 30.8,
+   "txt": "gente"
+  },
+  {
+   "i": 80,
+   "ini": 30.8,
+   "fim": 31.4,
+   "txt": "acompanha"
+  },
+  {
+   "i": 81,
+   "ini": 31.4,
+   "fim": 31.46,
+   "txt": "o"
+  },
+  {
+   "i": 82,
+   "ini": 31.46,
+   "fim": 31.98,
+   "txt": "desenvolvimento"
+  },
+  {
+   "i": 83,
+   "ini": 31.98,
+   "fim": 32.3,
+   "txt": "dos"
+  },
+  {
+   "i": 84,
+   "ini": 32.3,
+   "fim": 32.72,
+   "txt": "dentes,"
+  },
+  {
+   "i": 85,
+   "ini": 33.0,
+   "fim": 33.58,
+   "txt": "observa"
+  },
+  {
+   "i": 86,
+   "ini": 33.58,
+   "fim": 33.76,
+   "txt": "a"
+  },
+  {
+   "i": 87,
+   "ini": 33.76,
+   "fim": 34.06,
+   "txt": "higiene,"
+  },
+  {
+   "i": 88,
+   "ini": 34.32,
+   "fim": 34.34,
+   "txt": "a"
+  },
+  {
+   "i": 89,
+   "ini": 34.34,
+   "fim": 34.8,
+   "txt": "legíva,"
+  },
+  {
+   "i": 90,
+   "ini": 34.92,
+   "fim": 34.92,
+   "txt": "a"
+  },
+  {
+   "i": 91,
+   "ini": 34.92,
+   "fim": 35.3,
+   "txt": "mordida"
+  },
+  {
+   "i": 92,
+   "ini": 35.3,
+   "fim": 35.4,
+   "txt": "e"
+  },
+  {
+   "i": 93,
+   "ini": 35.4,
+   "fim": 36.12,
+   "txt": "orienta"
+  },
+  {
+   "i": 94,
+   "ini": 36.12,
+   "fim": 36.92,
+   "txt": "os"
+  },
+  {
+   "i": 95,
+   "ini": 36.92,
+   "fim": 37.36,
+   "txt": "cuidados"
+  },
+  {
+   "i": 96,
+   "ini": 37.36,
+   "fim": 38.0,
+   "txt": "necessários"
+  },
+  {
+   "i": 97,
+   "ini": 38.0,
+   "fim": 38.18,
+   "txt": "para"
+  },
+  {
+   "i": 98,
+   "ini": 38.18,
+   "fim": 38.38,
+   "txt": "cada"
+  },
+  {
+   "i": 99,
+   "ini": 38.38,
+   "fim": 38.8,
+   "txt": "fase."
+  },
+  {
+   "i": 100,
+   "ini": 39.2,
+   "fim": 39.4,
+   "txt": "E"
+  },
+  {
+   "i": 101,
+   "ini": 39.4,
+   "fim": 39.88,
+   "txt": "dependendo"
+  },
+  {
+   "i": 102,
+   "ini": 39.88,
+   "fim": 40.08,
+   "txt": "da"
+  },
+  {
+   "i": 103,
+   "ini": 40.08,
+   "fim": 40.82,
+   "txt": "avaliação,"
+  },
+  {
+   "i": 104,
+   "ini": 41.08,
+   "fim": 41.48,
+   "txt": "também"
+  },
+  {
+   "i": 105,
+   "ini": 41.48,
+   "fim": 41.82,
+   "txt": "pode"
+  },
+  {
+   "i": 106,
+   "ini": 41.82,
+   "fim": 42.1,
+   "txt": "ser"
+  },
+  {
+   "i": 107,
+   "ini": 42.1,
+   "fim": 42.22,
+   "txt": "o"
+  },
+  {
+   "i": 108,
+   "ini": 42.22,
+   "fim": 42.56,
+   "txt": "momento"
+  },
+  {
+   "i": 109,
+   "ini": 42.56,
+   "fim": 42.82,
+   "txt": "de"
+  },
+  {
+   "i": 110,
+   "ini": 42.82,
+   "fim": 43.16,
+   "txt": "fazer"
+  },
+  {
+   "i": 111,
+   "ini": 43.16,
+   "fim": 43.36,
+   "txt": "uma"
+  },
+  {
+   "i": 112,
+   "ini": 43.36,
+   "fim": 43.78,
+   "txt": "limpeza"
+  },
+  {
+   "i": 113,
+   "ini": 43.78,
+   "fim": 44.32,
+   "txt": "profissional."
+  },
+  {
+   "i": 114,
+   "ini": 44.76,
+   "fim": 44.82,
+   "txt": "E"
+  },
+  {
+   "i": 115,
+   "ini": 44.82,
+   "fim": 45.26,
+   "txt": "geralmente"
+  },
+  {
+   "i": 116,
+   "ini": 45.26,
+   "fim": 45.34,
+   "txt": "a"
+  },
+  {
+   "i": 117,
+   "ini": 45.34,
+   "fim": 45.46,
+   "txt": "gente"
+  },
+  {
+   "i": 118,
+   "ini": 45.46,
+   "fim": 45.64,
+   "txt": "já"
+  },
+  {
+   "i": 119,
+   "ini": 45.64,
+   "fim": 45.8,
+   "txt": "faz"
+  },
+  {
+   "i": 120,
+   "ini": 45.8,
+   "fim": 45.92,
+   "txt": "na"
+  },
+  {
+   "i": 121,
+   "ini": 45.92,
+   "fim": 46.44,
+   "txt": "primeira"
+  },
+  {
+   "i": 122,
+   "ini": 46.44,
+   "fim": 47.26,
+   "txt": "consulta."
+  },
+  {
+   "i": 123,
+   "ini": 47.46,
+   "fim": 47.46,
+   "txt": "É"
+  },
+  {
+   "i": 124,
+   "ini": 47.46,
+   "fim": 47.86,
+   "txt": "simples,"
+  },
+  {
+   "i": 125,
+   "ini": 48.04,
+   "fim": 48.54,
+   "txt": "fácil,"
+  },
+  {
+   "i": 126,
+   "ini": 48.84,
+   "fim": 49.18,
+   "txt": "rápido,"
+  },
+  {
+   "i": 127,
+   "ini": 49.66,
+   "fim": 49.92,
+   "txt": "sem"
+  },
+  {
+   "i": 128,
+   "ini": 49.92,
+   "fim": 50.16,
+   "txt": "dor,"
+  },
+  {
+   "i": 129,
+   "ini": 50.3,
+   "fim": 50.42,
+   "txt": "sem"
+  },
+  {
+   "i": 130,
+   "ini": 50.42,
+   "fim": 50.82,
+   "txt": "medo."
+  },
+  {
+   "i": 131,
+   "ini": 50.82,
+   "fim": 51.46,
+   "txt": "Então,"
+  },
+  {
+   "i": 132,
+   "ini": 51.58,
+   "fim": 51.68,
+   "txt": "se"
+  },
+  {
+   "i": 133,
+   "ini": 51.68,
+   "fim": 51.74,
+   "txt": "a"
+  },
+  {
+   "i": 134,
+   "ini": 51.74,
+   "fim": 52.16,
+   "txt": "consulta"
+  },
+  {
+   "i": 135,
+   "ini": 52.16,
+   "fim": 52.24,
+   "txt": "do"
+  },
+  {
+   "i": 136,
+   "ini": 52.24,
+   "fim": 52.4,
+   "txt": "seu"
+  },
+  {
+   "i": 137,
+   "ini": 52.4,
+   "fim": 52.58,
+   "txt": "filho"
+  },
+  {
+   "i": 138,
+   "ini": 52.58,
+   "fim": 52.78,
+   "txt": "ficou"
+  },
+  {
+   "i": 139,
+   "ini": 52.78,
+   "fim": 53.26,
+   "txt": "pendente"
+  },
+  {
+   "i": 140,
+   "ini": 53.26,
+   "fim": 53.5,
+   "txt": "durante"
+  },
+  {
+   "i": 141,
+   "ini": 53.5,
+   "fim": 54.14,
+   "txt": "esse"
+  },
+  {
+   "i": 142,
+   "ini": 54.14,
+   "fim": 54.5,
+   "txt": "ano,"
+  },
+  {
+   "i": 143,
+   "ini": 54.84,
+   "fim": 55.42,
+   "txt": "aproveite"
+  },
+  {
+   "i": 144,
+   "ini": 55.42,
+   "fim": 55.58,
+   "txt": "as"
+  },
+  {
+   "i": 145,
+   "ini": 55.58,
+   "fim": 55.98,
+   "txt": "séries,"
+  },
+  {
+   "i": 146,
+   "ini": 56.36,
+   "fim": 56.7,
+   "txt": "estamos"
+  },
+  {
+   "i": 147,
+   "ini": 56.7,
+   "fim": 57.26,
+   "txt": "organizando"
+  },
+  {
+   "i": 148,
+   "ini": 57.26,
+   "fim": 57.38,
+   "txt": "os"
+  },
+  {
+   "i": 149,
+   "ini": 57.38,
+   "fim": 57.8,
+   "txt": "atendimentos"
+  },
+  {
+   "i": 150,
+   "ini": 57.8,
+   "fim": 58.36,
+   "txt": "com"
+  },
+  {
+   "i": 151,
+   "ini": 58.36,
+   "fim": 58.68,
+   "txt": "neste"
+  },
+  {
+   "i": 152,
+   "ini": 58.68,
+   "fim": 59.02,
+   "txt": "período."
+  },
+  {
+   "i": 153,
+   "ini": 59.76,
+   "fim": 60.04,
+   "txt": "Chame"
+  },
+  {
+   "i": 154,
+   "ini": 60.04,
+   "fim": 60.16,
+   "txt": "a"
+  },
+  {
+   "i": 155,
+   "ini": 60.16,
+   "fim": 60.2,
+   "txt": "minha"
+  },
+  {
+   "i": 156,
+   "ini": 60.2,
+   "fim": 60.72,
+   "txt": "equipe"
+  },
+  {
+   "i": 157,
+   "ini": 60.72,
+   "fim": 61.16,
+   "txt": "para"
+  },
+  {
+   "i": 158,
+   "ini": 61.16,
+   "fim": 61.64,
+   "txt": "verificar"
+  },
+  {
+   "i": 159,
+   "ini": 61.64,
+   "fim": 61.82,
+   "txt": "os"
+  },
+  {
+   "i": 160,
+   "ini": 61.82,
+   "fim": 62.14,
+   "txt": "horários."
+  },
+  {
+   "i": 161,
+   "ini": 62.76,
+   "fim": 63.1,
+   "txt": "Aguardo"
+  },
+  {
+   "i": 162,
+   "ini": 63.1,
+   "fim": 63.4,
+   "txt": "você!"
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.42,
+   "txt": "Seu filho vai entrar de férias e eu tenho uma sugestão para você, aproveite para marcar"
+  },
+  {
+   "ini": 5.42,
+   "fim": 7.6,
+   "txt": "aquela consulta ontológica que ficou para depois."
+  },
+  {
+   "ini": 8.18,
+   "fim": 12.7,
+   "txt": "Eu sou mãe, olha eles aqui, e sei como é a sua rotina."
+  },
+  {
+   "ini": 13.08,
+   "fim": 18.04,
+   "txt": "É escola, atividade, tarefa, aniversário, médica, a gente vai deixando encaixar tudo."
+  },
+  {
+   "ini": 18.78,
+   "fim": 23.94,
+   "txt": "Quando chegam as férias, finalmente temos um pouco mais de liberdade para organizar esses"
+  },
+  {
+   "ini": 23.94,
+   "fim": 24.72,
+   "txt": "compromissos."
+  },
+  {
+   "ini": 24.72,
+   "fim": 30.04,
+   "txt": "E a avaliação odontológica é importante, mesmo quando a criança não está reclamando de nada."
+  },
+  {
+   "ini": 30.46,
+   "fim": 36.12,
+   "txt": "A gente acompanha o desenvolvimento dos dentes, observa a higiene, a legíva, a mordida e orienta"
+  },
+  {
+   "ini": 36.12,
+   "fim": 38.8,
+   "txt": "os cuidados necessários para cada fase."
+  },
+  {
+   "ini": 39.2,
+   "fim": 44.32,
+   "txt": "E dependendo da avaliação, também pode ser o momento de fazer uma limpeza profissional."
+  },
+  {
+   "ini": 44.76,
+   "fim": 50.82,
+   "txt": "E geralmente a gente já faz na primeira consulta. É simples, fácil, rápido, sem dor, sem medo."
+  },
+  {
+   "ini": 50.82,
+   "fim": 56.7,
+   "txt": "Então, se a consulta do seu filho ficou pendente durante esse ano, aproveite as séries, estamos"
+  },
+  {
+   "ini": 56.7,
+   "fim": 59.02,
+   "txt": "organizando os atendimentos com neste período."
+  },
+  {
+   "ini": 59.76,
+   "fim": 62.14,
+   "txt": "Chame a minha equipe para verificar os horários."
+  },
+  {
+   "ini": 62.76,
+   "fim": 63.4,
+   "txt": "Aguardo você!"
+  }
+ ]
+}

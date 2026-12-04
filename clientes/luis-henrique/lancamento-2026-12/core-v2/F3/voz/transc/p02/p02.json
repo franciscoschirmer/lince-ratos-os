@@ -1,0 +1,307 @@
+{
+  "fonte": "F3\\voz\\p02.wav",
+  "duracao": 6.68,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 3.62,
+      "texto": "Está tendo um mercado que está crescendo muito, que é a saúde masculina.",
+      "prob_sem_fala": 0.008,
+      "logprob_medio": -0.094,
+      "palavras": [
+        {
+          "palavra": "Está",
+          "inicio": 0.0,
+          "fim": 0.1,
+          "probabilidade": 0.544
+        },
+        {
+          "palavra": "tendo",
+          "inicio": 0.1,
+          "fim": 0.38,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "um",
+          "inicio": 0.38,
+          "fim": 0.44,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "mercado",
+          "inicio": 0.44,
+          "fim": 0.94,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 0.94,
+          "fim": 1.2,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "está",
+          "inicio": 1.2,
+          "fim": 1.22,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "crescendo",
+          "inicio": 1.22,
+          "fim": 1.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "muito,",
+          "inicio": 1.7,
+          "fim": 2.0,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "que",
+          "inicio": 2.14,
+          "fim": 2.68,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "é",
+          "inicio": 2.68,
+          "fim": 2.78,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "a",
+          "inicio": 2.78,
+          "fim": 2.82,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "saúde",
+          "inicio": 2.82,
+          "fim": 3.06,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "masculina.",
+          "inicio": 3.06,
+          "fim": 3.62,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 3.64,
+      "fim": 6.54,
+      "texto": "Os homens estão cada vez procurando mais tratamento.",
+      "prob_sem_fala": 0.008,
+      "logprob_medio": -0.094,
+      "palavras": [
+        {
+          "palavra": "Os",
+          "inicio": 3.64,
+          "fim": 3.8,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "homens",
+          "inicio": 3.8,
+          "fim": 4.02,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "estão",
+          "inicio": 4.02,
+          "fim": 4.16,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "cada",
+          "inicio": 4.16,
+          "fim": 4.6,
+          "probabilidade": 0.946
+        },
+        {
+          "palavra": "vez",
+          "inicio": 4.6,
+          "fim": 4.8,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "procurando",
+          "inicio": 4.8,
+          "fim": 5.3,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "mais",
+          "inicio": 5.3,
+          "fim": 5.62,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "tratamento.",
+          "inicio": 5.62,
+          "fim": 6.54,
+          "probabilidade": 0.984
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Está",
+      "inicio": 0.0,
+      "fim": 0.1,
+      "probabilidade": 0.544
+    },
+    {
+      "palavra": "tendo",
+      "inicio": 0.1,
+      "fim": 0.38,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "um",
+      "inicio": 0.38,
+      "fim": 0.44,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "mercado",
+      "inicio": 0.44,
+      "fim": 0.94,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 0.94,
+      "fim": 1.2,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "está",
+      "inicio": 1.2,
+      "fim": 1.22,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "crescendo",
+      "inicio": 1.22,
+      "fim": 1.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "muito,",
+      "inicio": 1.7,
+      "fim": 2.0,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.14,
+      "fim": 2.68,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "é",
+      "inicio": 2.68,
+      "fim": 2.78,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "a",
+      "inicio": 2.78,
+      "fim": 2.82,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "saúde",
+      "inicio": 2.82,
+      "fim": 3.06,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "masculina.",
+      "inicio": 3.06,
+      "fim": 3.62,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "Os",
+      "inicio": 3.64,
+      "fim": 3.8,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "homens",
+      "inicio": 3.8,
+      "fim": 4.02,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "estão",
+      "inicio": 4.02,
+      "fim": 4.16,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "cada",
+      "inicio": 4.16,
+      "fim": 4.6,
+      "probabilidade": 0.946
+    },
+    {
+      "palavra": "vez",
+      "inicio": 4.6,
+      "fim": 4.8,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "procurando",
+      "inicio": 4.8,
+      "fim": 5.3,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "mais",
+      "inicio": 5.3,
+      "fim": 5.62,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "tratamento.",
+      "inicio": 5.62,
+      "fim": 6.54,
+      "probabilidade": 0.984
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.7,
+      "texto": "Está tendo um mercado que está crescendo"
+    },
+    {
+      "inicio": 1.7,
+      "fim": 3.62,
+      "texto": "muito, que é a saúde masculina."
+    },
+    {
+      "inicio": 3.64,
+      "fim": 5.62,
+      "texto": "Os homens estão cada vez procurando mais"
+    },
+    {
+      "inicio": 5.62,
+      "fim": 6.54,
+      "texto": "tratamento."
+    }
+  ]
+}

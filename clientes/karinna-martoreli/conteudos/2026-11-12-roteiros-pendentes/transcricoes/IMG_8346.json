@@ -1,0 +1,1263 @@
+{
+ "duracao": 85.77,
+ "palavras": [
+  {
+   "i": 0,
+   "ini": 0.86,
+   "fim": 1.54,
+   "txt": "Um"
+  },
+  {
+   "i": 1,
+   "ini": 1.54,
+   "fim": 2.06,
+   "txt": "dente"
+  },
+  {
+   "i": 2,
+   "ini": 2.06,
+   "fim": 2.72,
+   "txt": "quebrado"
+  },
+  {
+   "i": 3,
+   "ini": 2.72,
+   "fim": 3.08,
+   "txt": "pode"
+  },
+  {
+   "i": 4,
+   "ini": 3.08,
+   "fim": 3.34,
+   "txt": "acabar"
+  },
+  {
+   "i": 5,
+   "ini": 3.34,
+   "fim": 3.72,
+   "txt": "em"
+  },
+  {
+   "i": 6,
+   "ini": 3.72,
+   "fim": 4.52,
+   "txt": "plante"
+  },
+  {
+   "i": 7,
+   "ini": 4.52,
+   "fim": 4.64,
+   "txt": "quando"
+  },
+  {
+   "i": 8,
+   "ini": 4.64,
+   "fim": 5.02,
+   "txt": "você"
+  },
+  {
+   "i": 9,
+   "ini": 5.02,
+   "fim": 5.64,
+   "txt": "comete"
+  },
+  {
+   "i": 10,
+   "ini": 5.64,
+   "fim": 6.12,
+   "txt": "estes"
+  },
+  {
+   "i": 11,
+   "ini": 6.12,
+   "fim": 6.72,
+   "txt": "quatro"
+  },
+  {
+   "i": 12,
+   "ini": 6.72,
+   "fim": 7.44,
+   "txt": "erros"
+  },
+  {
+   "i": 13,
+   "ini": 7.44,
+   "fim": 7.64,
+   "txt": "e"
+  },
+  {
+   "i": 14,
+   "ini": 7.64,
+   "fim": 7.78,
+   "txt": "o"
+  },
+  {
+   "i": 15,
+   "ini": 7.78,
+   "fim": 8.08,
+   "txt": "mais"
+  },
+  {
+   "i": 16,
+   "ini": 8.08,
+   "fim": 8.7,
+   "txt": "perigoso"
+  },
+  {
+   "i": 17,
+   "ini": 8.7,
+   "fim": 9.08,
+   "txt": "parece"
+  },
+  {
+   "i": 18,
+   "ini": 9.08,
+   "fim": 9.4,
+   "txt": "ser"
+  },
+  {
+   "i": 19,
+   "ini": 9.4,
+   "fim": 9.48,
+   "txt": "a"
+  },
+  {
+   "i": 20,
+   "ini": 9.48,
+   "fim": 9.94,
+   "txt": "solução"
+  },
+  {
+   "i": 21,
+   "ini": 9.94,
+   "fim": 10.82,
+   "txt": "mais"
+  },
+  {
+   "i": 22,
+   "ini": 10.82,
+   "fim": 11.44,
+   "txt": "rápida."
+  },
+  {
+   "i": 23,
+   "ini": 12.02,
+   "fim": 12.16,
+   "txt": "O"
+  },
+  {
+   "i": 24,
+   "ini": 12.16,
+   "fim": 12.5,
+   "txt": "primeiro"
+  },
+  {
+   "i": 25,
+   "ini": 12.5,
+   "fim": 12.88,
+   "txt": "erro"
+  },
+  {
+   "i": 26,
+   "ini": 12.88,
+   "fim": 12.98,
+   "txt": "é"
+  },
+  {
+   "i": 27,
+   "ini": 12.98,
+   "fim": 13.3,
+   "txt": "continuar"
+  },
+  {
+   "i": 28,
+   "ini": 13.3,
+   "fim": 13.9,
+   "txt": "mastigando"
+  },
+  {
+   "i": 29,
+   "ini": 13.9,
+   "fim": 14.22,
+   "txt": "sobre"
+  },
+  {
+   "i": 30,
+   "ini": 14.22,
+   "fim": 14.48,
+   "txt": "aquele"
+  },
+  {
+   "i": 31,
+   "ini": 14.48,
+   "fim": 14.92,
+   "txt": "dente,"
+  },
+  {
+   "i": 32,
+   "ini": 15.22,
+   "fim": 15.54,
+   "txt": "porque"
+  },
+  {
+   "i": 33,
+   "ini": 15.54,
+   "fim": 15.76,
+   "txt": "ele"
+  },
+  {
+   "i": 34,
+   "ini": 15.76,
+   "fim": 16.14,
+   "txt": "ainda"
+  },
+  {
+   "i": 35,
+   "ini": 16.14,
+   "fim": 16.34,
+   "txt": "não"
+  },
+  {
+   "i": 36,
+   "ini": 16.34,
+   "fim": 16.72,
+   "txt": "começou"
+  },
+  {
+   "i": 37,
+   "ini": 16.72,
+   "fim": 16.96,
+   "txt": "a"
+  },
+  {
+   "i": 38,
+   "ini": 16.96,
+   "fim": 17.16,
+   "txt": "doer."
+  },
+  {
+   "i": 39,
+   "ini": 17.74,
+   "fim": 17.84,
+   "txt": "O"
+  },
+  {
+   "i": 40,
+   "ini": 17.84,
+   "fim": 18.36,
+   "txt": "segundo"
+  },
+  {
+   "i": 41,
+   "ini": 18.36,
+   "fim": 18.84,
+   "txt": "é"
+  },
+  {
+   "i": 42,
+   "ini": 18.84,
+   "fim": 19.16,
+   "txt": "esperar"
+  },
+  {
+   "i": 43,
+   "ini": 19.16,
+   "fim": 19.52,
+   "txt": "alguns"
+  },
+  {
+   "i": 44,
+   "ini": 19.52,
+   "fim": 20.02,
+   "txt": "dias"
+  },
+  {
+   "i": 45,
+   "ini": 20.02,
+   "fim": 20.28,
+   "txt": "para"
+  },
+  {
+   "i": 46,
+   "ini": 20.28,
+   "fim": 20.48,
+   "txt": "ver"
+  },
+  {
+   "i": 47,
+   "ini": 20.48,
+   "fim": 20.6,
+   "txt": "se"
+  },
+  {
+   "i": 48,
+   "ini": 20.6,
+   "fim": 20.82,
+   "txt": "aquela"
+  },
+  {
+   "i": 49,
+   "ini": 20.82,
+   "fim": 21.34,
+   "txt": "parte"
+  },
+  {
+   "i": 50,
+   "ini": 21.34,
+   "fim": 22.02,
+   "txt": "quebrada"
+  },
+  {
+   "i": 51,
+   "ini": 22.02,
+   "fim": 22.82,
+   "txt": "para"
+  },
+  {
+   "i": 52,
+   "ini": 22.82,
+   "fim": 23.02,
+   "txt": "de"
+  },
+  {
+   "i": 53,
+   "ini": 23.02,
+   "fim": 23.34,
+   "txt": "incomodar"
+  },
+  {
+   "i": 54,
+   "ini": 23.34,
+   "fim": 23.92,
+   "txt": "sozinha."
+  },
+  {
+   "i": 55,
+   "ini": 24.44,
+   "fim": 24.54,
+   "txt": "O"
+  },
+  {
+   "i": 56,
+   "ini": 24.54,
+   "fim": 25.32,
+   "txt": "terceiro"
+  },
+  {
+   "i": 57,
+   "ini": 25.32,
+   "fim": 25.44,
+   "txt": "é"
+  },
+  {
+   "i": 58,
+   "ini": 25.44,
+   "fim": 25.66,
+   "txt": "pensar"
+  },
+  {
+   "i": 59,
+   "ini": 25.66,
+   "fim": 25.88,
+   "txt": "que"
+  },
+  {
+   "i": 60,
+   "ini": 25.88,
+   "fim": 26.08,
+   "txt": "como"
+  },
+  {
+   "i": 61,
+   "ini": 26.08,
+   "fim": 26.44,
+   "txt": "quebrou"
+  },
+  {
+   "i": 62,
+   "ini": 26.44,
+   "fim": 26.68,
+   "txt": "apenas"
+  },
+  {
+   "i": 63,
+   "ini": 26.68,
+   "fim": 26.9,
+   "txt": "um"
+  },
+  {
+   "i": 64,
+   "ini": 26.9,
+   "fim": 27.8,
+   "txt": "pedacinho,"
+  },
+  {
+   "i": 65,
+   "ini": 27.96,
+   "fim": 28.02,
+   "txt": "não"
+  },
+  {
+   "i": 66,
+   "ini": 28.02,
+   "fim": 28.24,
+   "txt": "existe"
+  },
+  {
+   "i": 67,
+   "ini": 28.24,
+   "fim": 28.78,
+   "txt": "risco"
+  },
+  {
+   "i": 68,
+   "ini": 28.78,
+   "fim": 28.9,
+   "txt": "de"
+  },
+  {
+   "i": 69,
+   "ini": 28.9,
+   "fim": 29.26,
+   "txt": "afratura"
+  },
+  {
+   "i": 70,
+   "ini": 29.26,
+   "fim": 29.34,
+   "txt": "para"
+  },
+  {
+   "i": 71,
+   "ini": 29.34,
+   "fim": 29.84,
+   "txt": "avançar."
+  },
+  {
+   "i": 72,
+   "ini": 30.24,
+   "fim": 30.54,
+   "txt": "E"
+  },
+  {
+   "i": 73,
+   "ini": 30.54,
+   "fim": 30.66,
+   "txt": "o"
+  },
+  {
+   "i": 74,
+   "ini": 30.66,
+   "fim": 31.02,
+   "txt": "quarto,"
+  },
+  {
+   "i": 75,
+   "ini": 31.18,
+   "fim": 31.28,
+   "txt": "que"
+  },
+  {
+   "i": 76,
+   "ini": 31.28,
+   "fim": 31.52,
+   "txt": "parece"
+  },
+  {
+   "i": 77,
+   "ini": 31.52,
+   "fim": 31.78,
+   "txt": "ser"
+  },
+  {
+   "i": 78,
+   "ini": 31.78,
+   "fim": 31.86,
+   "txt": "a"
+  },
+  {
+   "i": 79,
+   "ini": 31.86,
+   "fim": 32.2,
+   "txt": "solução"
+  },
+  {
+   "i": 80,
+   "ini": 32.2,
+   "fim": 32.5,
+   "txt": "mais"
+  },
+  {
+   "i": 81,
+   "ini": 32.5,
+   "fim": 33.12,
+   "txt": "rápida,"
+  },
+  {
+   "i": 82,
+   "ini": 33.5,
+   "fim": 33.62,
+   "txt": "é"
+  },
+  {
+   "i": 83,
+   "ini": 33.62,
+   "fim": 34.02,
+   "txt": "decidir"
+  },
+  {
+   "i": 84,
+   "ini": 34.02,
+   "fim": 34.18,
+   "txt": "pela"
+  },
+  {
+   "i": 85,
+   "ini": 34.18,
+   "fim": 34.84,
+   "txt": "extração"
+  },
+  {
+   "i": 86,
+   "ini": 35.34,
+   "fim": 35.72,
+   "txt": "e"
+  },
+  {
+   "i": 87,
+   "ini": 35.72,
+   "fim": 36.76,
+   "txt": "pelo"
+  },
+  {
+   "i": 88,
+   "ini": 36.76,
+   "fim": 37.26,
+   "txt": "implante."
+  },
+  {
+   "i": 89,
+   "ini": 37.7,
+   "fim": 38.1,
+   "txt": "Antes"
+  },
+  {
+   "i": 90,
+   "ini": 38.1,
+   "fim": 38.26,
+   "txt": "de"
+  },
+  {
+   "i": 91,
+   "ini": 38.26,
+   "fim": 38.7,
+   "txt": "avaliar"
+  },
+  {
+   "i": 92,
+   "ini": 38.7,
+   "fim": 38.92,
+   "txt": "esse"
+  },
+  {
+   "i": 93,
+   "ini": 38.92,
+   "fim": 39.46,
+   "txt": "dente,"
+  },
+  {
+   "i": 94,
+   "ini": 39.64,
+   "fim": 40.16,
+   "txt": "ainda"
+  },
+  {
+   "i": 95,
+   "ini": 40.16,
+   "fim": 40.54,
+   "txt": "pode"
+  },
+  {
+   "i": 96,
+   "ini": 40.54,
+   "fim": 40.86,
+   "txt": "ser"
+  },
+  {
+   "i": 97,
+   "ini": 40.86,
+   "fim": 41.56,
+   "txt": "preservado."
+  },
+  {
+   "i": 98,
+   "ini": 42.18,
+   "fim": 42.44,
+   "txt": "Um"
+  },
+  {
+   "i": 99,
+   "ini": 42.44,
+   "fim": 42.78,
+   "txt": "dente"
+  },
+  {
+   "i": 100,
+   "ini": 42.78,
+   "fim": 43.32,
+   "txt": "quebrado"
+  },
+  {
+   "i": 101,
+   "ini": 43.32,
+   "fim": 43.54,
+   "txt": "não"
+  },
+  {
+   "i": 102,
+   "ini": 43.54,
+   "fim": 43.72,
+   "txt": "é"
+  },
+  {
+   "i": 103,
+   "ini": 43.72,
+   "fim": 44.5,
+   "txt": "automaticamente"
+  },
+  {
+   "i": 104,
+   "ini": 44.5,
+   "fim": 44.62,
+   "txt": "um"
+  },
+  {
+   "i": 105,
+   "ini": 44.62,
+   "fim": 44.76,
+   "txt": "dente"
+  },
+  {
+   "i": 106,
+   "ini": 44.76,
+   "fim": 45.4,
+   "txt": "perdido,"
+  },
+  {
+   "i": 107,
+   "ini": 45.48,
+   "fim": 45.92,
+   "txt": "precisamos"
+  },
+  {
+   "i": 108,
+   "ini": 45.92,
+   "fim": 46.3,
+   "txt": "entender"
+  },
+  {
+   "i": 109,
+   "ini": 46.3,
+   "fim": 46.66,
+   "txt": "onde"
+  },
+  {
+   "i": 110,
+   "ini": 46.66,
+   "fim": 47.08,
+   "txt": "aconteceu"
+  },
+  {
+   "i": 111,
+   "ini": 47.08,
+   "fim": 47.2,
+   "txt": "a"
+  },
+  {
+   "i": 112,
+   "ini": 47.2,
+   "fim": 47.52,
+   "txt": "fratura,"
+  },
+  {
+   "i": 113,
+   "ini": 47.7,
+   "fim": 47.76,
+   "txt": "se"
+  },
+  {
+   "i": 114,
+   "ini": 47.76,
+   "fim": 47.86,
+   "txt": "a"
+  },
+  {
+   "i": 115,
+   "ini": 47.86,
+   "fim": 48.08,
+   "txt": "raiz"
+  },
+  {
+   "i": 116,
+   "ini": 48.08,
+   "fim": 48.26,
+   "txt": "foi"
+  },
+  {
+   "i": 117,
+   "ini": 48.26,
+   "fim": 48.9,
+   "txt": "atingida,"
+  },
+  {
+   "i": 118,
+   "ini": 49.44,
+   "fim": 49.92,
+   "txt": "como"
+  },
+  {
+   "i": 119,
+   "ini": 49.92,
+   "fim": 50.46,
+   "txt": "está"
+  },
+  {
+   "i": 120,
+   "ini": 50.46,
+   "fim": 50.9,
+   "txt": "o"
+  },
+  {
+   "i": 121,
+   "ini": 50.9,
+   "fim": 51.54,
+   "txt": "suporte"
+  },
+  {
+   "i": 122,
+   "ini": 51.54,
+   "fim": 52.8,
+   "txt": "e"
+  },
+  {
+   "i": 123,
+   "ini": 52.8,
+   "fim": 53.22,
+   "txt": "quanto"
+  },
+  {
+   "i": 124,
+   "ini": 53.22,
+   "fim": 53.44,
+   "txt": "de"
+  },
+  {
+   "i": 125,
+   "ini": 53.44,
+   "fim": 54.0,
+   "txt": "estrutura"
+  },
+  {
+   "i": 126,
+   "ini": 54.0,
+   "fim": 54.54,
+   "txt": "ainda"
+  },
+  {
+   "i": 127,
+   "ini": 54.54,
+   "fim": 55.12,
+   "txt": "existe."
+  },
+  {
+   "i": 128,
+   "ini": 55.12,
+   "fim": 56.18,
+   "txt": "Dependendo"
+  },
+  {
+   "i": 129,
+   "ini": 56.18,
+   "fim": 56.36,
+   "txt": "do"
+  },
+  {
+   "i": 130,
+   "ini": 56.36,
+   "fim": 56.58,
+   "txt": "caso,"
+  },
+  {
+   "i": 131,
+   "ini": 56.76,
+   "fim": 56.88,
+   "txt": "este"
+  },
+  {
+   "i": 132,
+   "ini": 56.88,
+   "fim": 57.14,
+   "txt": "dente"
+  },
+  {
+   "i": 133,
+   "ini": 57.14,
+   "fim": 57.4,
+   "txt": "pode"
+  },
+  {
+   "i": 134,
+   "ini": 57.4,
+   "fim": 57.76,
+   "txt": "receber"
+  },
+  {
+   "i": 135,
+   "ini": 57.76,
+   "fim": 57.96,
+   "txt": "uma"
+  },
+  {
+   "i": 136,
+   "ini": 57.96,
+   "fim": 58.74,
+   "txt": "restauração,"
+  },
+  {
+   "i": 137,
+   "ini": 58.9,
+   "fim": 58.98,
+   "txt": "uma"
+  },
+  {
+   "i": 138,
+   "ini": 58.98,
+   "fim": 60.16,
+   "txt": "reconstrução,"
+  },
+  {
+   "i": 139,
+   "ini": 60.68,
+   "fim": 60.82,
+   "txt": "uma"
+  },
+  {
+   "i": 140,
+   "ini": 60.82,
+   "fim": 61.32,
+   "txt": "coroa"
+  },
+  {
+   "i": 141,
+   "ini": 61.32,
+   "fim": 61.54,
+   "txt": "ou"
+  },
+  {
+   "i": 142,
+   "ini": 61.54,
+   "fim": 61.82,
+   "txt": "outro"
+  },
+  {
+   "i": 143,
+   "ini": 61.82,
+   "fim": 62.38,
+   "txt": "tratamento."
+  },
+  {
+   "i": 144,
+   "ini": 63.02,
+   "fim": 63.32,
+   "txt": "Quando"
+  },
+  {
+   "i": 145,
+   "ini": 63.32,
+   "fim": 63.46,
+   "txt": "ele"
+  },
+  {
+   "i": 146,
+   "ini": 63.46,
+   "fim": 64.04,
+   "txt": "realmente"
+  },
+  {
+   "i": 147,
+   "ini": 64.04,
+   "fim": 64.36,
+   "txt": "não"
+  },
+  {
+   "i": 148,
+   "ini": 64.36,
+   "fim": 64.6,
+   "txt": "pode"
+  },
+  {
+   "i": 149,
+   "ini": 64.6,
+   "fim": 64.82,
+   "txt": "ser"
+  },
+  {
+   "i": 150,
+   "ini": 64.82,
+   "fim": 65.38,
+   "txt": "mantido,"
+  },
+  {
+   "i": 151,
+   "ini": 65.74,
+   "fim": 65.78,
+   "txt": "o"
+  },
+  {
+   "i": 152,
+   "ini": 65.78,
+   "fim": 66.42,
+   "txt": "implante"
+  },
+  {
+   "i": 153,
+   "ini": 66.42,
+   "fim": 67.0,
+   "txt": "passa"
+  },
+  {
+   "i": 154,
+   "ini": 67.0,
+   "fim": 67.16,
+   "txt": "a"
+  },
+  {
+   "i": 155,
+   "ini": 67.16,
+   "fim": 67.28,
+   "txt": "ser"
+  },
+  {
+   "i": 156,
+   "ini": 67.28,
+   "fim": 67.46,
+   "txt": "uma"
+  },
+  {
+   "i": 157,
+   "ini": 67.46,
+   "fim": 68.22,
+   "txt": "excelente"
+  },
+  {
+   "i": 158,
+   "ini": 68.22,
+   "fim": 69.16,
+   "txt": "possibilidade."
+  },
+  {
+   "i": 159,
+   "ini": 69.64,
+   "fim": 69.86,
+   "txt": "Se"
+  },
+  {
+   "i": 160,
+   "ini": 69.86,
+   "fim": 70.02,
+   "txt": "o"
+  },
+  {
+   "i": 161,
+   "ini": 70.02,
+   "fim": 70.14,
+   "txt": "seu"
+  },
+  {
+   "i": 162,
+   "ini": 70.14,
+   "fim": 70.42,
+   "txt": "dente"
+  },
+  {
+   "i": 163,
+   "ini": 70.42,
+   "fim": 70.96,
+   "txt": "quebrou,"
+  },
+  {
+   "i": 164,
+   "ini": 71.48,
+   "fim": 71.78,
+   "txt": "não"
+  },
+  {
+   "i": 165,
+   "ini": 71.78,
+   "fim": 72.6,
+   "txt": "escolhe"
+  },
+  {
+   "i": 166,
+   "ini": 72.6,
+   "fim": 72.66,
+   "txt": "o"
+  },
+  {
+   "i": 167,
+   "ini": 72.66,
+   "fim": 73.2,
+   "txt": "tratamento,"
+  },
+  {
+   "i": 168,
+   "ini": 73.68,
+   "fim": 74.36,
+   "txt": "antes"
+  },
+  {
+   "i": 169,
+   "ini": 74.36,
+   "fim": 74.56,
+   "txt": "de"
+  },
+  {
+   "i": 170,
+   "ini": 74.56,
+   "fim": 74.94,
+   "txt": "saber"
+  },
+  {
+   "i": 171,
+   "ini": 74.94,
+   "fim": 75.62,
+   "txt": "quanto"
+  },
+  {
+   "i": 172,
+   "ini": 75.62,
+   "fim": 76.02,
+   "txt": "dele"
+  },
+  {
+   "i": 173,
+   "ini": 76.02,
+   "fim": 76.16,
+   "txt": "ainda"
+  },
+  {
+   "i": 174,
+   "ini": 76.16,
+   "fim": 76.48,
+   "txt": "pode"
+  },
+  {
+   "i": 175,
+   "ini": 76.48,
+   "fim": 76.74,
+   "txt": "ser"
+  },
+  {
+   "i": 176,
+   "ini": 76.74,
+   "fim": 77.44,
+   "txt": "preservado."
+  },
+  {
+   "i": 177,
+   "ini": 77.44,
+   "fim": 78.34,
+   "txt": "agente"
+  },
+  {
+   "i": 178,
+   "ini": 78.34,
+   "fim": 78.5,
+   "txt": "uma"
+  },
+  {
+   "i": 179,
+   "ini": 78.5,
+   "fim": 79.0,
+   "txt": "avaliação"
+  },
+  {
+   "i": 180,
+   "ini": 79.0,
+   "fim": 79.46,
+   "txt": "pelo"
+  },
+  {
+   "i": 181,
+   "ini": 79.46,
+   "fim": 79.76,
+   "txt": "link"
+  },
+  {
+   "i": 182,
+   "ini": 79.76,
+   "fim": 79.94,
+   "txt": "da"
+  },
+  {
+   "i": 183,
+   "ini": 79.94,
+   "fim": 80.16,
+   "txt": "bio."
+  },
+  {
+   "i": 184,
+   "ini": 80.42,
+   "fim": 80.48,
+   "txt": "Eu"
+  },
+  {
+   "i": 185,
+   "ini": 80.48,
+   "fim": 80.6,
+   "txt": "sou"
+  },
+  {
+   "i": 186,
+   "ini": 80.6,
+   "fim": 80.96,
+   "txt": "Karina"
+  },
+  {
+   "i": 187,
+   "ini": 80.96,
+   "fim": 81.28,
+   "txt": "Morim,"
+  },
+  {
+   "i": 188,
+   "ini": 81.46,
+   "fim": 82.06,
+   "txt": "dentista"
+  },
+  {
+   "i": 189,
+   "ini": 82.06,
+   "fim": 82.26,
+   "txt": "e"
+  },
+  {
+   "i": 190,
+   "ini": 82.26,
+   "fim": 83.18,
+   "txt": "plantodontista"
+  },
+  {
+   "i": 191,
+   "ini": 83.18,
+   "fim": 83.7,
+   "txt": "no"
+  },
+  {
+   "i": 192,
+   "ini": 83.7,
+   "fim": 84.04,
+   "txt": "Brooklyn,"
+  },
+  {
+   "i": 193,
+   "ini": 84.34,
+   "fim": 84.44,
+   "txt": "em"
+  },
+  {
+   "i": 194,
+   "ini": 84.44,
+   "fim": 84.58,
+   "txt": "São"
+  },
+  {
+   "i": 195,
+   "ini": 84.58,
+   "fim": 84.96,
+   "txt": "Paulo."
+  }
+ ],
+ "segmentos": [
+  {
+   "ini": 0.86,
+   "fim": 8.7,
+   "txt": "Um dente quebrado pode acabar em plante quando você comete estes quatro erros e o mais perigoso"
+  },
+  {
+   "ini": 8.7,
+   "fim": 11.44,
+   "txt": "parece ser a solução mais rápida."
+  },
+  {
+   "ini": 12.02,
+   "fim": 16.72,
+   "txt": "O primeiro erro é continuar mastigando sobre aquele dente, porque ele ainda não começou"
+  },
+  {
+   "ini": 16.72,
+   "fim": 17.16,
+   "txt": "a doer."
+  },
+  {
+   "ini": 17.74,
+   "fim": 23.34,
+   "txt": "O segundo é esperar alguns dias para ver se aquela parte quebrada para de incomodar"
+  },
+  {
+   "ini": 23.34,
+   "fim": 23.92,
+   "txt": "sozinha."
+  },
+  {
+   "ini": 24.44,
+   "fim": 29.26,
+   "txt": "O terceiro é pensar que como quebrou apenas um pedacinho, não existe risco de afratura"
+  },
+  {
+   "ini": 29.26,
+   "fim": 34.84,
+   "txt": "para avançar. E o quarto, que parece ser a solução mais rápida, é decidir pela extração"
+  },
+  {
+   "ini": 35.54,
+   "fim": 37.26,
+   "txt": "e pelo implante."
+  },
+  {
+   "ini": 37.7,
+   "fim": 44.5,
+   "txt": "Antes de avaliar esse dente, ainda pode ser preservado. Um dente quebrado não é automaticamente"
+  },
+  {
+   "ini": 44.5,
+   "fim": 48.9,
+   "txt": "um dente perdido, precisamos entender onde aconteceu a fratura, se a raiz foi atingida,"
+  },
+  {
+   "ini": 49.44,
+   "fim": 55.12,
+   "txt": "como está o suporte e quanto de estrutura ainda existe."
+  },
+  {
+   "ini": 55.12,
+   "fim": 62.38,
+   "txt": "Dependendo do caso, este dente pode receber uma restauração, uma reconstrução, uma coroa ou outro tratamento."
+  },
+  {
+   "ini": 63.02,
+   "fim": 69.16,
+   "txt": "Quando ele realmente não pode ser mantido, o implante passa a ser uma excelente possibilidade."
+  },
+  {
+   "ini": 69.64,
+   "fim": 77.44,
+   "txt": "Se o seu dente quebrou, não escolhe o tratamento, antes de saber quanto dele ainda pode ser preservado."
+  },
+  {
+   "ini": 77.44,
+   "fim": 84.96,
+   "txt": "agente uma avaliação pelo link da bio. Eu sou Karina Morim, dentista e plantodontista no Brooklyn, em São Paulo."
+  }
+ ]
+}

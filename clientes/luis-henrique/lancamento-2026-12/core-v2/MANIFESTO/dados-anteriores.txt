@@ -1,0 +1,43 @@
+# pm_manifesto · duração antiga 43.4 s
+
+## fala m01.wav (antiga t=0.350, dur=5.295) → MANIFESTO\voz\m01.wav
+   O@0.00 homem@0.12 está@0.38 cada@0.52 vez@0.67 procurando@0.77 mais@1.21 a@1.41 sua@1.57 saúde.@1.71 A@2.26 saúde@2.37 estética,@2.55 a@3.21 saúde@3.34 de@3.74 uma@4.58 forma@4.62 geral.@4.80
+
+## fala m02.wav (antiga t=5.945, dur=8.091) → MANIFESTO\voz\m02.wav
+   Imagine@0.00 ter@0.61 um@0.89 aumento@1.19 desse@1.56 público@1.84 que@2.24 você@2.44 não@2.68 tem@2.86 normalmente@3.15 no@3.54 consultório@3.81 e,@4.32 além@4.59 desse@4.93 público,@5.22 ter@5.78 uma@5.86 esteira@5.98 de@6.33 procedimentos@6.45 para@7.19 realizar@7.43 com@7.68 eles.@7.90
+
+## fala m03.wav (antiga t=14.336, dur=5.594) → MANIFESTO\voz\m03.wav
+   Então,@0.00 o@0.23 paciente@0.29 roda@0.61 aqui@1.26 no@1.56 seu@1.69 consultório,@2.43 Emagrece,@3.18 faz@3.69 a@3.81 parte@3.89 hormonal,@4.08 faz@4.76 um@4.95 procedimento.@5.07
+
+## fala m04.wav (antiga t=20.480, dur=7.939) → MANIFESTO\voz\m04.wav
+   criar@0.09 um@0.45 ecossistema@0.66 nesse@1.44 seu@1.84 consultório,@2.95 onde@3.45 o@3.61 paciente@3.69 chega@4.07 por@4.49 um@4.66 procedimento,@4.77 causa@5.89 uma@6.22 fidelização,@6.40 ele@7.08 traz@7.14 recorrência.@7.41
+
+## fala p07.wav (antiga t=29.338, dur=2.818) → MANIFESTO\voz\p07.wav
+   Então,@0.10 são@0.26 procedimentos@0.45 que@0.95 vão@1.11 transformar@1.39 o@2.03 seu@2.20 consultório.@2.34
+
+## fala p09.wav (antiga t=32.356, dur=6.144) → MANIFESTO\voz\p09.wav
+   Pra@0.00 poder@0.58 fazer@0.92 você@1.16 se@1.42 tornar@1.62 o@1.89 doutor@2.15 potência@2.53 da@3.07 sua@3.21 região.@3.37 É@3.83 como@3.89 eu@4.01 sou@4.11 conhecido@4.17 lá@4.73 na@4.97 região,@5.07 o@5.47 doutor@5.49 potência,@5.70
+
+## shots antigos (referência dos arquivos)
+   A001_08281750_C673.mp4  in=0.0  t=0.0  dur=3.37  grade=pb
+   IMG_1486.mp4  in=8.0  t=3.1  dur=2.845  grade=pb
+   IMG_1464.mp4  in=4.0  t=5.945  dur=2.67  grade=pb
+   IMG_1457.mp4  in=0.0  t=8.345  dur=1.6  grade=pb
+   IMG_1461.mp4  in=13.0  t=9.945  dur=2.47  grade=pb
+   A001_08281752_C679.mp4  in=2.0  t=12.145  dur=2.141  grade=pb
+   A001_08281805_C691.mp4  in=8.0  t=14.286  dur=2.47  grade=pb
+   A001_08281806_C694.mp4  in=5.0  t=16.486  dur=2.0  grade=pb
+   A001_08281806_C693.mp4  in=0.0  t=18.486  dur=1.444  grade=pb
+   IMG_1512.mp4  in=0.0  t=22.273  dur=2.3  grade=pb
+   IMG_1512.mp4  in=2.3  t=24.573  dur=1.615  grade=pb
+   IMG_1512.mp4  in=6.5  t=26.188  dur=3.0  grade=pb2cor
+   A001_08281929_C729.mp4  in=0.0  t=29.188  dur=3.388  grade=cor
+   A001_08281912_C713.mp4  in=1.0  t=32.306  dur=2.4  grade=cor
+   A001_08281934_C734.mp4  in=25.0  t=34.706  dur=4.694  grade=cor
+
+## textos antigos
+    {'tipo': 'fita', 't': 11.923, 'dur': 2.313, 'y': 1300, 'itens': ['emagrecimento', 'reposição hormonal', 'estética íntima', 'saúde sexual', 'procedimentos']}
+    {'tipo': 'sequencia', 't': 17.419, 'dur': 2.511, 'y': 1000, 'itens': [{'txt': 'emagrecimento', 't': 17.519}, {'txt': 'hormonal', 't': 18.421}, {'txt': 'procedimento', 't': 19.403}]}
+    {'tipo': 'titulo', 'preto': True, 't': 20.48, 'dur': 1.793, 'y': 900, 'linhas': [{'txt': 'é criar um', 'estilo': 'italico', 'tam': 96, 't': 20.48}, {'txt': 'ECOSSISTEMA', 'estilo': 'caixa', 'tam': 196, 't': 21.141}]}
+    {'tipo': 'titulo', 't': 30.675, 'dur': 1.631, 'y': 560, 'linhas': [{'txt': 'TRANSFORMAR', 'estilo': 'caixa', 't': 30.675}, {'txt': 'o seu consultório', 'estilo': 'italico', 'tam': 104, 't': 31.493}]}
+    {'tipo': 'titulo', 't': 37.742, 'dur': 1.558, 'y': 860, 'fundo': 0.3, 'linhas': [{'txt': 'O DOUTOR', 'estilo': 'caixa', 'tam': 150, 't': 37.742}, {'txt': 'potência', 'estilo': 'italico', 'tam': 190, 't': 38.011, 'margem': -10}, {'txt': 'da sua região', 'estilo': 'espacado', 't': 38.59, 'margem': 18}]}

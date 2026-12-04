@@ -1,0 +1,167 @@
+{
+  "fonte": "MEDICAS\\voz\\p01.wav",
+  "duracao": 6.0,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 5.9,
+      "texto": "quem deseja ter algum aumento do paciente masculino no seu consultório.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.067,
+      "palavras": [
+        {
+          "palavra": "quem",
+          "inicio": 0.0,
+          "fim": 0.12,
+          "probabilidade": 0.449
+        },
+        {
+          "palavra": "deseja",
+          "inicio": 0.12,
+          "fim": 1.4,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "ter",
+          "inicio": 1.4,
+          "fim": 2.0,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "algum",
+          "inicio": 2.0,
+          "fim": 2.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 2.7,
+          "fim": 3.6,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "do",
+          "inicio": 3.6,
+          "fim": 3.94,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "paciente",
+          "inicio": 3.94,
+          "fim": 4.76,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "masculino",
+          "inicio": 4.76,
+          "fim": 5.28,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "no",
+          "inicio": 5.28,
+          "fim": 5.32,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "seu",
+          "inicio": 5.32,
+          "fim": 5.44,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "consultório.",
+          "inicio": 5.44,
+          "fim": 5.9,
+          "probabilidade": 1.0
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "quem",
+      "inicio": 0.0,
+      "fim": 0.12,
+      "probabilidade": 0.449
+    },
+    {
+      "palavra": "deseja",
+      "inicio": 0.12,
+      "fim": 1.4,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "ter",
+      "inicio": 1.4,
+      "fim": 2.0,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "algum",
+      "inicio": 2.0,
+      "fim": 2.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 2.7,
+      "fim": 3.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "do",
+      "inicio": 3.6,
+      "fim": 3.94,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "paciente",
+      "inicio": 3.94,
+      "fim": 4.76,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "masculino",
+      "inicio": 4.76,
+      "fim": 5.28,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "no",
+      "inicio": 5.28,
+      "fim": 5.32,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "seu",
+      "inicio": 5.32,
+      "fim": 5.44,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "consultório.",
+      "inicio": 5.44,
+      "fim": 5.9,
+      "probabilidade": 1.0
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 4.76,
+      "texto": "quem deseja ter algum aumento do paciente"
+    },
+    {
+      "inicio": 4.76,
+      "fim": 5.9,
+      "texto": "masculino no seu consultório."
+    }
+  ]
+}

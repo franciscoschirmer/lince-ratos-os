@@ -1,0 +1,43 @@
+# pm_prova · duração antiga 36.922 s
+
+## fala q01.wav (antiga t=0.000, dur=2.324) → PROVA\voz\q01.wav
+   Acabamos@0.63 de@0.98 palestrar@1.06 aqui@1.50 no@1.66 Core.@1.80
+
+## fala q02.wav (antiga t=2.774, dur=6.662) → PROVA\voz\q02.wav
+   Então@0.00 hoje@0.12 estamos@0.28 aqui@0.48 com@0.71 mais@0.91 de@1.11 200@1.27 médicos@1.67 aprendendo@2.30 a@3.02 tratar@3.12 a@3.46 obesidade@3.79 e@4.31 resolvendo@4.67 a@5.48 disfunção@5.74 erétil@6.12 desses@6.39 pacientes.@6.55
+
+## fala q03.wav (antiga t=9.736, dur=3.564) → PROVA\voz\q03.wav
+   Então,@0.00 pode@0.24 tirar@0.34 essa@0.54 foto@0.70 aqui@1.41 desse@1.59 slide,@1.91 que@2.58 é@2.64 como@2.74 eu@2.90 faço.@3.02
+
+## fala p08.wav (antiga t=18.300, dur=7.328) → PROVA\voz\p08.wav
+   A@0.00 potência@0.63 médica@0.90 é@1.23 uma@1.50 formação,@1.95 uma@3.26 aceleração@3.39 de@3.91 resultados@4.00 na@4.38 saúde@4.74 sexual@5.27 masculina@5.79 e@6.32 na@6.48 estética@6.56 íntima@6.95
+
+## fala p09.wav (antiga t=25.878, dur=6.144) → PROVA\voz\p09.wav
+   Pra@0.00 poder@0.58 fazer@0.92 você@1.16 se@1.42 tornar@1.62 o@1.89 doutor@2.15 potência@2.53 da@3.07 sua@3.21 região.@3.37 É@3.83 como@3.89 eu@4.01 sou@4.11 conhecido@4.17 lá@4.73 na@4.97 região,@5.07 o@5.47 doutor@5.49 potência,@5.70
+
+## shots antigos (referência dos arquivos)
+   A001_08281941_C737.mp4  in=6.1  t=0.0  dur=2.524  grade=cor
+   A001_08281941_C737.mp4  in=29.75  t=2.524  dur=1.471  grade=cor
+   A001_08281929_C729.mp4  in=0.0  t=3.995  dur=1.75  grade=cor
+   A001_08281929_C729.mp4  in=3.0  t=5.745  dur=1.5  grade=cor
+   A001_08281934_C734.mp4  in=2.0  t=5.745  dur=1.5  grade=cor
+   A001_08281929_C729.mp4  in=6.5  t=7.245  dur=1.3  grade=cor
+   A001_08281934_C734.mp4  in=5.0  t=7.245  dur=1.3  grade=cor
+   A001_08281931_C733.mp4  in=2.0  t=7.245  dur=1.3  grade=cor
+   A001_08281941_C737.mp4  in=33.0  t=7.245  dur=1.3  grade=cor
+   A001_08281931_C733.mp4  in=4.5  t=8.545  dur=1.411  grade=cor
+   A001_08281931_C733.mp4  in=9.0  t=9.686  dur=3.914  grade=cor
+   A001_08281944_C738.mp4  in=0.0  t=13.6  dur=2.57  grade=cor
+   A001_08281759_C685.mp4  in=2.0  t=15.9  dur=2.3  grade=cor
+   A001_08281913_C716.mp4  in=2.0  t=18.2  dur=3.47  grade=cor
+   A001_08281908_C707.mp4  in=0.0  t=21.4  dur=4.428  grade=cor
+   A001_08281934_C734.mp4  in=30.0  t=25.828  dur=5.706  grade=cor
+   A001_08281802_C689.mp4  in=2.0  t=31.264  dur=1.658  grade=cor
+
+## textos antigos
+    {'tipo': 'tag', 'texto': 'CORE · 28/08 · palestra', 't': 0.25, 'dur': 2.224, 'pos': 'esq'}
+    {'tipo': 'conta', 't': 3.995, 'dur': 1.75, 'valor': 200, 'dur_conta': 0.7, 'prefixo': '+', 'rotulo1': 'MÉDICOS', 'rotulo2': 'NA PLATEIA', 'semente': 5, 'cor2': 'ouro'}
+    {'tipo': 'foto', 't': 10.533, 'dur': 1.5, 'src': 'pm_prova/stills/slide.jpg', 'rotulo': 'o slide da aula', 'escala': 0.78, 'rot': -3}
+    {'tipo': 'tag', 'texto': 'depois da aula', 't': 13.9, 'dur': 4.0, 'pos': 'esq-baixo'}
+    {'tipo': 'fita', 't': 21.483, 'dur': 4.345, 'y': 1300, 'itens': ['saúde sexual masculina', 'estética íntima', 'formação', 'aceleração de resultados']}
+    {'tipo': 'titulo', 't': 31.264, 'dur': 1.558, 'y': 860, 'fundo': 0.3, 'linhas': [{'txt': 'O DOUTOR', 'estilo': 'caixa', 'tam': 150, 't': 31.264}, {'txt': 'potência', 'estilo': 'italico', 'tam': 190, 't': 31.533, 'margem': -10}, {'txt': 'da sua região', 'estilo': 'espacado', 't': 32.112, 'margem': 18}]}

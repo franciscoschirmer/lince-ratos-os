@@ -1,0 +1,367 @@
+{
+  "fonte": "MANIFESTO\\voz\\m02.wav",
+  "duracao": 10.18,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "large-v3",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 5.32,
+      "texto": "Imagine ter um aumento desse público que você não tem normalmente no consultório",
+      "prob_sem_fala": 0.01,
+      "logprob_medio": -0.071,
+      "palavras": [
+        {
+          "palavra": "Imagine",
+          "inicio": 0.0,
+          "fim": 0.54,
+          "probabilidade": 0.773
+        },
+        {
+          "palavra": "ter",
+          "inicio": 0.54,
+          "fim": 0.9,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "um",
+          "inicio": 0.9,
+          "fim": 1.32,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "aumento",
+          "inicio": 1.32,
+          "fim": 1.94,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "desse",
+          "inicio": 1.94,
+          "fim": 2.2,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "público",
+          "inicio": 2.2,
+          "fim": 2.58,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "que",
+          "inicio": 2.58,
+          "fim": 2.84,
+          "probabilidade": 0.955
+        },
+        {
+          "palavra": "você",
+          "inicio": 2.84,
+          "fim": 3.04,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "não",
+          "inicio": 3.04,
+          "fim": 3.24,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "tem",
+          "inicio": 3.24,
+          "fim": 3.46,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "normalmente",
+          "inicio": 3.46,
+          "fim": 4.4,
+          "probabilidade": 0.923
+        },
+        {
+          "palavra": "no",
+          "inicio": 4.4,
+          "fim": 4.68,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "consultório",
+          "inicio": 4.68,
+          "fim": 5.32,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 5.32,
+      "fim": 9.86,
+      "texto": "e, além desse público, ter uma esteira de procedimentos para realizar com eles.",
+      "prob_sem_fala": 0.01,
+      "logprob_medio": -0.071,
+      "palavras": [
+        {
+          "palavra": "e,",
+          "inicio": 5.32,
+          "fim": 6.0,
+          "probabilidade": 0.582
+        },
+        {
+          "palavra": "além",
+          "inicio": 6.08,
+          "fim": 6.42,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "desse",
+          "inicio": 6.42,
+          "fim": 6.6,
+          "probabilidade": 0.855
+        },
+        {
+          "palavra": "público,",
+          "inicio": 6.6,
+          "fim": 7.08,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "ter",
+          "inicio": 7.2,
+          "fim": 7.3,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "uma",
+          "inicio": 7.3,
+          "fim": 7.44,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "esteira",
+          "inicio": 7.44,
+          "fim": 7.84,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "de",
+          "inicio": 7.84,
+          "fim": 7.92,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "procedimentos",
+          "inicio": 7.92,
+          "fim": 8.6,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "para",
+          "inicio": 8.6,
+          "fim": 9.18,
+          "probabilidade": 0.94
+        },
+        {
+          "palavra": "realizar",
+          "inicio": 9.18,
+          "fim": 9.42,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "com",
+          "inicio": 9.42,
+          "fim": 9.7,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "eles.",
+          "inicio": 9.7,
+          "fim": 9.86,
+          "probabilidade": 0.947
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Imagine",
+      "inicio": 0.0,
+      "fim": 0.54,
+      "probabilidade": 0.773
+    },
+    {
+      "palavra": "ter",
+      "inicio": 0.54,
+      "fim": 0.9,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "um",
+      "inicio": 0.9,
+      "fim": 1.32,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "aumento",
+      "inicio": 1.32,
+      "fim": 1.94,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "desse",
+      "inicio": 1.94,
+      "fim": 2.2,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "público",
+      "inicio": 2.2,
+      "fim": 2.58,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.58,
+      "fim": 2.84,
+      "probabilidade": 0.955
+    },
+    {
+      "palavra": "você",
+      "inicio": 2.84,
+      "fim": 3.04,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "não",
+      "inicio": 3.04,
+      "fim": 3.24,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "tem",
+      "inicio": 3.24,
+      "fim": 3.46,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "normalmente",
+      "inicio": 3.46,
+      "fim": 4.4,
+      "probabilidade": 0.923
+    },
+    {
+      "palavra": "no",
+      "inicio": 4.4,
+      "fim": 4.68,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "consultório",
+      "inicio": 4.68,
+      "fim": 5.32,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "e,",
+      "inicio": 5.32,
+      "fim": 6.0,
+      "probabilidade": 0.582
+    },
+    {
+      "palavra": "além",
+      "inicio": 6.08,
+      "fim": 6.42,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "desse",
+      "inicio": 6.42,
+      "fim": 6.6,
+      "probabilidade": 0.855
+    },
+    {
+      "palavra": "público,",
+      "inicio": 6.6,
+      "fim": 7.08,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "ter",
+      "inicio": 7.2,
+      "fim": 7.3,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "uma",
+      "inicio": 7.3,
+      "fim": 7.44,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "esteira",
+      "inicio": 7.44,
+      "fim": 7.84,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "de",
+      "inicio": 7.84,
+      "fim": 7.92,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "procedimentos",
+      "inicio": 7.92,
+      "fim": 8.6,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "para",
+      "inicio": 8.6,
+      "fim": 9.18,
+      "probabilidade": 0.94
+    },
+    {
+      "palavra": "realizar",
+      "inicio": 9.18,
+      "fim": 9.42,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "com",
+      "inicio": 9.42,
+      "fim": 9.7,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "eles.",
+      "inicio": 9.7,
+      "fim": 9.86,
+      "probabilidade": 0.947
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.84,
+      "texto": "Imagine ter um aumento desse público que"
+    },
+    {
+      "inicio": 2.84,
+      "fim": 6.0,
+      "texto": "você não tem normalmente no consultório e,"
+    },
+    {
+      "inicio": 6.08,
+      "fim": 7.92,
+      "texto": "além desse público, ter uma esteira de"
+    },
+    {
+      "inicio": 7.92,
+      "fim": 9.86,
+      "texto": "procedimentos para realizar com eles."
+    }
+  ]
+}
