@@ -1,0 +1,20 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\AppData\\Local\\Temp\\claude\\764141106529f0d0\\f3ecb140-3949-4162-838b-ecda199ca310\\scratchpad\\maysa-dl\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO.mp4",
+  "modelo": "medium",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 59.07,
+  "tempo_carga_s": 15.4,
+  "tempo_transcricao_s": 6.0,
+  "velocidade": "9.8x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO.txt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO.srt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO.vtt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

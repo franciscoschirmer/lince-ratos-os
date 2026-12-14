@@ -5,6 +5,8 @@ Black 2026: LP no ar em materiais.fazendadorosa.com.br/black-friday (RD, id 9459
 Programação no ClickUp de 20/10 a 02/01 (32 peças com data, prazo 5 dias úteis antes e capas pra Pâmela). Vídeos do Altamare (02, 03, 04, 05, 07, 08) com o Mateus e minutagem corrigida na descrição de cada tarefa.
 
 ## Pendências
+- [ ] Legendas dez/jan (2026-12-11): 19 novas nas tarefas (`conteudos/2026-12-11-legendas-dez-jan.md`); antes de postar, confirmar a Virada Mágica 2026 (12/12 e 31/12) e a cabana do Carnaval com o Arthur; escolher uma das duas legendas da Paleta de cores (86akkmgu4)
+- [ ] Guia de legendas (`marca/legendas.md`): decidir as 4 divergências do fim do guia ("luxo"/"resort", emojis, hashtags em casamento, acentos)
 - [ ] Programação dez/jan: proposta guardada em `conteudos/2026-11-24-proposta-programacao-dez-jan.md`, v2 aplicada no ClickUp em 25/11; falta confirmar a Virada Mágica 2026 e definir editores (salsicha vai pra 28/11; recesso 18/12 a 06/01: tudo de 18/12 a 09/01 pronto antes de 18/12)
 - [ ] Black: decidir se BF07, BF08 e a LP alinham pra "até 50% OFF" (Marina pediu no BF09 em 03/11)
 - [ ] Black: subir o master do BF09 v2 na pasta BF09 do Drive e renomear/apagar a v1 de nome aleatório

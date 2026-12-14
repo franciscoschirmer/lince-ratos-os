@@ -1,0 +1,1844 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\AppData\\Local\\Temp\\claude\\764141106529f0d0\\f3ecb140-3949-4162-838b-ecda199ca310\\scratchpad\\maysa-dl\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86.mp4",
+  "duracao": 56.233,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "medium",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 4.16,
+      "texto": "A gordura no fígado odeia pessoas que fazem essas três coisas.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.152,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 0.0,
+          "fim": 0.34,
+          "probabilidade": 0.884
+        },
+        {
+          "palavra": "gordura",
+          "inicio": 0.34,
+          "fim": 0.74,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "no",
+          "inicio": 0.74,
+          "fim": 0.94,
+          "probabilidade": 0.916
+        },
+        {
+          "palavra": "fígado",
+          "inicio": 0.94,
+          "fim": 1.3,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "odeia",
+          "inicio": 1.3,
+          "fim": 1.88,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "pessoas",
+          "inicio": 1.88,
+          "fim": 2.36,
+          "probabilidade": 0.956
+        },
+        {
+          "palavra": "que",
+          "inicio": 2.36,
+          "fim": 2.68,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "fazem",
+          "inicio": 2.68,
+          "fim": 2.98,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "essas",
+          "inicio": 2.98,
+          "fim": 3.38,
+          "probabilidade": 0.938
+        },
+        {
+          "palavra": "três",
+          "inicio": 3.38,
+          "fim": 3.66,
+          "probabilidade": 0.733
+        },
+        {
+          "palavra": "coisas.",
+          "inicio": 3.66,
+          "fim": 4.16,
+          "probabilidade": 0.997
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 4.58,
+      "fim": 7.9,
+      "texto": "A primeira é preservar e construir massa muscular.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.152,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 4.58,
+          "fim": 4.6,
+          "probabilidade": 0.947
+        },
+        {
+          "palavra": "primeira",
+          "inicio": 4.6,
+          "fim": 4.94,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "é",
+          "inicio": 4.94,
+          "fim": 5.28,
+          "probabilidade": 0.93
+        },
+        {
+          "palavra": "preservar",
+          "inicio": 5.28,
+          "fim": 6.18,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "e",
+          "inicio": 6.18,
+          "fim": 6.44,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "construir",
+          "inicio": 6.44,
+          "fim": 7.0,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "massa",
+          "inicio": 7.0,
+          "fim": 7.38,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "muscular.",
+          "inicio": 7.38,
+          "fim": 7.9,
+          "probabilidade": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 8.16,
+      "fim": 13.94,
+      "texto": "O músculo participa do metabolismo da glicose e se torna ainda mais importante quando",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.152,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 8.16,
+          "fim": 8.26,
+          "probabilidade": 0.983
+        },
+        {
+          "palavra": "músculo",
+          "inicio": 8.26,
+          "fim": 8.82,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "participa",
+          "inicio": 8.82,
+          "fim": 9.58,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "do",
+          "inicio": 9.58,
+          "fim": 9.8,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "metabolismo",
+          "inicio": 9.8,
+          "fim": 10.4,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "da",
+          "inicio": 10.4,
+          "fim": 10.7,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "glicose",
+          "inicio": 10.7,
+          "fim": 11.18,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "e",
+          "inicio": 11.18,
+          "fim": 11.48,
+          "probabilidade": 0.955
+        },
+        {
+          "palavra": "se",
+          "inicio": 11.48,
+          "fim": 11.76,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "torna",
+          "inicio": 11.76,
+          "fim": 12.24,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "ainda",
+          "inicio": 12.24,
+          "fim": 12.72,
+          "probabilidade": 0.965
+        },
+        {
+          "palavra": "mais",
+          "inicio": 12.72,
+          "fim": 13.04,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "importante",
+          "inicio": 13.04,
+          "fim": 13.56,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "quando",
+          "inicio": 13.56,
+          "fim": 13.94,
+          "probabilidade": 0.982
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 13.94,
+      "fim": 16.24,
+      "texto": "a composição corporal começa a mudar.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.152,
+      "palavras": [
+        {
+          "palavra": "a",
+          "inicio": 13.94,
+          "fim": 14.18,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "composição",
+          "inicio": 14.18,
+          "fim": 14.78,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "corporal",
+          "inicio": 14.78,
+          "fim": 15.44,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "começa",
+          "inicio": 15.44,
+          "fim": 15.9,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "a",
+          "inicio": 15.9,
+          "fim": 16.22,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "mudar.",
+          "inicio": 16.22,
+          "fim": 16.24,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "inicio": 16.4,
+      "fim": 22.46,
+      "texto": "A segunda é reduzir o consumo frequente de bebidas açucaradas e excesso de úter",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.152,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 16.4,
+          "fim": 16.68,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "segunda",
+          "inicio": 16.68,
+          "fim": 17.02,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "é",
+          "inicio": 17.02,
+          "fim": 17.38,
+          "probabilidade": 0.946
+        },
+        {
+          "palavra": "reduzir",
+          "inicio": 17.38,
+          "fim": 17.98,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "o",
+          "inicio": 17.98,
+          "fim": 18.14,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "consumo",
+          "inicio": 18.14,
+          "fim": 18.52,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "frequente",
+          "inicio": 18.52,
+          "fim": 19.38,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "de",
+          "inicio": 19.38,
+          "fim": 19.64,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "bebidas",
+          "inicio": 19.64,
+          "fim": 20.1,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "açucaradas",
+          "inicio": 20.1,
+          "fim": 20.92,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "e",
+          "inicio": 20.92,
+          "fim": 21.32,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "excesso",
+          "inicio": 21.32,
+          "fim": 22.04,
+          "probabilidade": 0.955
+        },
+        {
+          "palavra": "de",
+          "inicio": 22.04,
+          "fim": 22.2,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "úter",
+          "inicio": 22.2,
+          "fim": 22.46,
+          "probabilidade": 0.353
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "inicio": 22.46,
+      "fim": 25.58,
+      "texto": "processados, sem procurar um único alimento culpado.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.152,
+      "palavras": [
+        {
+          "palavra": "processados,",
+          "inicio": 22.46,
+          "fim": 23.14,
+          "probabilidade": 0.829
+        },
+        {
+          "palavra": "sem",
+          "inicio": 23.24,
+          "fim": 23.5,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "procurar",
+          "inicio": 23.5,
+          "fim": 24.12,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "um",
+          "inicio": 24.12,
+          "fim": 24.42,
+          "probabilidade": 0.974
+        },
+        {
+          "palavra": "único",
+          "inicio": 24.42,
+          "fim": 24.66,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "alimento",
+          "inicio": 24.66,
+          "fim": 25.06,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "culpado.",
+          "inicio": 25.06,
+          "fim": 25.58,
+          "probabilidade": 0.966
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "inicio": 25.58,
+      "fim": 32.34,
+      "texto": "A terceira é acompanhar cintura, glicose, triglicerídeos e pressão, principalmente",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 25.58,
+          "fim": 25.92,
+          "probabilidade": 0.912
+        },
+        {
+          "palavra": "terceira",
+          "inicio": 25.92,
+          "fim": 26.52,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "é",
+          "inicio": 26.52,
+          "fim": 26.74,
+          "probabilidade": 0.909
+        },
+        {
+          "palavra": "acompanhar",
+          "inicio": 26.74,
+          "fim": 27.72,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "cintura,",
+          "inicio": 27.72,
+          "fim": 28.66,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "glicose,",
+          "inicio": 28.9,
+          "fim": 29.58,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "triglicerídeos",
+          "inicio": 29.86,
+          "fim": 30.74,
+          "probabilidade": 0.933
+        },
+        {
+          "palavra": "e",
+          "inicio": 30.74,
+          "fim": 31.0,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "pressão,",
+          "inicio": 31.0,
+          "fim": 31.6,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "principalmente",
+          "inicio": 31.74,
+          "fim": 32.34,
+          "probabilidade": 0.997
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "inicio": 32.34,
+      "fim": 35.72,
+      "texto": "quando há histórico familiar ou ganho de peso abdominal.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "quando",
+          "inicio": 32.34,
+          "fim": 32.56,
+          "probabilidade": 0.977
+        },
+        {
+          "palavra": "há",
+          "inicio": 32.56,
+          "fim": 32.74,
+          "probabilidade": 0.39
+        },
+        {
+          "palavra": "histórico",
+          "inicio": 32.74,
+          "fim": 33.2,
+          "probabilidade": 0.973
+        },
+        {
+          "palavra": "familiar",
+          "inicio": 33.2,
+          "fim": 33.82,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "ou",
+          "inicio": 33.82,
+          "fim": 34.2,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "ganho",
+          "inicio": 34.2,
+          "fim": 34.52,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "de",
+          "inicio": 34.52,
+          "fim": 34.7,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "peso",
+          "inicio": 34.7,
+          "fim": 35.16,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "abdominal.",
+          "inicio": 35.16,
+          "fim": 35.72,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "inicio": 35.98,
+      "fim": 40.46,
+      "texto": "Gordura no fígado pode acontecer sem sintomas e não depende apenas do peso.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "Gordura",
+          "inicio": 35.98,
+          "fim": 36.36,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "no",
+          "inicio": 36.36,
+          "fim": 36.56,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "fígado",
+          "inicio": 36.56,
+          "fim": 36.82,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "pode",
+          "inicio": 36.82,
+          "fim": 37.08,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "acontecer",
+          "inicio": 37.08,
+          "fim": 37.68,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "sem",
+          "inicio": 37.68,
+          "fim": 38.04,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "sintomas",
+          "inicio": 38.04,
+          "fim": 38.72,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "e",
+          "inicio": 38.72,
+          "fim": 39.0,
+          "probabilidade": 0.851
+        },
+        {
+          "palavra": "não",
+          "inicio": 39.0,
+          "fim": 39.22,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "depende",
+          "inicio": 39.22,
+          "fim": 39.62,
+          "probabilidade": 0.974
+        },
+        {
+          "palavra": "apenas",
+          "inicio": 39.62,
+          "fim": 40.0,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "do",
+          "inicio": 40.0,
+          "fim": 40.2,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "peso.",
+          "inicio": 40.2,
+          "fim": 40.46,
+          "probabilidade": 0.996
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "inicio": 40.68,
+      "fim": 45.84,
+      "texto": "A boa notícia é que mudanças de rotina e acompanhamento adequado podem melhorar",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 40.68,
+          "fim": 40.8,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "boa",
+          "inicio": 40.8,
+          "fim": 40.96,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "notícia",
+          "inicio": 40.96,
+          "fim": 41.54,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "é",
+          "inicio": 41.54,
+          "fim": 41.74,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "que",
+          "inicio": 41.74,
+          "fim": 42.02,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "mudanças",
+          "inicio": 42.02,
+          "fim": 42.46,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "de",
+          "inicio": 42.46,
+          "fim": 42.6,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "rotina",
+          "inicio": 42.6,
+          "fim": 43.14,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "e",
+          "inicio": 43.14,
+          "fim": 43.52,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "acompanhamento",
+          "inicio": 43.52,
+          "fim": 44.26,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "adequado",
+          "inicio": 44.26,
+          "fim": 45.02,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "podem",
+          "inicio": 45.02,
+          "fim": 45.36,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "melhorar",
+          "inicio": 45.36,
+          "fim": 45.84,
+          "probabilidade": 0.991
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "inicio": 45.84,
+      "fim": 47.9,
+      "texto": "bastante o quadro em muitas pessoas.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "bastante",
+          "inicio": 45.84,
+          "fim": 46.64,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "o",
+          "inicio": 46.64,
+          "fim": 46.68,
+          "probabilidade": 0.792
+        },
+        {
+          "palavra": "quadro",
+          "inicio": 46.68,
+          "fim": 47.16,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "em",
+          "inicio": 47.16,
+          "fim": 47.32,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "muitas",
+          "inicio": 47.32,
+          "fim": 47.54,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "pessoas.",
+          "inicio": 47.54,
+          "fim": 47.9,
+          "probabilidade": 0.997
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "inicio": 48.12,
+      "fim": 52.64,
+      "texto": "Salva esse vídeo para lembrar que cuidar do fígado não começa num detox, começa",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "Salva",
+          "inicio": 48.12,
+          "fim": 48.28,
+          "probabilidade": 0.918
+        },
+        {
+          "palavra": "esse",
+          "inicio": 48.28,
+          "fim": 48.46,
+          "probabilidade": 0.867
+        },
+        {
+          "palavra": "vídeo",
+          "inicio": 48.46,
+          "fim": 48.74,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "para",
+          "inicio": 48.74,
+          "fim": 48.92,
+          "probabilidade": 0.599
+        },
+        {
+          "palavra": "lembrar",
+          "inicio": 48.92,
+          "fim": 49.3,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "que",
+          "inicio": 49.3,
+          "fim": 49.48,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "cuidar",
+          "inicio": 49.48,
+          "fim": 49.92,
+          "probabilidade": 0.977
+        },
+        {
+          "palavra": "do",
+          "inicio": 49.92,
+          "fim": 50.06,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "fígado",
+          "inicio": 50.06,
+          "fim": 50.48,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "não",
+          "inicio": 50.48,
+          "fim": 50.9,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "começa",
+          "inicio": 50.9,
+          "fim": 51.32,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "num",
+          "inicio": 51.32,
+          "fim": 51.5,
+          "probabilidade": 0.759
+        },
+        {
+          "palavra": "detox,",
+          "inicio": 51.5,
+          "fim": 52.0,
+          "probabilidade": 0.97
+        },
+        {
+          "palavra": "começa",
+          "inicio": 52.22,
+          "fim": 52.64,
+          "probabilidade": 0.962
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "inicio": 52.64,
+      "fim": 54.82,
+      "texto": "no que se repete durante a semana.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.14,
+      "palavras": [
+        {
+          "palavra": "no",
+          "inicio": 52.64,
+          "fim": 52.88,
+          "probabilidade": 0.961
+        },
+        {
+          "palavra": "que",
+          "inicio": 52.88,
+          "fim": 53.02,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "se",
+          "inicio": 53.02,
+          "fim": 53.42,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "repete",
+          "inicio": 53.42,
+          "fim": 53.92,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "durante",
+          "inicio": 53.92,
+          "fim": 54.34,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "a",
+          "inicio": 54.34,
+          "fim": 54.52,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "semana.",
+          "inicio": 54.52,
+          "fim": 54.82,
+          "probabilidade": 0.999
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "A",
+      "inicio": 0.0,
+      "fim": 0.34,
+      "probabilidade": 0.884
+    },
+    {
+      "palavra": "gordura",
+      "inicio": 0.34,
+      "fim": 0.74,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "no",
+      "inicio": 0.74,
+      "fim": 0.94,
+      "probabilidade": 0.916
+    },
+    {
+      "palavra": "fígado",
+      "inicio": 0.94,
+      "fim": 1.3,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "odeia",
+      "inicio": 1.3,
+      "fim": 1.88,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "pessoas",
+      "inicio": 1.88,
+      "fim": 2.36,
+      "probabilidade": 0.956
+    },
+    {
+      "palavra": "que",
+      "inicio": 2.36,
+      "fim": 2.68,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "fazem",
+      "inicio": 2.68,
+      "fim": 2.98,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "essas",
+      "inicio": 2.98,
+      "fim": 3.38,
+      "probabilidade": 0.938
+    },
+    {
+      "palavra": "três",
+      "inicio": 3.38,
+      "fim": 3.66,
+      "probabilidade": 0.733
+    },
+    {
+      "palavra": "coisas.",
+      "inicio": 3.66,
+      "fim": 4.16,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "A",
+      "inicio": 4.58,
+      "fim": 4.6,
+      "probabilidade": 0.947
+    },
+    {
+      "palavra": "primeira",
+      "inicio": 4.6,
+      "fim": 4.94,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "é",
+      "inicio": 4.94,
+      "fim": 5.28,
+      "probabilidade": 0.93
+    },
+    {
+      "palavra": "preservar",
+      "inicio": 5.28,
+      "fim": 6.18,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "e",
+      "inicio": 6.18,
+      "fim": 6.44,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "construir",
+      "inicio": 6.44,
+      "fim": 7.0,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "massa",
+      "inicio": 7.0,
+      "fim": 7.38,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "muscular.",
+      "inicio": 7.38,
+      "fim": 7.9,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "O",
+      "inicio": 8.16,
+      "fim": 8.26,
+      "probabilidade": 0.983
+    },
+    {
+      "palavra": "músculo",
+      "inicio": 8.26,
+      "fim": 8.82,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "participa",
+      "inicio": 8.82,
+      "fim": 9.58,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "do",
+      "inicio": 9.58,
+      "fim": 9.8,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "metabolismo",
+      "inicio": 9.8,
+      "fim": 10.4,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "da",
+      "inicio": 10.4,
+      "fim": 10.7,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "glicose",
+      "inicio": 10.7,
+      "fim": 11.18,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "e",
+      "inicio": 11.18,
+      "fim": 11.48,
+      "probabilidade": 0.955
+    },
+    {
+      "palavra": "se",
+      "inicio": 11.48,
+      "fim": 11.76,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "torna",
+      "inicio": 11.76,
+      "fim": 12.24,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "ainda",
+      "inicio": 12.24,
+      "fim": 12.72,
+      "probabilidade": 0.965
+    },
+    {
+      "palavra": "mais",
+      "inicio": 12.72,
+      "fim": 13.04,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "importante",
+      "inicio": 13.04,
+      "fim": 13.56,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "quando",
+      "inicio": 13.56,
+      "fim": 13.94,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "a",
+      "inicio": 13.94,
+      "fim": 14.18,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "composição",
+      "inicio": 14.18,
+      "fim": 14.78,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "corporal",
+      "inicio": 14.78,
+      "fim": 15.44,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "começa",
+      "inicio": 15.44,
+      "fim": 15.9,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "a",
+      "inicio": 15.9,
+      "fim": 16.22,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "mudar.",
+      "inicio": 16.22,
+      "fim": 16.24,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "A",
+      "inicio": 16.4,
+      "fim": 16.68,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "segunda",
+      "inicio": 16.68,
+      "fim": 17.02,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "é",
+      "inicio": 17.02,
+      "fim": 17.38,
+      "probabilidade": 0.946
+    },
+    {
+      "palavra": "reduzir",
+      "inicio": 17.38,
+      "fim": 17.98,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "o",
+      "inicio": 17.98,
+      "fim": 18.14,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "consumo",
+      "inicio": 18.14,
+      "fim": 18.52,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "frequente",
+      "inicio": 18.52,
+      "fim": 19.38,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "de",
+      "inicio": 19.38,
+      "fim": 19.64,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "bebidas",
+      "inicio": 19.64,
+      "fim": 20.1,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "açucaradas",
+      "inicio": 20.1,
+      "fim": 20.92,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "e",
+      "inicio": 20.92,
+      "fim": 21.32,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "excesso",
+      "inicio": 21.32,
+      "fim": 22.04,
+      "probabilidade": 0.955
+    },
+    {
+      "palavra": "de",
+      "inicio": 22.04,
+      "fim": 22.2,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "úter",
+      "inicio": 22.2,
+      "fim": 22.46,
+      "probabilidade": 0.353
+    },
+    {
+      "palavra": "processados,",
+      "inicio": 22.46,
+      "fim": 23.14,
+      "probabilidade": 0.829
+    },
+    {
+      "palavra": "sem",
+      "inicio": 23.24,
+      "fim": 23.5,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "procurar",
+      "inicio": 23.5,
+      "fim": 24.12,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "um",
+      "inicio": 24.12,
+      "fim": 24.42,
+      "probabilidade": 0.974
+    },
+    {
+      "palavra": "único",
+      "inicio": 24.42,
+      "fim": 24.66,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "alimento",
+      "inicio": 24.66,
+      "fim": 25.06,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "culpado.",
+      "inicio": 25.06,
+      "fim": 25.58,
+      "probabilidade": 0.966
+    },
+    {
+      "palavra": "A",
+      "inicio": 25.58,
+      "fim": 25.92,
+      "probabilidade": 0.912
+    },
+    {
+      "palavra": "terceira",
+      "inicio": 25.92,
+      "fim": 26.52,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "é",
+      "inicio": 26.52,
+      "fim": 26.74,
+      "probabilidade": 0.909
+    },
+    {
+      "palavra": "acompanhar",
+      "inicio": 26.74,
+      "fim": 27.72,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "cintura,",
+      "inicio": 27.72,
+      "fim": 28.66,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "glicose,",
+      "inicio": 28.9,
+      "fim": 29.58,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "triglicerídeos",
+      "inicio": 29.86,
+      "fim": 30.74,
+      "probabilidade": 0.933
+    },
+    {
+      "palavra": "e",
+      "inicio": 30.74,
+      "fim": 31.0,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "pressão,",
+      "inicio": 31.0,
+      "fim": 31.6,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "principalmente",
+      "inicio": 31.74,
+      "fim": 32.34,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "quando",
+      "inicio": 32.34,
+      "fim": 32.56,
+      "probabilidade": 0.977
+    },
+    {
+      "palavra": "há",
+      "inicio": 32.56,
+      "fim": 32.74,
+      "probabilidade": 0.39
+    },
+    {
+      "palavra": "histórico",
+      "inicio": 32.74,
+      "fim": 33.2,
+      "probabilidade": 0.973
+    },
+    {
+      "palavra": "familiar",
+      "inicio": 33.2,
+      "fim": 33.82,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "ou",
+      "inicio": 33.82,
+      "fim": 34.2,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "ganho",
+      "inicio": 34.2,
+      "fim": 34.52,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "de",
+      "inicio": 34.52,
+      "fim": 34.7,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "peso",
+      "inicio": 34.7,
+      "fim": 35.16,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "abdominal.",
+      "inicio": 35.16,
+      "fim": 35.72,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "Gordura",
+      "inicio": 35.98,
+      "fim": 36.36,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "no",
+      "inicio": 36.36,
+      "fim": 36.56,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "fígado",
+      "inicio": 36.56,
+      "fim": 36.82,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "pode",
+      "inicio": 36.82,
+      "fim": 37.08,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "acontecer",
+      "inicio": 37.08,
+      "fim": 37.68,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "sem",
+      "inicio": 37.68,
+      "fim": 38.04,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "sintomas",
+      "inicio": 38.04,
+      "fim": 38.72,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "e",
+      "inicio": 38.72,
+      "fim": 39.0,
+      "probabilidade": 0.851
+    },
+    {
+      "palavra": "não",
+      "inicio": 39.0,
+      "fim": 39.22,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "depende",
+      "inicio": 39.22,
+      "fim": 39.62,
+      "probabilidade": 0.974
+    },
+    {
+      "palavra": "apenas",
+      "inicio": 39.62,
+      "fim": 40.0,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "do",
+      "inicio": 40.0,
+      "fim": 40.2,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "peso.",
+      "inicio": 40.2,
+      "fim": 40.46,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "A",
+      "inicio": 40.68,
+      "fim": 40.8,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "boa",
+      "inicio": 40.8,
+      "fim": 40.96,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "notícia",
+      "inicio": 40.96,
+      "fim": 41.54,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "é",
+      "inicio": 41.54,
+      "fim": 41.74,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "que",
+      "inicio": 41.74,
+      "fim": 42.02,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "mudanças",
+      "inicio": 42.02,
+      "fim": 42.46,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "de",
+      "inicio": 42.46,
+      "fim": 42.6,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "rotina",
+      "inicio": 42.6,
+      "fim": 43.14,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "e",
+      "inicio": 43.14,
+      "fim": 43.52,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "acompanhamento",
+      "inicio": 43.52,
+      "fim": 44.26,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "adequado",
+      "inicio": 44.26,
+      "fim": 45.02,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "podem",
+      "inicio": 45.02,
+      "fim": 45.36,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "melhorar",
+      "inicio": 45.36,
+      "fim": 45.84,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "bastante",
+      "inicio": 45.84,
+      "fim": 46.64,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "o",
+      "inicio": 46.64,
+      "fim": 46.68,
+      "probabilidade": 0.792
+    },
+    {
+      "palavra": "quadro",
+      "inicio": 46.68,
+      "fim": 47.16,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "em",
+      "inicio": 47.16,
+      "fim": 47.32,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "muitas",
+      "inicio": 47.32,
+      "fim": 47.54,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "pessoas.",
+      "inicio": 47.54,
+      "fim": 47.9,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "Salva",
+      "inicio": 48.12,
+      "fim": 48.28,
+      "probabilidade": 0.918
+    },
+    {
+      "palavra": "esse",
+      "inicio": 48.28,
+      "fim": 48.46,
+      "probabilidade": 0.867
+    },
+    {
+      "palavra": "vídeo",
+      "inicio": 48.46,
+      "fim": 48.74,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "para",
+      "inicio": 48.74,
+      "fim": 48.92,
+      "probabilidade": 0.599
+    },
+    {
+      "palavra": "lembrar",
+      "inicio": 48.92,
+      "fim": 49.3,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "que",
+      "inicio": 49.3,
+      "fim": 49.48,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "cuidar",
+      "inicio": 49.48,
+      "fim": 49.92,
+      "probabilidade": 0.977
+    },
+    {
+      "palavra": "do",
+      "inicio": 49.92,
+      "fim": 50.06,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "fígado",
+      "inicio": 50.06,
+      "fim": 50.48,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "não",
+      "inicio": 50.48,
+      "fim": 50.9,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "começa",
+      "inicio": 50.9,
+      "fim": 51.32,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "num",
+      "inicio": 51.32,
+      "fim": 51.5,
+      "probabilidade": 0.759
+    },
+    {
+      "palavra": "detox,",
+      "inicio": 51.5,
+      "fim": 52.0,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "começa",
+      "inicio": 52.22,
+      "fim": 52.64,
+      "probabilidade": 0.962
+    },
+    {
+      "palavra": "no",
+      "inicio": 52.64,
+      "fim": 52.88,
+      "probabilidade": 0.961
+    },
+    {
+      "palavra": "que",
+      "inicio": 52.88,
+      "fim": 53.02,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "se",
+      "inicio": 53.02,
+      "fim": 53.42,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "repete",
+      "inicio": 53.42,
+      "fim": 53.92,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "durante",
+      "inicio": 53.92,
+      "fim": 54.34,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "a",
+      "inicio": 54.34,
+      "fim": 54.52,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "semana.",
+      "inicio": 54.52,
+      "fim": 54.82,
+      "probabilidade": 0.999
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.68,
+      "texto": "A gordura no fígado odeia pessoas que"
+    },
+    {
+      "inicio": 2.68,
+      "fim": 4.16,
+      "texto": "fazem essas três coisas."
+    },
+    {
+      "inicio": 4.58,
+      "fim": 7.38,
+      "texto": "A primeira é preservar e construir massa"
+    },
+    {
+      "inicio": 7.38,
+      "fim": 9.8,
+      "texto": "muscular. O músculo participa do"
+    },
+    {
+      "inicio": 9.8,
+      "fim": 12.72,
+      "texto": "metabolismo da glicose e se torna ainda"
+    },
+    {
+      "inicio": 12.72,
+      "fim": 14.78,
+      "texto": "mais importante quando a composição"
+    },
+    {
+      "inicio": 14.78,
+      "fim": 16.24,
+      "texto": "corporal começa a mudar."
+    },
+    {
+      "inicio": 16.4,
+      "fim": 19.64,
+      "texto": "A segunda é reduzir o consumo frequente de"
+    },
+    {
+      "inicio": 19.64,
+      "fim": 22.46,
+      "texto": "bebidas açucaradas e excesso de úter"
+    },
+    {
+      "inicio": 22.46,
+      "fim": 24.66,
+      "texto": "processados, sem procurar um único"
+    },
+    {
+      "inicio": 24.66,
+      "fim": 25.58,
+      "texto": "alimento culpado."
+    },
+    {
+      "inicio": 25.58,
+      "fim": 29.58,
+      "texto": "A terceira é acompanhar cintura, glicose,"
+    },
+    {
+      "inicio": 29.86,
+      "fim": 32.34,
+      "texto": "triglicerídeos e pressão, principalmente"
+    },
+    {
+      "inicio": 32.34,
+      "fim": 34.7,
+      "texto": "quando há histórico familiar ou ganho de"
+    },
+    {
+      "inicio": 34.7,
+      "fim": 35.72,
+      "texto": "peso abdominal."
+    },
+    {
+      "inicio": 35.98,
+      "fim": 38.04,
+      "texto": "Gordura no fígado pode acontecer sem"
+    },
+    {
+      "inicio": 38.04,
+      "fim": 40.46,
+      "texto": "sintomas e não depende apenas do peso."
+    },
+    {
+      "inicio": 40.68,
+      "fim": 43.52,
+      "texto": "A boa notícia é que mudanças de rotina e"
+    },
+    {
+      "inicio": 43.52,
+      "fim": 45.84,
+      "texto": "acompanhamento adequado podem melhorar"
+    },
+    {
+      "inicio": 45.84,
+      "fim": 47.9,
+      "texto": "bastante o quadro em muitas pessoas."
+    },
+    {
+      "inicio": 48.12,
+      "fim": 49.92,
+      "texto": "Salva esse vídeo para lembrar que cuidar"
+    },
+    {
+      "inicio": 49.92,
+      "fim": 52.88,
+      "texto": "do fígado não começa num detox, começa no"
+    },
+    {
+      "inicio": 52.88,
+      "fim": 54.82,
+      "texto": "que se repete durante a semana."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+/* ID da apresentação de resultados da Dra. Gabi (relatório semestral de ago/2026) */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --vinho:#5C1621;
+  --vinho-2:#6E1E2B;
+  --linha:#6B1E2A;
+  --creme:#F4EFE7;
+  --creme-2:#ECE4DA;
+  --rosa:#A4485A;
+  --texto:#2A2024;
+  --cinza:#7A6E70;
+  --branco:#FFFFFF;
+  --branco-70:rgba(255,255,255,.72);
+  --branco-40:rgba(255,255,255,.4);
+  --dourado:#D4AF37;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--vinho)}
+body{font-family:'Montserrat',sans-serif;color:var(--branco);-webkit-font-smoothing:antialiased}
+.slide{position:relative;width:1920px;height:1080px;padding:52px 104px 0}
+
+/* cabeçalho */
+.topo{display:flex;justify-content:space-between;align-items:flex-end;font-family:'Space Mono',monospace;font-size:21px;letter-spacing:.02em;padding-bottom:14px;border-bottom:1.5px solid var(--branco-40)}
+.topo b{font-weight:700}
+.titulo{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:62px;text-align:center;margin-top:14px;line-height:1.1}
+.sub{font-family:'Montserrat',sans-serif;font-variant:small-caps;font-weight:700;font-size:34px;letter-spacing:.04em;text-align:center;margin-top:18px}
+
+/* card creme */
+.card{background:var(--creme);color:var(--texto);border-radius:2px}
+.serif{font-family:'EB Garamond',serif}
+
+/* rodapé de leitura */
+.leitura{font-size:27px;letter-spacing:.08em;text-align:center;line-height:1.5}
+.leitura b{font-weight:800;letter-spacing:.06em}

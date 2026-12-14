@@ -11,7 +11,7 @@ OUT = os.path.join(AQUI, 'html')
 os.makedirs(OUT, exist_ok=True)
 
 # ---------- placeholders que o Henry troca no RD ----------
-ZOOM = 'LINK_DO_ZOOM_AQUI'
+ZOOM = 'https://us06web.zoom.us/j/82648589465?pwd=YycUAjRNxMxR1DaOGLvbzEAjI2mjEQ.1'
 REPLAY = 'LINK_DO_REPLAY_AQUI'
 AGENDA_1X1 = 'LINK_DA_AGENDA_1X1_AQUI'
 
@@ -242,8 +242,8 @@ def bloco_zoom():
 <table role="presentation" cellpadding="0" cellspacing="0" border="0">{itens}</table>
 <p style="margin:12px 0 0 0; font-family:{SANS}; color:{TXT}; font-size:14px; line-height:22px;">
 <strong>Dados de acesso, se pedir:</strong><br />
-ID da reunião: ID_DA_REUNIAO_AQUI<br />
-Código: SENHA_DO_ZOOM_AQUI</p>
+ID da reunião: 826 4858 9465<br />
+Pelo botão do e-mail você entra direto, sem digitar código.</p>
 </td></tr></table>
 </td></tr>
 '''
@@ -339,7 +339,7 @@ CRM PE 25358 | CRM BA 22602 | RQE 4158
 '''
 
 
-PASTA = {'00': '1-antecipacao', '01': '1-antecipacao', '02': '1-antecipacao', '04': '1-antecipacao', '05': '1-antecipacao', '06': '1-antecipacao', '07': '1-antecipacao', '08': '2-ao-vivo', '09': '3-pos', '10': '3-pos', '11': '3-pos', '03': 'fora-por-enquanto'}
+PASTA = {'00': '1-antecipacao', '01': '1-antecipacao', '02': '1-antecipacao', '04': '1-antecipacao', '05': '1-antecipacao', '06': '1-antecipacao', '07': '1-antecipacao', '08': '2-ao-vivo', '09': '3-pos', '10': '3-pos', '11': '3-pos', '03': '1-antecipacao'}
 import shutil
 shutil.rmtree(OUT, ignore_errors=True)
 cards = []

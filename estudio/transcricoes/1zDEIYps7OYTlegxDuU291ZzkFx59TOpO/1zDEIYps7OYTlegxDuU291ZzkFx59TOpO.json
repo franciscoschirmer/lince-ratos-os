@@ -1,0 +1,2129 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\AppData\\Local\\Temp\\claude\\764141106529f0d0\\f3ecb140-3949-4162-838b-ecda199ca310\\scratchpad\\maysa-dl\\1zDEIYps7OYTlegxDuU291ZzkFx59TOpO.mp4",
+  "duracao": 59.071,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "medium",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 6.86,
+      "texto": "Essa é uma carta aberta para o marido ou namorado que acha que o problema com a sua mulher é só o estresse do trabalho.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.122,
+      "palavras": [
+        {
+          "palavra": "Essa",
+          "inicio": 0.0,
+          "fim": 0.36,
+          "probabilidade": 0.863
+        },
+        {
+          "palavra": "é",
+          "inicio": 0.36,
+          "fim": 0.42,
+          "probabilidade": 0.983
+        },
+        {
+          "palavra": "uma",
+          "inicio": 0.42,
+          "fim": 0.64,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "carta",
+          "inicio": 0.64,
+          "fim": 0.94,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "aberta",
+          "inicio": 0.94,
+          "fim": 1.64,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "para",
+          "inicio": 1.64,
+          "fim": 1.9,
+          "probabilidade": 0.953
+        },
+        {
+          "palavra": "o",
+          "inicio": 1.9,
+          "fim": 2.04,
+          "probabilidade": 0.651
+        },
+        {
+          "palavra": "marido",
+          "inicio": 2.04,
+          "fim": 2.42,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "ou",
+          "inicio": 2.42,
+          "fim": 2.62,
+          "probabilidade": 0.969
+        },
+        {
+          "palavra": "namorado",
+          "inicio": 2.62,
+          "fim": 3.28,
+          "probabilidade": 0.829
+        },
+        {
+          "palavra": "que",
+          "inicio": 3.28,
+          "fim": 3.54,
+          "probabilidade": 0.904
+        },
+        {
+          "palavra": "acha",
+          "inicio": 3.54,
+          "fim": 3.78,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "que",
+          "inicio": 3.78,
+          "fim": 3.96,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "o",
+          "inicio": 3.96,
+          "fim": 4.14,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "problema",
+          "inicio": 4.14,
+          "fim": 4.52,
+          "probabilidade": 0.984
+        },
+        {
+          "palavra": "com",
+          "inicio": 4.52,
+          "fim": 4.82,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "a",
+          "inicio": 4.82,
+          "fim": 4.96,
+          "probabilidade": 0.75
+        },
+        {
+          "palavra": "sua",
+          "inicio": 4.96,
+          "fim": 5.12,
+          "probabilidade": 0.969
+        },
+        {
+          "palavra": "mulher",
+          "inicio": 5.12,
+          "fim": 5.4,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "é",
+          "inicio": 5.4,
+          "fim": 5.76,
+          "probabilidade": 0.977
+        },
+        {
+          "palavra": "só",
+          "inicio": 5.76,
+          "fim": 5.96,
+          "probabilidade": 0.948
+        },
+        {
+          "palavra": "o",
+          "inicio": 5.96,
+          "fim": 6.04,
+          "probabilidade": 0.52
+        },
+        {
+          "palavra": "estresse",
+          "inicio": 6.04,
+          "fim": 6.26,
+          "probabilidade": 0.873
+        },
+        {
+          "palavra": "do",
+          "inicio": 6.26,
+          "fim": 6.5,
+          "probabilidade": 0.974
+        },
+        {
+          "palavra": "trabalho.",
+          "inicio": 6.5,
+          "fim": 6.86,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 7.04,
+      "fim": 15.38,
+      "texto": "Talvez ela esteja mais cansada, durma mal, tenha menos disposição, menos desejo e pareça diferente da mulher que você conheceu.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.122,
+      "palavras": [
+        {
+          "palavra": "Talvez",
+          "inicio": 7.04,
+          "fim": 7.3,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "ela",
+          "inicio": 7.3,
+          "fim": 7.52,
+          "probabilidade": 0.969
+        },
+        {
+          "palavra": "esteja",
+          "inicio": 7.52,
+          "fim": 7.76,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "mais",
+          "inicio": 7.76,
+          "fim": 8.0,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "cansada,",
+          "inicio": 8.0,
+          "fim": 8.9,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "durma",
+          "inicio": 9.08,
+          "fim": 9.36,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "mal,",
+          "inicio": 9.36,
+          "fim": 9.82,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "tenha",
+          "inicio": 10.02,
+          "fim": 10.14,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "menos",
+          "inicio": 10.14,
+          "fim": 10.56,
+          "probabilidade": 0.967
+        },
+        {
+          "palavra": "disposição,",
+          "inicio": 10.56,
+          "fim": 11.44,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "menos",
+          "inicio": 11.82,
+          "fim": 12.0,
+          "probabilidade": 0.973
+        },
+        {
+          "palavra": "desejo",
+          "inicio": 12.0,
+          "fim": 12.6,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "e",
+          "inicio": 12.6,
+          "fim": 12.9,
+          "probabilidade": 0.898
+        },
+        {
+          "palavra": "pareça",
+          "inicio": 12.9,
+          "fim": 13.42,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "diferente",
+          "inicio": 13.42,
+          "fim": 13.98,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "da",
+          "inicio": 13.98,
+          "fim": 14.14,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "mulher",
+          "inicio": 14.14,
+          "fim": 14.42,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "que",
+          "inicio": 14.42,
+          "fim": 14.64,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "você",
+          "inicio": 14.64,
+          "fim": 14.92,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "conheceu.",
+          "inicio": 14.92,
+          "fim": 15.38,
+          "probabilidade": 0.995
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 15.46,
+      "fim": 21.32,
+      "texto": "Isso não significa que tudo seja hormonal, mas também não significa que ela esteja exagerando.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.122,
+      "palavras": [
+        {
+          "palavra": "Isso",
+          "inicio": 15.46,
+          "fim": 15.74,
+          "probabilidade": 0.97
+        },
+        {
+          "palavra": "não",
+          "inicio": 15.74,
+          "fim": 16.08,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "significa",
+          "inicio": 16.08,
+          "fim": 16.62,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "que",
+          "inicio": 16.62,
+          "fim": 16.92,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "tudo",
+          "inicio": 16.92,
+          "fim": 17.22,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "seja",
+          "inicio": 17.22,
+          "fim": 17.56,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "hormonal,",
+          "inicio": 17.56,
+          "fim": 18.04,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "mas",
+          "inicio": 18.22,
+          "fim": 18.42,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "também",
+          "inicio": 18.42,
+          "fim": 18.8,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "não",
+          "inicio": 18.8,
+          "fim": 19.08,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "significa",
+          "inicio": 19.08,
+          "fim": 19.64,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "que",
+          "inicio": 19.64,
+          "fim": 19.86,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "ela",
+          "inicio": 19.86,
+          "fim": 20.12,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "esteja",
+          "inicio": 20.12,
+          "fim": 20.6,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "exagerando.",
+          "inicio": 20.6,
+          "fim": 21.32,
+          "probabilidade": 0.996
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 21.48,
+      "fim": 29.38,
+      "texto": "A transição da menopausa pode mexer com o sono, com a temperatura corporal, com o humor, com o libido e também com a energia.",
+      "prob_sem_fala": 0.001,
+      "logprob_medio": -0.122,
+      "palavras": [
+        {
+          "palavra": "A",
+          "inicio": 21.48,
+          "fim": 21.72,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "transição",
+          "inicio": 21.72,
+          "fim": 22.3,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "da",
+          "inicio": 22.3,
+          "fim": 22.5,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "menopausa",
+          "inicio": 22.5,
+          "fim": 23.14,
+          "probabilidade": 0.973
+        },
+        {
+          "palavra": "pode",
+          "inicio": 23.14,
+          "fim": 23.44,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "mexer",
+          "inicio": 23.44,
+          "fim": 23.88,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "com",
+          "inicio": 23.88,
+          "fim": 24.12,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "o",
+          "inicio": 24.12,
+          "fim": 24.38,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "sono,",
+          "inicio": 24.38,
+          "fim": 24.64,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "com",
+          "inicio": 24.96,
+          "fim": 25.1,
+          "probabilidade": 0.963
+        },
+        {
+          "palavra": "a",
+          "inicio": 25.1,
+          "fim": 25.22,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "temperatura",
+          "inicio": 25.22,
+          "fim": 25.74,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "corporal,",
+          "inicio": 25.74,
+          "fim": 26.38,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "com",
+          "inicio": 26.64,
+          "fim": 26.82,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "o",
+          "inicio": 26.82,
+          "fim": 26.88,
+          "probabilidade": 0.911
+        },
+        {
+          "palavra": "humor,",
+          "inicio": 26.88,
+          "fim": 27.14,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "com",
+          "inicio": 27.36,
+          "fim": 27.52,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "o",
+          "inicio": 27.52,
+          "fim": 27.62,
+          "probabilidade": 0.943
+        },
+        {
+          "palavra": "libido",
+          "inicio": 27.62,
+          "fim": 28.0,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "e",
+          "inicio": 28.0,
+          "fim": 28.34,
+          "probabilidade": 0.958
+        },
+        {
+          "palavra": "também",
+          "inicio": 28.34,
+          "fim": 28.7,
+          "probabilidade": 0.967
+        },
+        {
+          "palavra": "com",
+          "inicio": 28.7,
+          "fim": 28.86,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "a",
+          "inicio": 28.86,
+          "fim": 29.0,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "energia.",
+          "inicio": 29.0,
+          "fim": 29.38,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "inicio": 29.38,
+      "fim": 36.36,
+      "texto": "Ao mesmo tempo, trabalho, filhos, relacionamentos e saúde mental continuam existindo, e quase",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.169,
+      "palavras": [
+        {
+          "palavra": "Ao",
+          "inicio": 29.38,
+          "fim": 29.7,
+          "probabilidade": 0.868
+        },
+        {
+          "palavra": "mesmo",
+          "inicio": 29.7,
+          "fim": 30.02,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "tempo,",
+          "inicio": 30.02,
+          "fim": 30.4,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "trabalho,",
+          "inicio": 31.02,
+          "fim": 31.08,
+          "probabilidade": 0.57
+        },
+        {
+          "palavra": "filhos,",
+          "inicio": 31.48,
+          "fim": 32.08,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "relacionamentos",
+          "inicio": 32.34,
+          "fim": 33.02,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "e",
+          "inicio": 33.02,
+          "fim": 33.22,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "saúde",
+          "inicio": 33.22,
+          "fim": 33.64,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "mental",
+          "inicio": 33.64,
+          "fim": 34.06,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "continuam",
+          "inicio": 34.06,
+          "fim": 35.02,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "existindo,",
+          "inicio": 35.02,
+          "fim": 35.76,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "e",
+          "inicio": 35.9,
+          "fim": 36.04,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "quase",
+          "inicio": 36.04,
+          "fim": 36.36,
+          "probabilidade": 0.963
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "inicio": 36.36,
+      "fim": 37.96,
+      "texto": "nunca há uma única causa.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.169,
+      "palavras": [
+        {
+          "palavra": "nunca",
+          "inicio": 36.36,
+          "fim": 36.76,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "há",
+          "inicio": 36.76,
+          "fim": 37.08,
+          "probabilidade": 0.971
+        },
+        {
+          "palavra": "uma",
+          "inicio": 37.08,
+          "fim": 37.24,
+          "probabilidade": 0.88
+        },
+        {
+          "palavra": "única",
+          "inicio": 37.24,
+          "fim": 37.52,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "causa.",
+          "inicio": 37.52,
+          "fim": 37.96,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "inicio": 38.18,
+      "fim": 43.18,
+      "texto": "O que ajuda não é diagnosticar por ela nem dizer que é coisa da idade, é escutar,",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.169,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 38.18,
+          "fim": 38.28,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "que",
+          "inicio": 38.28,
+          "fim": 38.48,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "ajuda",
+          "inicio": 38.48,
+          "fim": 38.78,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "não",
+          "inicio": 38.78,
+          "fim": 39.04,
+          "probabilidade": 0.963
+        },
+        {
+          "palavra": "é",
+          "inicio": 39.04,
+          "fim": 39.22,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "diagnosticar",
+          "inicio": 39.22,
+          "fim": 39.76,
+          "probabilidade": 0.896
+        },
+        {
+          "palavra": "por",
+          "inicio": 39.76,
+          "fim": 40.1,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "ela",
+          "inicio": 40.1,
+          "fim": 40.32,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "nem",
+          "inicio": 40.32,
+          "fim": 40.62,
+          "probabilidade": 0.543
+        },
+        {
+          "palavra": "dizer",
+          "inicio": 40.62,
+          "fim": 41.04,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "que",
+          "inicio": 41.04,
+          "fim": 41.22,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "é",
+          "inicio": 41.22,
+          "fim": 41.34,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "coisa",
+          "inicio": 41.34,
+          "fim": 41.56,
+          "probabilidade": 0.981
+        },
+        {
+          "palavra": "da",
+          "inicio": 41.56,
+          "fim": 41.74,
+          "probabilidade": 0.97
+        },
+        {
+          "palavra": "idade,",
+          "inicio": 41.74,
+          "fim": 42.12,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "é",
+          "inicio": 42.24,
+          "fim": 42.44,
+          "probabilidade": 0.926
+        },
+        {
+          "palavra": "escutar,",
+          "inicio": 42.44,
+          "fim": 43.18,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "inicio": 43.42,
+      "fim": 48.58,
+      "texto": "dividir responsabilidades e apoiar a busca por avaliação quando os sintomas estão",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.169,
+      "palavras": [
+        {
+          "palavra": "dividir",
+          "inicio": 43.42,
+          "fim": 43.88,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "responsabilidades",
+          "inicio": 43.88,
+          "fim": 44.8,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "e",
+          "inicio": 44.8,
+          "fim": 45.14,
+          "probabilidade": 0.966
+        },
+        {
+          "palavra": "apoiar",
+          "inicio": 45.14,
+          "fim": 45.68,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "a",
+          "inicio": 45.68,
+          "fim": 45.8,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "busca",
+          "inicio": 45.8,
+          "fim": 46.1,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "por",
+          "inicio": 46.1,
+          "fim": 46.36,
+          "probabilidade": 0.948
+        },
+        {
+          "palavra": "avaliação",
+          "inicio": 46.36,
+          "fim": 47.1,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "quando",
+          "inicio": 47.1,
+          "fim": 47.4,
+          "probabilidade": 0.9
+        },
+        {
+          "palavra": "os",
+          "inicio": 47.4,
+          "fim": 47.56,
+          "probabilidade": 0.947
+        },
+        {
+          "palavra": "sintomas",
+          "inicio": 47.56,
+          "fim": 48.3,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "estão",
+          "inicio": 48.3,
+          "fim": 48.58,
+          "probabilidade": 0.964
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "inicio": 48.58,
+      "fim": 49.42,
+      "texto": "afetando a vida.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.169,
+      "palavras": [
+        {
+          "palavra": "afetando",
+          "inicio": 48.58,
+          "fim": 49.04,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "a",
+          "inicio": 49.04,
+          "fim": 49.2,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "vida.",
+          "inicio": 49.2,
+          "fim": 49.42,
+          "probabilidade": 0.998
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "inicio": 49.76,
+      "fim": 52.32,
+      "texto": "Envie esse vídeo para quem divide a vida com você.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.169,
+      "palavras": [
+        {
+          "palavra": "Envie",
+          "inicio": 49.76,
+          "fim": 49.92,
+          "probabilidade": 0.884
+        },
+        {
+          "palavra": "esse",
+          "inicio": 49.92,
+          "fim": 50.16,
+          "probabilidade": 0.838
+        },
+        {
+          "palavra": "vídeo",
+          "inicio": 50.16,
+          "fim": 50.44,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "para",
+          "inicio": 50.44,
+          "fim": 50.66,
+          "probabilidade": 0.745
+        },
+        {
+          "palavra": "quem",
+          "inicio": 50.66,
+          "fim": 50.92,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "divide",
+          "inicio": 50.92,
+          "fim": 51.38,
+          "probabilidade": 0.964
+        },
+        {
+          "palavra": "a",
+          "inicio": 51.38,
+          "fim": 51.58,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "vida",
+          "inicio": 51.58,
+          "fim": 51.74,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "com",
+          "inicio": 51.74,
+          "fim": 51.96,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "você.",
+          "inicio": 51.96,
+          "fim": 52.32,
+          "probabilidade": 0.997
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "inicio": 52.58,
+      "fim": 57.94,
+      "texto": "Às vezes, compreender já muda a forma como um casal atravessa essa fase.",
+      "prob_sem_fala": 0.003,
+      "logprob_medio": -0.169,
+      "palavras": [
+        {
+          "palavra": "Às",
+          "inicio": 52.58,
+          "fim": 52.88,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "vezes,",
+          "inicio": 52.88,
+          "fim": 53.28,
+          "probabilidade": 1.0
+        },
+        {
+          "palavra": "compreender",
+          "inicio": 53.36,
+          "fim": 54.18,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "já",
+          "inicio": 54.18,
+          "fim": 54.56,
+          "probabilidade": 0.967
+        },
+        {
+          "palavra": "muda",
+          "inicio": 54.56,
+          "fim": 54.92,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "a",
+          "inicio": 54.92,
+          "fim": 55.22,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "forma",
+          "inicio": 55.22,
+          "fim": 55.66,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "como",
+          "inicio": 55.66,
+          "fim": 55.98,
+          "probabilidade": 0.978
+        },
+        {
+          "palavra": "um",
+          "inicio": 55.98,
+          "fim": 56.18,
+          "probabilidade": 0.739
+        },
+        {
+          "palavra": "casal",
+          "inicio": 56.18,
+          "fim": 56.88,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "atravessa",
+          "inicio": 56.88,
+          "fim": 57.36,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "essa",
+          "inicio": 57.36,
+          "fim": 57.6,
+          "probabilidade": 0.945
+        },
+        {
+          "palavra": "fase.",
+          "inicio": 57.6,
+          "fim": 57.94,
+          "probabilidade": 0.996
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "Essa",
+      "inicio": 0.0,
+      "fim": 0.36,
+      "probabilidade": 0.863
+    },
+    {
+      "palavra": "é",
+      "inicio": 0.36,
+      "fim": 0.42,
+      "probabilidade": 0.983
+    },
+    {
+      "palavra": "uma",
+      "inicio": 0.42,
+      "fim": 0.64,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "carta",
+      "inicio": 0.64,
+      "fim": 0.94,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "aberta",
+      "inicio": 0.94,
+      "fim": 1.64,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "para",
+      "inicio": 1.64,
+      "fim": 1.9,
+      "probabilidade": 0.953
+    },
+    {
+      "palavra": "o",
+      "inicio": 1.9,
+      "fim": 2.04,
+      "probabilidade": 0.651
+    },
+    {
+      "palavra": "marido",
+      "inicio": 2.04,
+      "fim": 2.42,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "ou",
+      "inicio": 2.42,
+      "fim": 2.62,
+      "probabilidade": 0.969
+    },
+    {
+      "palavra": "namorado",
+      "inicio": 2.62,
+      "fim": 3.28,
+      "probabilidade": 0.829
+    },
+    {
+      "palavra": "que",
+      "inicio": 3.28,
+      "fim": 3.54,
+      "probabilidade": 0.904
+    },
+    {
+      "palavra": "acha",
+      "inicio": 3.54,
+      "fim": 3.78,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "que",
+      "inicio": 3.78,
+      "fim": 3.96,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "o",
+      "inicio": 3.96,
+      "fim": 4.14,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "problema",
+      "inicio": 4.14,
+      "fim": 4.52,
+      "probabilidade": 0.984
+    },
+    {
+      "palavra": "com",
+      "inicio": 4.52,
+      "fim": 4.82,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "a",
+      "inicio": 4.82,
+      "fim": 4.96,
+      "probabilidade": 0.75
+    },
+    {
+      "palavra": "sua",
+      "inicio": 4.96,
+      "fim": 5.12,
+      "probabilidade": 0.969
+    },
+    {
+      "palavra": "mulher",
+      "inicio": 5.12,
+      "fim": 5.4,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "é",
+      "inicio": 5.4,
+      "fim": 5.76,
+      "probabilidade": 0.977
+    },
+    {
+      "palavra": "só",
+      "inicio": 5.76,
+      "fim": 5.96,
+      "probabilidade": 0.948
+    },
+    {
+      "palavra": "o",
+      "inicio": 5.96,
+      "fim": 6.04,
+      "probabilidade": 0.52
+    },
+    {
+      "palavra": "estresse",
+      "inicio": 6.04,
+      "fim": 6.26,
+      "probabilidade": 0.873
+    },
+    {
+      "palavra": "do",
+      "inicio": 6.26,
+      "fim": 6.5,
+      "probabilidade": 0.974
+    },
+    {
+      "palavra": "trabalho.",
+      "inicio": 6.5,
+      "fim": 6.86,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "Talvez",
+      "inicio": 7.04,
+      "fim": 7.3,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "ela",
+      "inicio": 7.3,
+      "fim": 7.52,
+      "probabilidade": 0.969
+    },
+    {
+      "palavra": "esteja",
+      "inicio": 7.52,
+      "fim": 7.76,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "mais",
+      "inicio": 7.76,
+      "fim": 8.0,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "cansada,",
+      "inicio": 8.0,
+      "fim": 8.9,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "durma",
+      "inicio": 9.08,
+      "fim": 9.36,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "mal,",
+      "inicio": 9.36,
+      "fim": 9.82,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "tenha",
+      "inicio": 10.02,
+      "fim": 10.14,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "menos",
+      "inicio": 10.14,
+      "fim": 10.56,
+      "probabilidade": 0.967
+    },
+    {
+      "palavra": "disposição,",
+      "inicio": 10.56,
+      "fim": 11.44,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "menos",
+      "inicio": 11.82,
+      "fim": 12.0,
+      "probabilidade": 0.973
+    },
+    {
+      "palavra": "desejo",
+      "inicio": 12.0,
+      "fim": 12.6,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "e",
+      "inicio": 12.6,
+      "fim": 12.9,
+      "probabilidade": 0.898
+    },
+    {
+      "palavra": "pareça",
+      "inicio": 12.9,
+      "fim": 13.42,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "diferente",
+      "inicio": 13.42,
+      "fim": 13.98,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "da",
+      "inicio": 13.98,
+      "fim": 14.14,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "mulher",
+      "inicio": 14.14,
+      "fim": 14.42,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "que",
+      "inicio": 14.42,
+      "fim": 14.64,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "você",
+      "inicio": 14.64,
+      "fim": 14.92,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "conheceu.",
+      "inicio": 14.92,
+      "fim": 15.38,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "Isso",
+      "inicio": 15.46,
+      "fim": 15.74,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "não",
+      "inicio": 15.74,
+      "fim": 16.08,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "significa",
+      "inicio": 16.08,
+      "fim": 16.62,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "que",
+      "inicio": 16.62,
+      "fim": 16.92,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "tudo",
+      "inicio": 16.92,
+      "fim": 17.22,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "seja",
+      "inicio": 17.22,
+      "fim": 17.56,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "hormonal,",
+      "inicio": 17.56,
+      "fim": 18.04,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "mas",
+      "inicio": 18.22,
+      "fim": 18.42,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "também",
+      "inicio": 18.42,
+      "fim": 18.8,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "não",
+      "inicio": 18.8,
+      "fim": 19.08,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "significa",
+      "inicio": 19.08,
+      "fim": 19.64,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "que",
+      "inicio": 19.64,
+      "fim": 19.86,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "ela",
+      "inicio": 19.86,
+      "fim": 20.12,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "esteja",
+      "inicio": 20.12,
+      "fim": 20.6,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "exagerando.",
+      "inicio": 20.6,
+      "fim": 21.32,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "A",
+      "inicio": 21.48,
+      "fim": 21.72,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "transição",
+      "inicio": 21.72,
+      "fim": 22.3,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "da",
+      "inicio": 22.3,
+      "fim": 22.5,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "menopausa",
+      "inicio": 22.5,
+      "fim": 23.14,
+      "probabilidade": 0.973
+    },
+    {
+      "palavra": "pode",
+      "inicio": 23.14,
+      "fim": 23.44,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "mexer",
+      "inicio": 23.44,
+      "fim": 23.88,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "com",
+      "inicio": 23.88,
+      "fim": 24.12,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "o",
+      "inicio": 24.12,
+      "fim": 24.38,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "sono,",
+      "inicio": 24.38,
+      "fim": 24.64,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "com",
+      "inicio": 24.96,
+      "fim": 25.1,
+      "probabilidade": 0.963
+    },
+    {
+      "palavra": "a",
+      "inicio": 25.1,
+      "fim": 25.22,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "temperatura",
+      "inicio": 25.22,
+      "fim": 25.74,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "corporal,",
+      "inicio": 25.74,
+      "fim": 26.38,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "com",
+      "inicio": 26.64,
+      "fim": 26.82,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "o",
+      "inicio": 26.82,
+      "fim": 26.88,
+      "probabilidade": 0.911
+    },
+    {
+      "palavra": "humor,",
+      "inicio": 26.88,
+      "fim": 27.14,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "com",
+      "inicio": 27.36,
+      "fim": 27.52,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "o",
+      "inicio": 27.52,
+      "fim": 27.62,
+      "probabilidade": 0.943
+    },
+    {
+      "palavra": "libido",
+      "inicio": 27.62,
+      "fim": 28.0,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "e",
+      "inicio": 28.0,
+      "fim": 28.34,
+      "probabilidade": 0.958
+    },
+    {
+      "palavra": "também",
+      "inicio": 28.34,
+      "fim": 28.7,
+      "probabilidade": 0.967
+    },
+    {
+      "palavra": "com",
+      "inicio": 28.7,
+      "fim": 28.86,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "a",
+      "inicio": 28.86,
+      "fim": 29.0,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "energia.",
+      "inicio": 29.0,
+      "fim": 29.38,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "Ao",
+      "inicio": 29.38,
+      "fim": 29.7,
+      "probabilidade": 0.868
+    },
+    {
+      "palavra": "mesmo",
+      "inicio": 29.7,
+      "fim": 30.02,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "tempo,",
+      "inicio": 30.02,
+      "fim": 30.4,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "trabalho,",
+      "inicio": 31.02,
+      "fim": 31.08,
+      "probabilidade": 0.57
+    },
+    {
+      "palavra": "filhos,",
+      "inicio": 31.48,
+      "fim": 32.08,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "relacionamentos",
+      "inicio": 32.34,
+      "fim": 33.02,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "e",
+      "inicio": 33.02,
+      "fim": 33.22,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "saúde",
+      "inicio": 33.22,
+      "fim": 33.64,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "mental",
+      "inicio": 33.64,
+      "fim": 34.06,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "continuam",
+      "inicio": 34.06,
+      "fim": 35.02,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "existindo,",
+      "inicio": 35.02,
+      "fim": 35.76,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "e",
+      "inicio": 35.9,
+      "fim": 36.04,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "quase",
+      "inicio": 36.04,
+      "fim": 36.36,
+      "probabilidade": 0.963
+    },
+    {
+      "palavra": "nunca",
+      "inicio": 36.36,
+      "fim": 36.76,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "há",
+      "inicio": 36.76,
+      "fim": 37.08,
+      "probabilidade": 0.971
+    },
+    {
+      "palavra": "uma",
+      "inicio": 37.08,
+      "fim": 37.24,
+      "probabilidade": 0.88
+    },
+    {
+      "palavra": "única",
+      "inicio": 37.24,
+      "fim": 37.52,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "causa.",
+      "inicio": 37.52,
+      "fim": 37.96,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "O",
+      "inicio": 38.18,
+      "fim": 38.28,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "que",
+      "inicio": 38.28,
+      "fim": 38.48,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "ajuda",
+      "inicio": 38.48,
+      "fim": 38.78,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "não",
+      "inicio": 38.78,
+      "fim": 39.04,
+      "probabilidade": 0.963
+    },
+    {
+      "palavra": "é",
+      "inicio": 39.04,
+      "fim": 39.22,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "diagnosticar",
+      "inicio": 39.22,
+      "fim": 39.76,
+      "probabilidade": 0.896
+    },
+    {
+      "palavra": "por",
+      "inicio": 39.76,
+      "fim": 40.1,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "ela",
+      "inicio": 40.1,
+      "fim": 40.32,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "nem",
+      "inicio": 40.32,
+      "fim": 40.62,
+      "probabilidade": 0.543
+    },
+    {
+      "palavra": "dizer",
+      "inicio": 40.62,
+      "fim": 41.04,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "que",
+      "inicio": 41.04,
+      "fim": 41.22,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "é",
+      "inicio": 41.22,
+      "fim": 41.34,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "coisa",
+      "inicio": 41.34,
+      "fim": 41.56,
+      "probabilidade": 0.981
+    },
+    {
+      "palavra": "da",
+      "inicio": 41.56,
+      "fim": 41.74,
+      "probabilidade": 0.97
+    },
+    {
+      "palavra": "idade,",
+      "inicio": 41.74,
+      "fim": 42.12,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "é",
+      "inicio": 42.24,
+      "fim": 42.44,
+      "probabilidade": 0.926
+    },
+    {
+      "palavra": "escutar,",
+      "inicio": 42.44,
+      "fim": 43.18,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "dividir",
+      "inicio": 43.42,
+      "fim": 43.88,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "responsabilidades",
+      "inicio": 43.88,
+      "fim": 44.8,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "e",
+      "inicio": 44.8,
+      "fim": 45.14,
+      "probabilidade": 0.966
+    },
+    {
+      "palavra": "apoiar",
+      "inicio": 45.14,
+      "fim": 45.68,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "a",
+      "inicio": 45.68,
+      "fim": 45.8,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "busca",
+      "inicio": 45.8,
+      "fim": 46.1,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "por",
+      "inicio": 46.1,
+      "fim": 46.36,
+      "probabilidade": 0.948
+    },
+    {
+      "palavra": "avaliação",
+      "inicio": 46.36,
+      "fim": 47.1,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "quando",
+      "inicio": 47.1,
+      "fim": 47.4,
+      "probabilidade": 0.9
+    },
+    {
+      "palavra": "os",
+      "inicio": 47.4,
+      "fim": 47.56,
+      "probabilidade": 0.947
+    },
+    {
+      "palavra": "sintomas",
+      "inicio": 47.56,
+      "fim": 48.3,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "estão",
+      "inicio": 48.3,
+      "fim": 48.58,
+      "probabilidade": 0.964
+    },
+    {
+      "palavra": "afetando",
+      "inicio": 48.58,
+      "fim": 49.04,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "a",
+      "inicio": 49.04,
+      "fim": 49.2,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "vida.",
+      "inicio": 49.2,
+      "fim": 49.42,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "Envie",
+      "inicio": 49.76,
+      "fim": 49.92,
+      "probabilidade": 0.884
+    },
+    {
+      "palavra": "esse",
+      "inicio": 49.92,
+      "fim": 50.16,
+      "probabilidade": 0.838
+    },
+    {
+      "palavra": "vídeo",
+      "inicio": 50.16,
+      "fim": 50.44,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "para",
+      "inicio": 50.44,
+      "fim": 50.66,
+      "probabilidade": 0.745
+    },
+    {
+      "palavra": "quem",
+      "inicio": 50.66,
+      "fim": 50.92,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "divide",
+      "inicio": 50.92,
+      "fim": 51.38,
+      "probabilidade": 0.964
+    },
+    {
+      "palavra": "a",
+      "inicio": 51.38,
+      "fim": 51.58,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "vida",
+      "inicio": 51.58,
+      "fim": 51.74,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "com",
+      "inicio": 51.74,
+      "fim": 51.96,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "você.",
+      "inicio": 51.96,
+      "fim": 52.32,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "Às",
+      "inicio": 52.58,
+      "fim": 52.88,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "vezes,",
+      "inicio": 52.88,
+      "fim": 53.28,
+      "probabilidade": 1.0
+    },
+    {
+      "palavra": "compreender",
+      "inicio": 53.36,
+      "fim": 54.18,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "já",
+      "inicio": 54.18,
+      "fim": 54.56,
+      "probabilidade": 0.967
+    },
+    {
+      "palavra": "muda",
+      "inicio": 54.56,
+      "fim": 54.92,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "a",
+      "inicio": 54.92,
+      "fim": 55.22,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "forma",
+      "inicio": 55.22,
+      "fim": 55.66,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "como",
+      "inicio": 55.66,
+      "fim": 55.98,
+      "probabilidade": 0.978
+    },
+    {
+      "palavra": "um",
+      "inicio": 55.98,
+      "fim": 56.18,
+      "probabilidade": 0.739
+    },
+    {
+      "palavra": "casal",
+      "inicio": 56.18,
+      "fim": 56.88,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "atravessa",
+      "inicio": 56.88,
+      "fim": 57.36,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "essa",
+      "inicio": 57.36,
+      "fim": 57.6,
+      "probabilidade": 0.945
+    },
+    {
+      "palavra": "fase.",
+      "inicio": 57.6,
+      "fim": 57.94,
+      "probabilidade": 0.996
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 2.62,
+      "texto": "Essa é uma carta aberta para o marido ou"
+    },
+    {
+      "inicio": 2.62,
+      "fim": 5.12,
+      "texto": "namorado que acha que o problema com a sua"
+    },
+    {
+      "inicio": 5.12,
+      "fim": 6.86,
+      "texto": "mulher é só o estresse do trabalho."
+    },
+    {
+      "inicio": 7.04,
+      "fim": 9.82,
+      "texto": "Talvez ela esteja mais cansada, durma mal,"
+    },
+    {
+      "inicio": 10.02,
+      "fim": 12.9,
+      "texto": "tenha menos disposição, menos desejo e"
+    },
+    {
+      "inicio": 12.9,
+      "fim": 14.92,
+      "texto": "pareça diferente da mulher que você"
+    },
+    {
+      "inicio": 14.92,
+      "fim": 17.56,
+      "texto": "conheceu. Isso não significa que tudo seja"
+    },
+    {
+      "inicio": 17.56,
+      "fim": 20.12,
+      "texto": "hormonal, mas também não significa que ela"
+    },
+    {
+      "inicio": 20.12,
+      "fim": 21.32,
+      "texto": "esteja exagerando."
+    },
+    {
+      "inicio": 21.48,
+      "fim": 24.38,
+      "texto": "A transição da menopausa pode mexer com o"
+    },
+    {
+      "inicio": 24.38,
+      "fim": 26.88,
+      "texto": "sono, com a temperatura corporal, com o"
+    },
+    {
+      "inicio": 26.88,
+      "fim": 29.0,
+      "texto": "humor, com o libido e também com a"
+    },
+    {
+      "inicio": 29.0,
+      "fim": 32.08,
+      "texto": "energia. Ao mesmo tempo, trabalho, filhos,"
+    },
+    {
+      "inicio": 32.34,
+      "fim": 35.02,
+      "texto": "relacionamentos e saúde mental continuam"
+    },
+    {
+      "inicio": 35.02,
+      "fim": 37.52,
+      "texto": "existindo, e quase nunca há uma única"
+    },
+    {
+      "inicio": 37.52,
+      "fim": 40.1,
+      "texto": "causa. O que ajuda não é diagnosticar por"
+    },
+    {
+      "inicio": 40.1,
+      "fim": 42.44,
+      "texto": "ela nem dizer que é coisa da idade, é"
+    },
+    {
+      "inicio": 42.44,
+      "fim": 45.14,
+      "texto": "escutar, dividir responsabilidades e"
+    },
+    {
+      "inicio": 45.14,
+      "fim": 47.56,
+      "texto": "apoiar a busca por avaliação quando os"
+    },
+    {
+      "inicio": 47.56,
+      "fim": 49.42,
+      "texto": "sintomas estão afetando a vida."
+    },
+    {
+      "inicio": 49.76,
+      "fim": 51.74,
+      "texto": "Envie esse vídeo para quem divide a vida"
+    },
+    {
+      "inicio": 51.74,
+      "fim": 52.32,
+      "texto": "com você."
+    },
+    {
+      "inicio": 52.58,
+      "fim": 55.98,
+      "texto": "Às vezes, compreender já muda a forma como"
+    },
+    {
+      "inicio": 55.98,
+      "fim": 57.94,
+      "texto": "um casal atravessa essa fase."
+    }
+  ]
+}

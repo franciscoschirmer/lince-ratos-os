@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.card{position:absolute;left:250px;top:250px;width:1420px;height:600px}
+.leitura{position:absolute;left:0;right:0;top:902px}
+svg text{font-family:'EB Garamond',serif}
+</style></head>
+<body><div class="slide">
+  <div class="topo"><span>RELATÓRIO <b>TRIMESTRAL</b></span><span>Análise &amp; Desempenho</span></div>
+  <div class="titulo">Evolução da Taxa de Aprovações Sem Alteração (First-Time Approval)</div>
+
+  <div class="card">
+    <svg width="1420" height="600" viewBox="0 0 1420 600">
+      <!-- faixa 2026 -->
+      <rect x="840" y="58" width="470" height="456" fill="#E9DED6" opacity=".75"/>
+      <text x="1075" y="44" text-anchor="middle" font-size="19" letter-spacing="9" fill="#6B1E2A">2026</text>
+      <!-- grade: 75 a 100 -->
+      <g font-size="19" fill="#7A6E70" text-anchor="end">
+        <line x1="120" x2="1310" y1="88"  y2="88"  stroke="#E5DBCF"/><text x="100" y="94">100%</text>
+        <line x1="120" x2="1310" y1="172" y2="172" stroke="#E5DBCF"/><text x="100" y="178">95%</text>
+        <line x1="120" x2="1310" y1="256" y2="256" stroke="#E5DBCF"/><text x="100" y="262">90%</text>
+        <line x1="120" x2="1310" y1="340" y2="340" stroke="#E5DBCF"/><text x="100" y="346">85%</text>
+        <line x1="120" x2="1310" y1="424" y2="424" stroke="#E5DBCF"/><text x="100" y="430">80%</text>
+        <line x1="120" x2="1310" y1="508" y2="508" stroke="#E5DBCF"/><text x="100" y="514">75%</text>
+      </g>
+      <!-- y = 88 + (100-v)*16.8 ; x: 175, 445, 715, 960, 1205 -->
+      <polyline fill="none" stroke="#6B1E2A" stroke-width="3"
+        points="175,205.6 445,155.2 715,390.4 960,222.4 1205,256"/>
+      <g fill="#F4EFE7" stroke="#6B1E2A" stroke-width="3.5">
+        <circle cx="175" cy="205.6" r="10"/><circle cx="445" cy="155.2" r="10"/>
+        <circle cx="715" cy="390.4" r="10"/><circle cx="960" cy="222.4" r="10"/>
+      </g>
+      <circle cx="1205" cy="256" r="17" fill="#F4EFE7" stroke="#6B1E2A" stroke-width="3"/>
+      <circle cx="1205" cy="256" r="8" fill="#6B1E2A"/>
+      <g text-anchor="middle" font-size="36" fill="#2A2024">
+        <text x="175" y="180">93%</text><text x="445" y="130">96%</text>
+        <text x="715" y="445" fill="#A4485A">82%</text><text x="960" y="196">92%</text>
+        <text x="1205" y="222" font-weight="600" fill="#6B1E2A" font-size="40">90%</text>
+      </g>
+      <g text-anchor="middle" font-size="21" fill="#5A4E50">
+        <text x="175" y="560">2º sem 2024</text><text x="445" y="560">1º sem 2025</text>
+        <text x="715" y="560">2º sem 2025</text><text x="960" y="560">1º sem 2026</text>
+        <text x="1205" y="560" fill="#2A2024" font-weight="600">2º sem 2026</text>
+        <text x="1205" y="586" font-size="16" fill="#7A6E70">36 de 40 conteúdos</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="leitura">
+    <div><b>Padrão mantido:</b> 9 em cada 10 conteúdos aprovados de primeira, no mesmo nível do semestre anterior</div>
+    <div style="margin-top:18px"><b>Reta final:</b> novembro e dezembro sem nenhum pedido de alteração</div>
+  </div>
+</div></body></html>

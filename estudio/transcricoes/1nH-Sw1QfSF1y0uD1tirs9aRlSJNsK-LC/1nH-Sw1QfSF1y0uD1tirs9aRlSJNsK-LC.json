@@ -1,0 +1,2062 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\AppData\\Local\\Temp\\claude\\764141106529f0d0\\f3ecb140-3949-4162-838b-ecda199ca310\\scratchpad\\maysa-dl\\1nH-Sw1QfSF1y0uD1tirs9aRlSJNsK-LC.mp4",
+  "duracao": 55.465,
+  "idioma": "pt",
+  "prob_idioma": 1,
+  "modelo": "medium",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "segmentos": [
+    {
+      "id": 1,
+      "inicio": 0.0,
+      "fim": 2.54,
+      "texto": "O que eu desejo aos meus pacientes em 2027?",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 0.0,
+          "fim": 0.08,
+          "probabilidade": 0.69
+        },
+        {
+          "palavra": "que",
+          "inicio": 0.08,
+          "fim": 0.16,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "eu",
+          "inicio": 0.16,
+          "fim": 0.5,
+          "probabilidade": 0.923
+        },
+        {
+          "palavra": "desejo",
+          "inicio": 0.5,
+          "fim": 0.74,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "aos",
+          "inicio": 0.74,
+          "fim": 0.9,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "meus",
+          "inicio": 0.9,
+          "fim": 1.2,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "pacientes",
+          "inicio": 1.2,
+          "fim": 1.56,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "em",
+          "inicio": 1.56,
+          "fim": 1.74,
+          "probabilidade": 0.972
+        },
+        {
+          "palavra": "2027?",
+          "inicio": 1.74,
+          "fim": 2.54,
+          "probabilidade": 0.978
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "inicio": 2.86,
+      "fim": 5.78,
+      "texto": "Eu não desejo apenas que meus pacientes percam peso.",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "Eu",
+          "inicio": 2.86,
+          "fim": 2.98,
+          "probabilidade": 0.946
+        },
+        {
+          "palavra": "não",
+          "inicio": 2.98,
+          "fim": 3.18,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "desejo",
+          "inicio": 3.18,
+          "fim": 3.64,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "apenas",
+          "inicio": 3.64,
+          "fim": 4.1,
+          "probabilidade": 0.964
+        },
+        {
+          "palavra": "que",
+          "inicio": 4.1,
+          "fim": 4.26,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "meus",
+          "inicio": 4.26,
+          "fim": 4.48,
+          "probabilidade": 0.924
+        },
+        {
+          "palavra": "pacientes",
+          "inicio": 4.48,
+          "fim": 4.98,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "percam",
+          "inicio": 4.98,
+          "fim": 5.4,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "peso.",
+          "inicio": 5.4,
+          "fim": 5.78,
+          "probabilidade": 0.993
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 6.02,
+      "fim": 8.82,
+      "texto": "Eu desejo que eles voltem a se reconhecer.",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "Eu",
+          "inicio": 6.02,
+          "fim": 6.26,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "desejo",
+          "inicio": 6.26,
+          "fim": 6.78,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "que",
+          "inicio": 6.78,
+          "fim": 6.92,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "eles",
+          "inicio": 6.92,
+          "fim": 7.28,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "voltem",
+          "inicio": 7.28,
+          "fim": 7.64,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "a",
+          "inicio": 7.64,
+          "fim": 7.82,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "se",
+          "inicio": 7.82,
+          "fim": 8.04,
+          "probabilidade": 0.987
+        },
+        {
+          "palavra": "reconhecer.",
+          "inicio": 8.04,
+          "fim": 8.82,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "inicio": 9.0,
+      "fim": 11.96,
+      "texto": "Desejo que uma mulher volte a acordar com energia,",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "Desejo",
+          "inicio": 9.0,
+          "fim": 9.5,
+          "probabilidade": 0.976
+        },
+        {
+          "palavra": "que",
+          "inicio": 9.5,
+          "fim": 9.58,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "uma",
+          "inicio": 9.58,
+          "fim": 9.76,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "mulher",
+          "inicio": 9.76,
+          "fim": 10.1,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "volte",
+          "inicio": 10.1,
+          "fim": 10.52,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "a",
+          "inicio": 10.52,
+          "fim": 10.78,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "acordar",
+          "inicio": 10.78,
+          "fim": 11.26,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "com",
+          "inicio": 11.26,
+          "fim": 11.42,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "energia,",
+          "inicio": 11.42,
+          "fim": 11.96,
+          "probabilidade": 0.98
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "inicio": 12.3,
+      "fim": 16.76,
+      "texto": "que consiga olhar para o próprio corpo sem sentir que ele virou um inimigo.",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "que",
+          "inicio": 12.3,
+          "fim": 12.5,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "consiga",
+          "inicio": 12.5,
+          "fim": 13.0,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "olhar",
+          "inicio": 13.0,
+          "fim": 13.46,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "para",
+          "inicio": 13.46,
+          "fim": 13.76,
+          "probabilidade": 0.967
+        },
+        {
+          "palavra": "o",
+          "inicio": 13.76,
+          "fim": 13.9,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "próprio",
+          "inicio": 13.9,
+          "fim": 14.24,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "corpo",
+          "inicio": 14.24,
+          "fim": 14.6,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "sem",
+          "inicio": 14.6,
+          "fim": 14.96,
+          "probabilidade": 0.876
+        },
+        {
+          "palavra": "sentir",
+          "inicio": 14.96,
+          "fim": 15.54,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "que",
+          "inicio": 15.54,
+          "fim": 15.82,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "ele",
+          "inicio": 15.82,
+          "fim": 15.98,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "virou",
+          "inicio": 15.98,
+          "fim": 16.22,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "um",
+          "inicio": 16.22,
+          "fim": 16.38,
+          "probabilidade": 0.584
+        },
+        {
+          "palavra": "inimigo.",
+          "inicio": 16.38,
+          "fim": 16.76,
+          "probabilidade": 0.994
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "inicio": 16.88,
+      "fim": 19.46,
+      "texto": "Que o homem pare de acreditar que cansaço,",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "Que",
+          "inicio": 16.88,
+          "fim": 17.04,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "o",
+          "inicio": 17.04,
+          "fim": 17.18,
+          "probabilidade": 0.582
+        },
+        {
+          "palavra": "homem",
+          "inicio": 17.18,
+          "fim": 17.44,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "pare",
+          "inicio": 17.44,
+          "fim": 17.76,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "de",
+          "inicio": 17.76,
+          "fim": 18.0,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "acreditar",
+          "inicio": 18.0,
+          "fim": 18.46,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "que",
+          "inicio": 18.46,
+          "fim": 18.82,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "cansaço,",
+          "inicio": 18.82,
+          "fim": 19.46,
+          "probabilidade": 0.993
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "inicio": 19.58,
+      "fim": 24.3,
+      "texto": "perda de força e falta de cuidado são preço inevitável do trabalho.",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "perda",
+          "inicio": 19.58,
+          "fim": 19.84,
+          "probabilidade": 0.964
+        },
+        {
+          "palavra": "de",
+          "inicio": 19.84,
+          "fim": 20.12,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "força",
+          "inicio": 20.12,
+          "fim": 20.44,
+          "probabilidade": 0.99
+        },
+        {
+          "palavra": "e",
+          "inicio": 20.44,
+          "fim": 20.74,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "falta",
+          "inicio": 20.74,
+          "fim": 21.1,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "de",
+          "inicio": 21.1,
+          "fim": 21.36,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "cuidado",
+          "inicio": 21.36,
+          "fim": 21.72,
+          "probabilidade": 0.896
+        },
+        {
+          "palavra": "são",
+          "inicio": 21.72,
+          "fim": 22.12,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "preço",
+          "inicio": 22.12,
+          "fim": 22.68,
+          "probabilidade": 0.578
+        },
+        {
+          "palavra": "inevitável",
+          "inicio": 22.68,
+          "fim": 23.68,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "do",
+          "inicio": 23.68,
+          "fim": 23.9,
+          "probabilidade": 0.945
+        },
+        {
+          "palavra": "trabalho.",
+          "inicio": 23.9,
+          "fim": 24.3,
+          "probabilidade": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "inicio": 24.5,
+      "fim": 27.28,
+      "texto": "Desejo que os meus pacientes construam músculos,",
+      "prob_sem_fala": 0.009,
+      "logprob_medio": -0.145,
+      "palavras": [
+        {
+          "palavra": "Desejo",
+          "inicio": 24.5,
+          "fim": 24.96,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "que",
+          "inicio": 24.96,
+          "fim": 25.1,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "os",
+          "inicio": 25.1,
+          "fim": 25.3,
+          "probabilidade": 0.949
+        },
+        {
+          "palavra": "meus",
+          "inicio": 25.3,
+          "fim": 25.52,
+          "probabilidade": 0.993
+        },
+        {
+          "palavra": "pacientes",
+          "inicio": 25.52,
+          "fim": 26.04,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "construam",
+          "inicio": 26.04,
+          "fim": 26.68,
+          "probabilidade": 0.932
+        },
+        {
+          "palavra": "músculos,",
+          "inicio": 26.68,
+          "fim": 27.28,
+          "probabilidade": 0.736
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "inicio": 27.28,
+      "fim": 34.66,
+      "texto": "Durmão melhor, recuperem a autonomia e façam as pazes com um processo que não acontece de uma hora para outra.",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.203,
+      "palavras": [
+        {
+          "palavra": "Durmão",
+          "inicio": 27.28,
+          "fim": 28.0,
+          "probabilidade": 0.615
+        },
+        {
+          "palavra": "melhor,",
+          "inicio": 28.0,
+          "fim": 28.4,
+          "probabilidade": 0.943
+        },
+        {
+          "palavra": "recuperem",
+          "inicio": 28.9,
+          "fim": 29.24,
+          "probabilidade": 0.915
+        },
+        {
+          "palavra": "a",
+          "inicio": 29.24,
+          "fim": 29.4,
+          "probabilidade": 0.827
+        },
+        {
+          "palavra": "autonomia",
+          "inicio": 29.4,
+          "fim": 30.08,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "e",
+          "inicio": 30.08,
+          "fim": 30.46,
+          "probabilidade": 0.929
+        },
+        {
+          "palavra": "façam",
+          "inicio": 30.46,
+          "fim": 30.8,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "as",
+          "inicio": 30.8,
+          "fim": 31.16,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "pazes",
+          "inicio": 31.16,
+          "fim": 31.58,
+          "probabilidade": 0.924
+        },
+        {
+          "palavra": "com",
+          "inicio": 31.58,
+          "fim": 31.8,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "um",
+          "inicio": 31.8,
+          "fim": 32.06,
+          "probabilidade": 0.375
+        },
+        {
+          "palavra": "processo",
+          "inicio": 32.06,
+          "fim": 32.44,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "que",
+          "inicio": 32.44,
+          "fim": 32.82,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "não",
+          "inicio": 32.82,
+          "fim": 33.08,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "acontece",
+          "inicio": 33.08,
+          "fim": 33.66,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "de",
+          "inicio": 33.66,
+          "fim": 33.98,
+          "probabilidade": 0.961
+        },
+        {
+          "palavra": "uma",
+          "inicio": 33.98,
+          "fim": 34.1,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "hora",
+          "inicio": 34.1,
+          "fim": 34.26,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "para",
+          "inicio": 34.26,
+          "fim": 34.44,
+          "probabilidade": 0.411
+        },
+        {
+          "palavra": "outra.",
+          "inicio": 34.44,
+          "fim": 34.66,
+          "probabilidade": 0.866
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "inicio": 34.9,
+      "fim": 40.14,
+      "texto": "Depois de tantos anos na medicina, eu já não tenho pressa de prometer resultados rápidos.",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.203,
+      "palavras": [
+        {
+          "palavra": "Depois",
+          "inicio": 34.9,
+          "fim": 35.08,
+          "probabilidade": 0.974
+        },
+        {
+          "palavra": "de",
+          "inicio": 35.08,
+          "fim": 35.34,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "tantos",
+          "inicio": 35.34,
+          "fim": 35.64,
+          "probabilidade": 0.981
+        },
+        {
+          "palavra": "anos",
+          "inicio": 35.64,
+          "fim": 35.86,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "na",
+          "inicio": 35.86,
+          "fim": 36.08,
+          "probabilidade": 0.972
+        },
+        {
+          "palavra": "medicina,",
+          "inicio": 36.08,
+          "fim": 36.66,
+          "probabilidade": 0.938
+        },
+        {
+          "palavra": "eu",
+          "inicio": 36.94,
+          "fim": 37.0,
+          "probabilidade": 0.969
+        },
+        {
+          "palavra": "já",
+          "inicio": 37.0,
+          "fim": 37.18,
+          "probabilidade": 0.954
+        },
+        {
+          "palavra": "não",
+          "inicio": 37.18,
+          "fim": 37.36,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "tenho",
+          "inicio": 37.36,
+          "fim": 37.64,
+          "probabilidade": 0.996
+        },
+        {
+          "palavra": "pressa",
+          "inicio": 37.64,
+          "fim": 38.26,
+          "probabilidade": 0.992
+        },
+        {
+          "palavra": "de",
+          "inicio": 38.26,
+          "fim": 38.6,
+          "probabilidade": 0.978
+        },
+        {
+          "palavra": "prometer",
+          "inicio": 38.6,
+          "fim": 39.0,
+          "probabilidade": 0.975
+        },
+        {
+          "palavra": "resultados",
+          "inicio": 39.0,
+          "fim": 39.64,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "rápidos.",
+          "inicio": 39.64,
+          "fim": 40.14,
+          "probabilidade": 0.88
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "inicio": 40.2,
+      "fim": 48.18,
+      "texto": "O que eu quero é acompanhar mudanças que continuem fazendo sentido quando o janeiro acabar e a vida voltar ao ritmo normal.",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.203,
+      "palavras": [
+        {
+          "palavra": "O",
+          "inicio": 40.2,
+          "fim": 40.34,
+          "probabilidade": 0.989
+        },
+        {
+          "palavra": "que",
+          "inicio": 40.34,
+          "fim": 40.48,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "eu",
+          "inicio": 40.48,
+          "fim": 40.72,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "quero",
+          "inicio": 40.72,
+          "fim": 40.96,
+          "probabilidade": 0.999
+        },
+        {
+          "palavra": "é",
+          "inicio": 40.96,
+          "fim": 41.3,
+          "probabilidade": 0.981
+        },
+        {
+          "palavra": "acompanhar",
+          "inicio": 41.3,
+          "fim": 41.86,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "mudanças",
+          "inicio": 41.86,
+          "fim": 42.52,
+          "probabilidade": 0.971
+        },
+        {
+          "palavra": "que",
+          "inicio": 42.52,
+          "fim": 42.92,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "continuem",
+          "inicio": 42.92,
+          "fim": 43.42,
+          "probabilidade": 0.979
+        },
+        {
+          "palavra": "fazendo",
+          "inicio": 43.42,
+          "fim": 43.86,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "sentido",
+          "inicio": 43.86,
+          "fim": 44.54,
+          "probabilidade": 0.991
+        },
+        {
+          "palavra": "quando",
+          "inicio": 44.54,
+          "fim": 44.9,
+          "probabilidade": 0.865
+        },
+        {
+          "palavra": "o",
+          "inicio": 44.9,
+          "fim": 45.08,
+          "probabilidade": 0.8
+        },
+        {
+          "palavra": "janeiro",
+          "inicio": 45.08,
+          "fim": 45.38,
+          "probabilidade": 0.957
+        },
+        {
+          "palavra": "acabar",
+          "inicio": 45.38,
+          "fim": 45.7,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "e",
+          "inicio": 45.7,
+          "fim": 46.26,
+          "probabilidade": 0.953
+        },
+        {
+          "palavra": "a",
+          "inicio": 46.26,
+          "fim": 46.4,
+          "probabilidade": 0.998
+        },
+        {
+          "palavra": "vida",
+          "inicio": 46.4,
+          "fim": 46.6,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "voltar",
+          "inicio": 46.6,
+          "fim": 47.08,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "ao",
+          "inicio": 47.08,
+          "fim": 47.48,
+          "probabilidade": 0.982
+        },
+        {
+          "palavra": "ritmo",
+          "inicio": 47.48,
+          "fim": 47.86,
+          "probabilidade": 0.995
+        },
+        {
+          "palavra": "normal.",
+          "inicio": 47.86,
+          "fim": 48.18,
+          "probabilidade": 0.995
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "inicio": 48.3,
+      "fim": 54.3,
+      "texto": "E para a 2007, o que você gostaria de recuperar em você, além de um número na balança?",
+      "prob_sem_fala": 0.005,
+      "logprob_medio": -0.203,
+      "palavras": [
+        {
+          "palavra": "E",
+          "inicio": 48.3,
+          "fim": 48.4,
+          "probabilidade": 0.904
+        },
+        {
+          "palavra": "para",
+          "inicio": 48.4,
+          "fim": 48.56,
+          "probabilidade": 0.703
+        },
+        {
+          "palavra": "a",
+          "inicio": 48.56,
+          "fim": 48.7,
+          "probabilidade": 0.378
+        },
+        {
+          "palavra": "2007,",
+          "inicio": 48.7,
+          "fim": 49.22,
+          "probabilidade": 0.236
+        },
+        {
+          "palavra": "o",
+          "inicio": 49.82,
+          "fim": 49.94,
+          "probabilidade": 0.986
+        },
+        {
+          "palavra": "que",
+          "inicio": 49.94,
+          "fim": 50.08,
+          "probabilidade": 0.966
+        },
+        {
+          "palavra": "você",
+          "inicio": 50.08,
+          "fim": 50.48,
+          "probabilidade": 0.756
+        },
+        {
+          "palavra": "gostaria",
+          "inicio": 50.48,
+          "fim": 50.88,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "de",
+          "inicio": 50.88,
+          "fim": 51.14,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "recuperar",
+          "inicio": 51.14,
+          "fim": 51.82,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "em",
+          "inicio": 51.82,
+          "fim": 52.06,
+          "probabilidade": 0.943
+        },
+        {
+          "palavra": "você,",
+          "inicio": 52.06,
+          "fim": 52.78,
+          "probabilidade": 0.988
+        },
+        {
+          "palavra": "além",
+          "inicio": 52.98,
+          "fim": 53.12,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "de",
+          "inicio": 53.12,
+          "fim": 53.28,
+          "probabilidade": 0.994
+        },
+        {
+          "palavra": "um",
+          "inicio": 53.28,
+          "fim": 53.4,
+          "probabilidade": 0.98
+        },
+        {
+          "palavra": "número",
+          "inicio": 53.4,
+          "fim": 53.6,
+          "probabilidade": 0.997
+        },
+        {
+          "palavra": "na",
+          "inicio": 53.6,
+          "fim": 53.84,
+          "probabilidade": 0.985
+        },
+        {
+          "palavra": "balança?",
+          "inicio": 53.84,
+          "fim": 54.3,
+          "probabilidade": 0.997
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "O",
+      "inicio": 0.0,
+      "fim": 0.08,
+      "probabilidade": 0.69
+    },
+    {
+      "palavra": "que",
+      "inicio": 0.08,
+      "fim": 0.16,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "eu",
+      "inicio": 0.16,
+      "fim": 0.5,
+      "probabilidade": 0.923
+    },
+    {
+      "palavra": "desejo",
+      "inicio": 0.5,
+      "fim": 0.74,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "aos",
+      "inicio": 0.74,
+      "fim": 0.9,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "meus",
+      "inicio": 0.9,
+      "fim": 1.2,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "pacientes",
+      "inicio": 1.2,
+      "fim": 1.56,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "em",
+      "inicio": 1.56,
+      "fim": 1.74,
+      "probabilidade": 0.972
+    },
+    {
+      "palavra": "2027?",
+      "inicio": 1.74,
+      "fim": 2.54,
+      "probabilidade": 0.978
+    },
+    {
+      "palavra": "Eu",
+      "inicio": 2.86,
+      "fim": 2.98,
+      "probabilidade": 0.946
+    },
+    {
+      "palavra": "não",
+      "inicio": 2.98,
+      "fim": 3.18,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "desejo",
+      "inicio": 3.18,
+      "fim": 3.64,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "apenas",
+      "inicio": 3.64,
+      "fim": 4.1,
+      "probabilidade": 0.964
+    },
+    {
+      "palavra": "que",
+      "inicio": 4.1,
+      "fim": 4.26,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "meus",
+      "inicio": 4.26,
+      "fim": 4.48,
+      "probabilidade": 0.924
+    },
+    {
+      "palavra": "pacientes",
+      "inicio": 4.48,
+      "fim": 4.98,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "percam",
+      "inicio": 4.98,
+      "fim": 5.4,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "peso.",
+      "inicio": 5.4,
+      "fim": 5.78,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "Eu",
+      "inicio": 6.02,
+      "fim": 6.26,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "desejo",
+      "inicio": 6.26,
+      "fim": 6.78,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "que",
+      "inicio": 6.78,
+      "fim": 6.92,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "eles",
+      "inicio": 6.92,
+      "fim": 7.28,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "voltem",
+      "inicio": 7.28,
+      "fim": 7.64,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "a",
+      "inicio": 7.64,
+      "fim": 7.82,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "se",
+      "inicio": 7.82,
+      "fim": 8.04,
+      "probabilidade": 0.987
+    },
+    {
+      "palavra": "reconhecer.",
+      "inicio": 8.04,
+      "fim": 8.82,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "Desejo",
+      "inicio": 9.0,
+      "fim": 9.5,
+      "probabilidade": 0.976
+    },
+    {
+      "palavra": "que",
+      "inicio": 9.5,
+      "fim": 9.58,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "uma",
+      "inicio": 9.58,
+      "fim": 9.76,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "mulher",
+      "inicio": 9.76,
+      "fim": 10.1,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "volte",
+      "inicio": 10.1,
+      "fim": 10.52,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "a",
+      "inicio": 10.52,
+      "fim": 10.78,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "acordar",
+      "inicio": 10.78,
+      "fim": 11.26,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "com",
+      "inicio": 11.26,
+      "fim": 11.42,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "energia,",
+      "inicio": 11.42,
+      "fim": 11.96,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "que",
+      "inicio": 12.3,
+      "fim": 12.5,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "consiga",
+      "inicio": 12.5,
+      "fim": 13.0,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "olhar",
+      "inicio": 13.0,
+      "fim": 13.46,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "para",
+      "inicio": 13.46,
+      "fim": 13.76,
+      "probabilidade": 0.967
+    },
+    {
+      "palavra": "o",
+      "inicio": 13.76,
+      "fim": 13.9,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "próprio",
+      "inicio": 13.9,
+      "fim": 14.24,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "corpo",
+      "inicio": 14.24,
+      "fim": 14.6,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "sem",
+      "inicio": 14.6,
+      "fim": 14.96,
+      "probabilidade": 0.876
+    },
+    {
+      "palavra": "sentir",
+      "inicio": 14.96,
+      "fim": 15.54,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "que",
+      "inicio": 15.54,
+      "fim": 15.82,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "ele",
+      "inicio": 15.82,
+      "fim": 15.98,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "virou",
+      "inicio": 15.98,
+      "fim": 16.22,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "um",
+      "inicio": 16.22,
+      "fim": 16.38,
+      "probabilidade": 0.584
+    },
+    {
+      "palavra": "inimigo.",
+      "inicio": 16.38,
+      "fim": 16.76,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "Que",
+      "inicio": 16.88,
+      "fim": 17.04,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "o",
+      "inicio": 17.04,
+      "fim": 17.18,
+      "probabilidade": 0.582
+    },
+    {
+      "palavra": "homem",
+      "inicio": 17.18,
+      "fim": 17.44,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "pare",
+      "inicio": 17.44,
+      "fim": 17.76,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "de",
+      "inicio": 17.76,
+      "fim": 18.0,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "acreditar",
+      "inicio": 18.0,
+      "fim": 18.46,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "que",
+      "inicio": 18.46,
+      "fim": 18.82,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "cansaço,",
+      "inicio": 18.82,
+      "fim": 19.46,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "perda",
+      "inicio": 19.58,
+      "fim": 19.84,
+      "probabilidade": 0.964
+    },
+    {
+      "palavra": "de",
+      "inicio": 19.84,
+      "fim": 20.12,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "força",
+      "inicio": 20.12,
+      "fim": 20.44,
+      "probabilidade": 0.99
+    },
+    {
+      "palavra": "e",
+      "inicio": 20.44,
+      "fim": 20.74,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "falta",
+      "inicio": 20.74,
+      "fim": 21.1,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "de",
+      "inicio": 21.1,
+      "fim": 21.36,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "cuidado",
+      "inicio": 21.36,
+      "fim": 21.72,
+      "probabilidade": 0.896
+    },
+    {
+      "palavra": "são",
+      "inicio": 21.72,
+      "fim": 22.12,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "preço",
+      "inicio": 22.12,
+      "fim": 22.68,
+      "probabilidade": 0.578
+    },
+    {
+      "palavra": "inevitável",
+      "inicio": 22.68,
+      "fim": 23.68,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "do",
+      "inicio": 23.68,
+      "fim": 23.9,
+      "probabilidade": 0.945
+    },
+    {
+      "palavra": "trabalho.",
+      "inicio": 23.9,
+      "fim": 24.3,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "Desejo",
+      "inicio": 24.5,
+      "fim": 24.96,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "que",
+      "inicio": 24.96,
+      "fim": 25.1,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "os",
+      "inicio": 25.1,
+      "fim": 25.3,
+      "probabilidade": 0.949
+    },
+    {
+      "palavra": "meus",
+      "inicio": 25.3,
+      "fim": 25.52,
+      "probabilidade": 0.993
+    },
+    {
+      "palavra": "pacientes",
+      "inicio": 25.52,
+      "fim": 26.04,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "construam",
+      "inicio": 26.04,
+      "fim": 26.68,
+      "probabilidade": 0.932
+    },
+    {
+      "palavra": "músculos,",
+      "inicio": 26.68,
+      "fim": 27.28,
+      "probabilidade": 0.736
+    },
+    {
+      "palavra": "Durmão",
+      "inicio": 27.28,
+      "fim": 28.0,
+      "probabilidade": 0.615
+    },
+    {
+      "palavra": "melhor,",
+      "inicio": 28.0,
+      "fim": 28.4,
+      "probabilidade": 0.943
+    },
+    {
+      "palavra": "recuperem",
+      "inicio": 28.9,
+      "fim": 29.24,
+      "probabilidade": 0.915
+    },
+    {
+      "palavra": "a",
+      "inicio": 29.24,
+      "fim": 29.4,
+      "probabilidade": 0.827
+    },
+    {
+      "palavra": "autonomia",
+      "inicio": 29.4,
+      "fim": 30.08,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "e",
+      "inicio": 30.08,
+      "fim": 30.46,
+      "probabilidade": 0.929
+    },
+    {
+      "palavra": "façam",
+      "inicio": 30.46,
+      "fim": 30.8,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "as",
+      "inicio": 30.8,
+      "fim": 31.16,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "pazes",
+      "inicio": 31.16,
+      "fim": 31.58,
+      "probabilidade": 0.924
+    },
+    {
+      "palavra": "com",
+      "inicio": 31.58,
+      "fim": 31.8,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "um",
+      "inicio": 31.8,
+      "fim": 32.06,
+      "probabilidade": 0.375
+    },
+    {
+      "palavra": "processo",
+      "inicio": 32.06,
+      "fim": 32.44,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "que",
+      "inicio": 32.44,
+      "fim": 32.82,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "não",
+      "inicio": 32.82,
+      "fim": 33.08,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "acontece",
+      "inicio": 33.08,
+      "fim": 33.66,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "de",
+      "inicio": 33.66,
+      "fim": 33.98,
+      "probabilidade": 0.961
+    },
+    {
+      "palavra": "uma",
+      "inicio": 33.98,
+      "fim": 34.1,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "hora",
+      "inicio": 34.1,
+      "fim": 34.26,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "para",
+      "inicio": 34.26,
+      "fim": 34.44,
+      "probabilidade": 0.411
+    },
+    {
+      "palavra": "outra.",
+      "inicio": 34.44,
+      "fim": 34.66,
+      "probabilidade": 0.866
+    },
+    {
+      "palavra": "Depois",
+      "inicio": 34.9,
+      "fim": 35.08,
+      "probabilidade": 0.974
+    },
+    {
+      "palavra": "de",
+      "inicio": 35.08,
+      "fim": 35.34,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "tantos",
+      "inicio": 35.34,
+      "fim": 35.64,
+      "probabilidade": 0.981
+    },
+    {
+      "palavra": "anos",
+      "inicio": 35.64,
+      "fim": 35.86,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "na",
+      "inicio": 35.86,
+      "fim": 36.08,
+      "probabilidade": 0.972
+    },
+    {
+      "palavra": "medicina,",
+      "inicio": 36.08,
+      "fim": 36.66,
+      "probabilidade": 0.938
+    },
+    {
+      "palavra": "eu",
+      "inicio": 36.94,
+      "fim": 37.0,
+      "probabilidade": 0.969
+    },
+    {
+      "palavra": "já",
+      "inicio": 37.0,
+      "fim": 37.18,
+      "probabilidade": 0.954
+    },
+    {
+      "palavra": "não",
+      "inicio": 37.18,
+      "fim": 37.36,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "tenho",
+      "inicio": 37.36,
+      "fim": 37.64,
+      "probabilidade": 0.996
+    },
+    {
+      "palavra": "pressa",
+      "inicio": 37.64,
+      "fim": 38.26,
+      "probabilidade": 0.992
+    },
+    {
+      "palavra": "de",
+      "inicio": 38.26,
+      "fim": 38.6,
+      "probabilidade": 0.978
+    },
+    {
+      "palavra": "prometer",
+      "inicio": 38.6,
+      "fim": 39.0,
+      "probabilidade": 0.975
+    },
+    {
+      "palavra": "resultados",
+      "inicio": 39.0,
+      "fim": 39.64,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "rápidos.",
+      "inicio": 39.64,
+      "fim": 40.14,
+      "probabilidade": 0.88
+    },
+    {
+      "palavra": "O",
+      "inicio": 40.2,
+      "fim": 40.34,
+      "probabilidade": 0.989
+    },
+    {
+      "palavra": "que",
+      "inicio": 40.34,
+      "fim": 40.48,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "eu",
+      "inicio": 40.48,
+      "fim": 40.72,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "quero",
+      "inicio": 40.72,
+      "fim": 40.96,
+      "probabilidade": 0.999
+    },
+    {
+      "palavra": "é",
+      "inicio": 40.96,
+      "fim": 41.3,
+      "probabilidade": 0.981
+    },
+    {
+      "palavra": "acompanhar",
+      "inicio": 41.3,
+      "fim": 41.86,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "mudanças",
+      "inicio": 41.86,
+      "fim": 42.52,
+      "probabilidade": 0.971
+    },
+    {
+      "palavra": "que",
+      "inicio": 42.52,
+      "fim": 42.92,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "continuem",
+      "inicio": 42.92,
+      "fim": 43.42,
+      "probabilidade": 0.979
+    },
+    {
+      "palavra": "fazendo",
+      "inicio": 43.42,
+      "fim": 43.86,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "sentido",
+      "inicio": 43.86,
+      "fim": 44.54,
+      "probabilidade": 0.991
+    },
+    {
+      "palavra": "quando",
+      "inicio": 44.54,
+      "fim": 44.9,
+      "probabilidade": 0.865
+    },
+    {
+      "palavra": "o",
+      "inicio": 44.9,
+      "fim": 45.08,
+      "probabilidade": 0.8
+    },
+    {
+      "palavra": "janeiro",
+      "inicio": 45.08,
+      "fim": 45.38,
+      "probabilidade": 0.957
+    },
+    {
+      "palavra": "acabar",
+      "inicio": 45.38,
+      "fim": 45.7,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "e",
+      "inicio": 45.7,
+      "fim": 46.26,
+      "probabilidade": 0.953
+    },
+    {
+      "palavra": "a",
+      "inicio": 46.26,
+      "fim": 46.4,
+      "probabilidade": 0.998
+    },
+    {
+      "palavra": "vida",
+      "inicio": 46.4,
+      "fim": 46.6,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "voltar",
+      "inicio": 46.6,
+      "fim": 47.08,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "ao",
+      "inicio": 47.08,
+      "fim": 47.48,
+      "probabilidade": 0.982
+    },
+    {
+      "palavra": "ritmo",
+      "inicio": 47.48,
+      "fim": 47.86,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "normal.",
+      "inicio": 47.86,
+      "fim": 48.18,
+      "probabilidade": 0.995
+    },
+    {
+      "palavra": "E",
+      "inicio": 48.3,
+      "fim": 48.4,
+      "probabilidade": 0.904
+    },
+    {
+      "palavra": "para",
+      "inicio": 48.4,
+      "fim": 48.56,
+      "probabilidade": 0.703
+    },
+    {
+      "palavra": "a",
+      "inicio": 48.56,
+      "fim": 48.7,
+      "probabilidade": 0.378
+    },
+    {
+      "palavra": "2007,",
+      "inicio": 48.7,
+      "fim": 49.22,
+      "probabilidade": 0.236
+    },
+    {
+      "palavra": "o",
+      "inicio": 49.82,
+      "fim": 49.94,
+      "probabilidade": 0.986
+    },
+    {
+      "palavra": "que",
+      "inicio": 49.94,
+      "fim": 50.08,
+      "probabilidade": 0.966
+    },
+    {
+      "palavra": "você",
+      "inicio": 50.08,
+      "fim": 50.48,
+      "probabilidade": 0.756
+    },
+    {
+      "palavra": "gostaria",
+      "inicio": 50.48,
+      "fim": 50.88,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "de",
+      "inicio": 50.88,
+      "fim": 51.14,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "recuperar",
+      "inicio": 51.14,
+      "fim": 51.82,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "em",
+      "inicio": 51.82,
+      "fim": 52.06,
+      "probabilidade": 0.943
+    },
+    {
+      "palavra": "você,",
+      "inicio": 52.06,
+      "fim": 52.78,
+      "probabilidade": 0.988
+    },
+    {
+      "palavra": "além",
+      "inicio": 52.98,
+      "fim": 53.12,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "de",
+      "inicio": 53.12,
+      "fim": 53.28,
+      "probabilidade": 0.994
+    },
+    {
+      "palavra": "um",
+      "inicio": 53.28,
+      "fim": 53.4,
+      "probabilidade": 0.98
+    },
+    {
+      "palavra": "número",
+      "inicio": 53.4,
+      "fim": 53.6,
+      "probabilidade": 0.997
+    },
+    {
+      "palavra": "na",
+      "inicio": 53.6,
+      "fim": 53.84,
+      "probabilidade": 0.985
+    },
+    {
+      "palavra": "balança?",
+      "inicio": 53.84,
+      "fim": 54.3,
+      "probabilidade": 0.997
+    }
+  ],
+  "legendas": [
+    {
+      "inicio": 0.0,
+      "fim": 1.74,
+      "texto": "O que eu desejo aos meus pacientes em"
+    },
+    {
+      "inicio": 1.74,
+      "fim": 4.48,
+      "texto": "2027? Eu não desejo apenas que meus"
+    },
+    {
+      "inicio": 4.48,
+      "fim": 5.78,
+      "texto": "pacientes percam peso."
+    },
+    {
+      "inicio": 6.02,
+      "fim": 8.82,
+      "texto": "Eu desejo que eles voltem a se reconhecer."
+    },
+    {
+      "inicio": 9.0,
+      "fim": 11.42,
+      "texto": "Desejo que uma mulher volte a acordar com"
+    },
+    {
+      "inicio": 11.42,
+      "fim": 14.24,
+      "texto": "energia, que consiga olhar para o próprio"
+    },
+    {
+      "inicio": 14.24,
+      "fim": 16.76,
+      "texto": "corpo sem sentir que ele virou um inimigo."
+    },
+    {
+      "inicio": 16.88,
+      "fim": 19.46,
+      "texto": "Que o homem pare de acreditar que cansaço,"
+    },
+    {
+      "inicio": 19.58,
+      "fim": 22.12,
+      "texto": "perda de força e falta de cuidado são"
+    },
+    {
+      "inicio": 22.12,
+      "fim": 24.3,
+      "texto": "preço inevitável do trabalho."
+    },
+    {
+      "inicio": 24.5,
+      "fim": 26.68,
+      "texto": "Desejo que os meus pacientes construam"
+    },
+    {
+      "inicio": 26.68,
+      "fim": 29.4,
+      "texto": "músculos, Durmão melhor, recuperem a"
+    },
+    {
+      "inicio": 29.4,
+      "fim": 32.44,
+      "texto": "autonomia e façam as pazes com um processo"
+    },
+    {
+      "inicio": 32.44,
+      "fim": 34.66,
+      "texto": "que não acontece de uma hora para outra."
+    },
+    {
+      "inicio": 34.9,
+      "fim": 37.18,
+      "texto": "Depois de tantos anos na medicina, eu já"
+    },
+    {
+      "inicio": 37.18,
+      "fim": 39.64,
+      "texto": "não tenho pressa de prometer resultados"
+    },
+    {
+      "inicio": 39.64,
+      "fim": 41.86,
+      "texto": "rápidos. O que eu quero é acompanhar"
+    },
+    {
+      "inicio": 41.86,
+      "fim": 44.54,
+      "texto": "mudanças que continuem fazendo sentido"
+    },
+    {
+      "inicio": 44.54,
+      "fim": 47.48,
+      "texto": "quando o janeiro acabar e a vida voltar ao"
+    },
+    {
+      "inicio": 47.48,
+      "fim": 48.18,
+      "texto": "ritmo normal."
+    },
+    {
+      "inicio": 48.3,
+      "fim": 51.14,
+      "texto": "E para a 2007, o que você gostaria de"
+    },
+    {
+      "inicio": 51.14,
+      "fim": 53.84,
+      "texto": "recuperar em você, além de um número na"
+    },
+    {
+      "inicio": 53.84,
+      "fim": 54.3,
+      "texto": "balança?"
+    }
+  ]
+}

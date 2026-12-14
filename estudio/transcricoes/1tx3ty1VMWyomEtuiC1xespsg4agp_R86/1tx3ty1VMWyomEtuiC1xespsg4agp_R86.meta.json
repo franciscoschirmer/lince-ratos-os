@@ -1,0 +1,20 @@
+{
+  "fonte": "C:\\Users\\ASUSB\\AppData\\Local\\Temp\\claude\\764141106529f0d0\\f3ecb140-3949-4162-838b-ecda199ca310\\scratchpad\\maysa-dl\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86.mp4",
+  "modelo": "medium",
+  "dispositivo": "cuda",
+  "compute_type": "int8_float16",
+  "idioma": "pt",
+  "duracao_audio_s": 56.23,
+  "tempo_carga_s": 17.8,
+  "tempo_transcricao_s": 7.8,
+  "velocidade": "7.2x tempo real",
+  "vad": "silero (faster-whisper), min_silence 500 ms",
+  "word_timestamps": true,
+  "saidas": [
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86.txt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86.srt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86.vtt",
+    "C:\\Users\\ASUSB\\OneDrive\\Área de Trabalho\\CLAUDE CODE\\ratos-os\\estudio\\transcricoes\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86\\1tx3ty1VMWyomEtuiC1xespsg4agp_R86.json"
+  ],
+  "aviso": "tempos por palavra são estimativas; conferir em trechos reais antes de cortar"
+}

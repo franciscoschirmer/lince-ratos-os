@@ -6,6 +6,7 @@
 > Pendência que sai desta lista sai com motivo (feito, virou projeto, mandaram soltar), nunca em silêncio.
 
 ## Onde paramos
+2026-12-14: Cristiano Cruz com pasta, guia de legendas e lote dez/jan (10 legendas) nas tarefas do ClickUp; as 9 caixinhas foram escritas pela pergunta, sem transcrição.
 2026-12-04: Manual Geral de Edição v1 pro editor novo (edições.ag) pronto em `operacao/edicao/` (PDF + HTML); checklist v2 na tarefa 86aj5apdt com o PDF anexo; aba "Manual e projetos" na planilha da edições.ag com o manual novo, o anterior e a pasta dos projetos Premiere.
 2026-11-25: estúdio de edição e motion pronto em `estudio/` (Remotion + HyperFrames + Whisper na GPU + ferramentas de corte e áudio); prévias em localhost:3010 (Remotion) e 127.0.0.1:3002 (HyperFrames); relatório em `estudio/RELATORIO-instalacao.md`, regras em `estudio/AGENTS.md`.
 2026-11-04: Fazenda Black: LP no ar redirecionando o formulário pro Grupo VIP 2 (o 1 lotou); BF09 v2 ("família" sem DEMO, "até 50% OFF") no Drive e em revisão da Marina na 5.4; BF07 e BF08 em campanha de tráfego; estáticos ajustados pela Pâmela (5.1) entregues desde 27/10.
@@ -15,6 +16,8 @@
 2026-10-27: vídeos do Dr. Walter no Drive transcritos e cruzados com o documento de roteiros de testes de perfil; 4 roteiros gravados (fungo, ereção matinal, preenchimento, insulina), os takes curtos de 02/10 e os bastidores do evento de 09/10 cadastrados no Calendário Editorial dele (86akbndg2), em "disponível para edição", sem data de postagem nem editor.
 
 ## Pendências
+- Cristiano: conferir as 9 legendas de caixinha contra o vídeo (baixar os brutos pelo Chrome logado e transcrever no estúdio); a primeira é a de 17/12 (17trfwj1wf0, já em agendamento) (2026-12-14)
+- Cristiano: decidir as 7 divergências do fim de `clientes/cristiano-cruz/marca/legendas.md`; a que mais pesa é nome comercial vs molécula (2026-12-14)
 - Edição: liberar o PDF do Manual Geral no Drive (id 1gZmgWUFg2xfTSdTOnpnD8Z6gz0yTUQZ8) como "Qualquer pessoa com o link: leitor"; sem isso o link da planilha da edições.ag não abre (2026-12-04)
 - Edição: avisar o editor da edições.ag do manual e da aba "Manual e projetos" na planilha deles (2026-12-04)
 - Edição: conflito no Luis Henrique: o manual do cliente pede legenda em caixa alta, a regra de revisão pede maiúscula só no começo da frase; decidir e ajustar um dos dois (2026-12-04)
@@ -94,6 +97,7 @@
 - Criar a pasta do Dr. Walter Pinto com /novo-projeto (2026-09-29)
 
 ## Quente agora
+- Legendas do Cristiano: conferir caixinhas e fechar as divergências do guia
 - Editor novo (edições.ag) trabalhando no padrão do Manual Geral, com autoconferência no checklist v2 antes da revisão Marina + Francisco
 - Estúdio: primeira peça real pra validar o fluxo (bruto → transcrição → cortes → legendas → render)
 - Black da Fazenda: LP no ar (Grupo VIP 2), BF07 e BF08 em tráfego, BF09 v2 em revisão da Marina, "até 50% OFF" a alinhar

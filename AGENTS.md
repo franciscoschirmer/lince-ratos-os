@@ -166,6 +166,10 @@ no fim", e a sessão nunca morre sem essa oferta. Não oferecer em sessão trivi
 <!-- pastas de trabalho abaixo, criadas pelo /setup conforme o negócio -->
 - `clientes/` · uma pasta por médico/cliente (o `/novo-projeto` cria), com contexto, andamento, atas e pendências. Toda pasta de cliente leva a subpasta `conteudos/` pros conteúdos daquele médico
   - `clientes/fazenda-do-rosa/` · Fazenda do Rosa (pousada e casamentos na Praia do Rosa): contexto, andamento, Black 2026, transcrições e extrações gravadas
+  - `clientes/karinna-martoreli/` · Dra. Karinna Martoreli (implantodontista, Brooklin/SP): contexto, andamento, guia de legendas em `marca/legendas.md`, conteúdos e brutos
+  - `clientes/walter-pinto/` · Dr. Walter Pinto (urologista, São Paulo): contexto, andamento, guia de legendas em `marca/legendas.md` e conteúdos
+  - `clientes/cristiano-cruz/` · Dr. Cristiano Cruz (nutrólogo, Uberlândia): contexto, andamento, guia de legendas em `marca/legendas.md` e conteúdos
+  - `clientes/maysa-guimaraes/` · Dra. Maysa Guimarães (nutróloga, São Paulo): contexto, andamento, guia de legendas em `marca/legendas.md` e conteúdos
 - `operacao/` · capacidade de produção, projeção de prazos, rituais internos (Planning, retro, MAP), processos e automações
 - `estudio/` · estúdio de edição e motion (Remotion, HyperFrames, Whisper local, ferramentas de áudio e corte). Brutos em `originais/`, exportações em `renders/`, mídia pesada fora do git. Regras em `estudio/AGENTS.md`
 - `trafego/` · análises e criativos de Meta Ads que não são de um cliente só (benchmarks, modelos, testes)
