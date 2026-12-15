@@ -6,6 +6,7 @@
 > Pendência que sai desta lista sai com motivo (feito, virou projeto, mandaram soltar), nunca em silêncio.
 
 ## Onde paramos
+2026-12-15: LP Aragão Law de volta, agora na VPS em aragaolaw.linceco.com.br (o briolab redireciona); painel do formulário do LH voltou (variável da senha estava com nome errado). Detalhes em `_contexto/infra.md`.
 2026-12-14: Cristiano Cruz com pasta, guia de legendas e lote dez/jan (10 legendas) nas tarefas do ClickUp; as 9 caixinhas foram escritas pela pergunta, sem transcrição.
 2026-12-04: Manual Geral de Edição v1 pro editor novo (edições.ag) pronto em `operacao/edicao/` (PDF + HTML); checklist v2 na tarefa 86aj5apdt com o PDF anexo; aba "Manual e projetos" na planilha da edições.ag com o manual novo, o anterior e a pasta dos projetos Premiere.
 2026-11-25: estúdio de edição e motion pronto em `estudio/` (Remotion + HyperFrames + Whisper na GPU + ferramentas de corte e áudio); prévias em localhost:3010 (Remotion) e 127.0.0.1:3002 (HyperFrames); relatório em `estudio/RELATORIO-instalacao.md`, regras em `estudio/AGENTS.md`.
@@ -16,6 +17,10 @@
 2026-10-27: vídeos do Dr. Walter no Drive transcritos e cruzados com o documento de roteiros de testes de perfil; 4 roteiros gravados (fungo, ereção matinal, preenchimento, insulina), os takes curtos de 02/10 e os bastidores do evento de 09/10 cadastrados no Calendário Editorial dele (86akbndg2), em "disponível para edição", sem data de postagem nem editor.
 
 ## Pendências
+- Aragão: conferir se os secrets PORTAINER_BASIC_USER e PORTAINER_BASIC_PASS foram criados no repo `operacional-briolab/lp-aragaolaw`; sem eles a atualização automática falha (o site segue no ar). Trocar nos anúncios ativos o link do briolab pelo aragaolaw.linceco.com.br e, se o Pixel tiver lista de domínios, incluir linceco.com.br (2026-12-15)
+- Formulário LH: trocar GIT_TOKEN, SUPABASE_SERVICE_KEY e a senha do admin, que apareceram em print; exportar o CSV dos leads pro Drive como backup (2026-12-15)
+- briolab.com.br: decidir o que fazer com os 20 subdomínios que apontam pra Vercel morta (apagar os de LPs que já estão no linceco, redirecionar ou subir de novo os que ainda importam) (2026-12-15)
+- LP da Maysa: falta o domínio (dramaysa.com.br é de outra pessoa); código em `SITES BRIO/dramaysa`, ainda no GitHub pessoal do Abraão (2026-12-15)
 - Cristiano: conferir as 9 legendas de caixinha contra o vídeo (baixar os brutos pelo Chrome logado e transcrever no estúdio); a primeira é a de 17/12 (17trfwj1wf0, já em agendamento) (2026-12-14)
 - Cristiano: decidir as 7 divergências do fim de `clientes/cristiano-cruz/marca/legendas.md`; a que mais pesa é nome comercial vs molécula (2026-12-14)
 - Edição: liberar o PDF do Manual Geral no Drive (id 1gZmgWUFg2xfTSdTOnpnD8Z6gz0yTUQZ8) como "Qualquer pessoa com o link: leitor"; sem isso o link da planilha da edições.ag não abre (2026-12-04)
@@ -92,11 +97,11 @@
 - Health Score dos clientes até 2026-10-05 (2026-09-30)
 - Conferir a cópia duplicada do kit em .claude/skills/ratos-os/ (rodar /faxina) (2026-09-29)
 - Ligar Meta Ads com a Jenifer: token da conta de anúncios, depois `/meta-ads-ratos setup` (2026-09-29)
-- Confirmar com o Cláudio o servidor próprio e onde moram os sites (2026-09-29)
 - Pedir à Pâmela/Victoria os códigos oficiais da marca e o logo em PNG transparente ou SVG (2026-09-29)
 - Criar a pasta do Dr. Walter Pinto com /novo-projeto (2026-09-29)
 
 ## Quente agora
+- LPs: tirar da Vercel e de contas pessoais e levar pra VPS no domínio linceco (Aragão feita; Maysa e o resto do briolab na fila)
 - Legendas do Cristiano: conferir caixinhas e fechar as divergências do guia
 - Editor novo (edições.ag) trabalhando no padrão do Manual Geral, com autoconferência no checklist v2 antes da revisão Marina + Francisco
 - Estúdio: primeira peça real pra validar o fluxo (bruto → transcrição → cortes → legendas → render)

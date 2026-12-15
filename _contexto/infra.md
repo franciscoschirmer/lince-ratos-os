@@ -7,8 +7,11 @@
 
 | o quê | onde mora (serviço) | endereço | quem acessa e como | observações |
 |---|---|---|---|---|
-| servidor | servidor próprio | a confirmar | Cláudio | detalhes pendentes com o Cláudio |
-| domínio linceco.com.br | Hostinger (DNS) | linceco.com.br | a confirmar | em 2026-09-29 mostrava página de domínio estacionado |
+| servidor (VPS) | VPS própria, Docker Swarm (1 nó) com Portainer CE e Traefik na frente | IP 72.60.137.66; Portainer em port.vps.labbrio.com (também n8n.vps.labbrio.com e evo.vps.labbrio.com) | Portainer: login operacional (Google) + tela de usuário e senha do Traefik (doc "Acessos internos DEV") | rede `briorede`, entrypoint `websecure`, certificado automático `letsencryptresolver`. LP nova: repo no GitHub `operacional-briolab`, imagem no GHCR via Actions, stack no Portainer (2026-12-15) |
+| domínio linceco.com.br | Hostinger (DNS, conta operacional; conector Hostinger lê e altera) | linceco.com.br | operacional | padrão das LPs da casa: `<nome>.linceco.com.br` com registro A pra 72.60.137.66 (Átria, Piltcher, Cristiano, Gabriela, Potência Médica, Walter, Urocenter, Editorial, Aragão) (2026-12-15) |
+| domínio briolab.com.br | Hostinger (DNS) | briolab.com.br | operacional | domínio antigo; em 2026-12-15, 20 subdomínios ainda apontavam pra Vercel e estavam fora do ar (16 NOT_FOUND, 4 DISABLED), vários de LPs que já mudaram pro linceco |
+| LP Aragão Law | VPS, stack `lp-aragaolaw` (criada pelo Web editor do Portainer) | aragaolaw.linceco.com.br (aragaolaw.briolab.com.br redireciona com 301, mantém UTMs) | código no GitHub `operacional-briolab/lp-aragaolaw` (privado) | push na main gera a imagem `ghcr.io/operacional-briolab/lp-aragaolaw` e chama o webhook do serviço; secrets do repo: PORTAINER_WEBHOOK_URL, PORTAINER_BASIC_USER, PORTAINER_BASIC_PASS. Mudar o compose = colar de novo no editor da stack. Cópia local em `SITES BRIO/LPARAGAOLAW-lince` (2026-12-15) |
+| Formulário Luis Henrique | VPS, stack `formulariorrluis` (deploy do GitHub `operacional-briolab/Formul-rio-Lh`, branch master) | formulariolh.briolab.com.br (painel em /briolab/) | painel: usuário admin, senha na variável `ADMIN_PASSWORD` da stack | leads no Supabase do formulário (projeto jmsuyqbfimkrqieeiwel, tabela `formulario_respostas`, fora da conta que o conector alcança); os containers não guardam dado, redeploy não apaga lead. Variáveis da stack: GIT_TOKEN, SUPABASE_SERVICE_KEY, ADMIN_PASSWORD (2026-12-15) |
 | site Boutique | provável Lovable | boutique.lince.company | a confirmar | página do produto Boutique Lince |
 | apresentação comercial | provável Lovable | comercial.lince.company | a confirmar | deck comercial em página |
 | manual do cliente | a confirmar | lince.company/?s=welcome | a confirmar | enviado no onboarding |
