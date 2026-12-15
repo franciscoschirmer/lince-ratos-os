@@ -111,6 +111,13 @@ git push
 A origem vem do `.origem` (`dono` ou o nome da máquina). A descrição vem da sessão ("sync (dono):
 proposta Acme + diário"); sem saber, `sync (<origem>): atualizações do dia`. Nunca `push --force`.
 
+### 3b. Automações da empresa
+
+Se entre os arquivos que subiram há algo de `clientes/*/marca/`, `clientes/*/AGENTS.md`,
+`operacao/clickup/` ou `sistema/automacoes/`, rodar também `bash sistema/scripts/publicar-automacoes.sh`.
+Ele espelha só os scripts e guias da rotina de legendas no repositório da empresa
+(`operacional-briolab/lince-automacoes`), que é o que a rotina na nuvem lê. Dizer no fim se subiu.
+
 ### 4. Dizer o que subiu
 
 > "Subiu: a proposta da Acme, o diário de hoje e o onde-paramos. 3 arquivos, em [link do repositório]."
