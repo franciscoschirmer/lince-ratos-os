@@ -1,0 +1,19 @@
+{
+  "_nota": "Opção do campo 👔 Clientes (35443fa6-...) → pasta do cliente. Só entra na rotina automática quem tem guia em marca/legendas.md. Cliente novo com guia: acrescentar a linha aqui.",
+  "52ea540f-c6a8-49cf-b111-6ab6e24738ab": { "nome": "Dra. Simone do Valle", "pasta": "clientes/simone-do-valle" },
+  "c0708237-2570-40df-bb44-0149c6b5d129": { "nome": "Dra. Karinna Martoreli", "pasta": "clientes/karinna-martoreli" },
+  "9114bad7-6005-4c0c-98fb-6af74867299a": { "nome": "Fazenda do Rosa", "pasta": "clientes/fazenda-do-rosa" },
+  "60af9c64-d86c-4b86-9602-f1be67a8293e": { "nome": "Otorrinos POA", "pasta": "clientes/otorrinos-poa" },
+  "507f1525-2cbc-468a-9820-cd4b55b7a15f": { "nome": "Dra. Maysa Guimarães", "pasta": "clientes/maysa-guimaraes" },
+  "d5f47f7c-8f35-42d7-a468-80f8fc48cbd8": { "nome": "Dr. Cristiano Cruz", "pasta": "clientes/cristiano-cruz" },
+  "0b3dcc8c-01c5-4b7b-895b-1768e935fea1": { "nome": "Dr. Luis Henrique Nunes", "pasta": "clientes/luis-henrique" },
+  "338189c5-5065-42cf-b2a3-cacd46bf7589": { "nome": "Dr. Walter Pinto", "pasta": "clientes/walter-pinto" },
+  "7e5ea54e-7259-407a-b4d9-b50b61e09dad": { "nome": "Dra. Mariana Fontana", "pasta": "clientes/mariana-fontana" },
+  "e21a243e-0559-4726-aeff-aaccbdaff4b6": { "nome": "Dra. Pamela Dal Canton", "pasta": "clientes/pamela-dal-canton" },
+  "9fc0e46d-1de0-4738-b43f-a591ff522727": { "nome": "Urocenter", "pasta": "clientes/urocenter" },
+  "821329bb-1342-45c2-afbd-4e3b3d54fe30": { "nome": "BTS Partners", "pasta": "clientes/bts-partners", "semAssinatura": true },
+  "ad73c801-5c96-4d0a-9b34-f1310aae7117": { "nome": "Dra. Gabi Castello Branco", "pasta": "clientes/gabriela-castello" },
+  "b5bba639-4882-4ae2-9a37-9892d6885de1": { "nome": "Átria Intervenção", "pasta": "clientes/atria" },
+  "8323763a-54bf-4f44-beea-fe8ab8009671": { "nome": "Aragao Law", "pasta": "clientes/aragao-law" },
+  "76311699-8d7b-449d-bfa7-fc3a7687e2fc": { "nome": "Hospital e Cartão Piltcher", "pasta": "clientes/piltcher" }
+}

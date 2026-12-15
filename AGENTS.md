@@ -170,6 +170,9 @@ no fim", e a sessão nunca morre sem essa oferta. Não oferecer em sessão trivi
   - `clientes/walter-pinto/` · Dr. Walter Pinto (urologista, São Paulo): contexto, andamento, guia de legendas em `marca/legendas.md` e conteúdos
   - `clientes/cristiano-cruz/` · Dr. Cristiano Cruz (nutrólogo, Uberlândia): contexto, andamento, guia de legendas em `marca/legendas.md` e conteúdos
   - `clientes/maysa-guimaraes/` · Dra. Maysa Guimarães (nutróloga, São Paulo): contexto, andamento, guia de legendas em `marca/legendas.md` e conteúdos
+  - `clientes/simone-do-valle/` · Dra. Simone do Valle (endocrinologista, Rio): contexto, andamento, guia de legendas e handoff em `marca/`, conteúdos
+  - `clientes/urocenter/`, `bts-partners/`, `pamela-dal-canton/`, `atria/`, `mariana-fontana/`, `gabriela-castello/`, `aragao-law/`, `piltcher/`, `otorrinos-poa/`, `luis-henrique/` · guia de legendas em `marca/legendas.md` (lido pela rotina de legendas) e conteúdos
+  - O mapa opção do ClickUp → pasta do cliente, usado pela rotina de legendas, fica em `operacao/clickup/legendas/clientes.json`
 - `operacao/` · capacidade de produção, projeção de prazos, rituais internos (Planning, retro, MAP), processos e automações
 - `estudio/` · estúdio de edição e motion (Remotion, HyperFrames, Whisper local, ferramentas de áudio e corte). Brutos em `originais/`, exportações em `renders/`, mídia pesada fora do git. Regras em `estudio/AGENTS.md`
 - `trafego/` · análises e criativos de Meta Ads que não são de um cliente só (benchmarks, modelos, testes)

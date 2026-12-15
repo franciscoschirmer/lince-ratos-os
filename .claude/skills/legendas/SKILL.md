@@ -56,6 +56,30 @@ Divergência entre o manual e o que está postado (assinatura antiga, hashtag di
 
 Checagem antes de entregar (cada legenda): sem travessão, sem "não é sobre X, é sobre Y", sem superlativo vazio, sem promessa de resultado, sem antes e depois, palavra-chave no começo, assinatura idêntica à do guia, 5 hashtags.
 
+## Modo `auto` (rotina 2x por dia, sem gente na frente)
+
+Preenche sozinho o campo Legenda de toda peça cadastrada no Calendário Editorial que ainda não tem,
+de todo cliente que já tem guia. A peça não precisa estar pronta: basta ter a redação na descrição.
+
+1. `node operacao/clickup/legendas/pendentes.cjs --max 12` devolve o lote em JSON (já filtrado:
+   sem legenda, sem capa, story, container nem status travado/stand-by/pendente/concluído, só cliente
+   do `operacao/clickup/legendas/clientes.json`, com redação de pelo menos 300 caracteres). Ordem:
+   data de postagem mais próxima primeiro, depois as sem data. Nada de buscar tarefa por outro caminho.
+2. Pra cada cliente do lote, ler **uma vez** `<pasta>/marca/legendas.md` (e o `AGENTS.md` da pasta).
+   Guia que manda ler outro arquivo como fonte principal (ex. `contexto-gpt.md` do LH): ler também.
+3. Escrever cada legenda pela regra do modo lote (passos 3 e 4 e a checagem final), a partir da
+   `descricao` que veio no JSON. Nunca pela headline. Descrição que é só referência, link ou
+   pauta solta, sem a redação da peça: não escrever, listar no resumo.
+   Cliente com `"semAssinatura": true` no `clientes.json` (BTS): legenda sem assinatura e sem
+   hashtags, como o guia manda. Clínica com vários médicos (Urocenter, Átria): assinatura do médico
+   que fala na peça; se a descrição não deixar claro, a institucional. Assinatura com traço próprio
+   do cliente (Piltcher) vai copiada do bloco do guia; o `gravar.cjs` só aceita traço nessas linhas.
+4. Salvar `{"<id>": "<legenda>"}` num arquivo temporário e rodar
+   `node operacao/clickup/legendas/gravar.cjs <arquivo>`. Ele nunca sobrescreve, recusa travessão,
+   confere lendo de volta e põe a tag `legenda-ia` (sinal pra Marina revisar antes de aprovar).
+5. Não escrever nada no repositório (sem commit). O resumo da execução é a saída: gravadas (link),
+   puladas, sem redação, legenda na descrição (migrar à mão) e clientes sem guia com a contagem.
+
 ## Modo `whats <cliente>`
 
 Conteúdos com status **"enviado para aprovação"**. O link vem do campo **LINK DAS PEÇAS** (`cu.mjs fields <id>`). Ordem: data de postagem. Uma mensagem por conteúdo, cada uma num bloco de código separado:
