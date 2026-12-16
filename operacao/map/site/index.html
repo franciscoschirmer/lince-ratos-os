@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>MAP · Lince &amp; Co.</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#110B08;--card:#1D1511;--ink:#F1EDE5;--ink-2:#988E84;--bronze:#BAA079;--ouro:#D6C294;--linha:rgba(214,203,182,.18);color-scheme:dark}
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{margin:0;display:grid;place-items:center;padding:40px 16px;color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg) radial-gradient(120% 80% at 50% 0%,#2a1c15 0%,var(--bg) 60%) fixed}
+main{width:100%;max-width:560px;display:grid;gap:32px;justify-items:center}
+.selo{width:112px;height:112px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--linha)}
+.marca{text-align:center;display:grid;gap:2px}
+.marca .nome{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;color:var(--ouro);padding-left:.42em}
+.marca h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:2.6rem;line-height:1.1;margin:6px 0 0}
+.marca p{margin:8px 0 0;color:var(--ink-2);font-size:.9rem}
+.lista{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:10px}
+.lista a{display:grid;gap:4px;background:var(--card);border:1px solid var(--linha);border-radius:4px;padding:20px 24px;color:inherit;text-decoration:none;transition:border-color .15s}
+.lista a:hover,.lista a:focus-visible{border-color:var(--bronze);outline:none}
+.lista .k{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze)}
+.lista .t{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;line-height:1.2}
+.lista .c{font-size:.85rem;color:var(--ink-2)}
+.rodape{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1rem;color:var(--ink-2);text-align:center;margin:0}
+.rodape a{color:var(--ink-2)}
+</style>
+</head>
+<body>
+<main>
+  <img class="selo" src="/marca/selo-lince.jpg" alt="Selo Lince &amp; Co.">
+  <div class="marca">
+    <span class="nome">Lince</span>
+    <h1>MAP</h1>
+    <p>Reunião mensal de desempenho, estratégia e alinhamento</p>
+  </div>
+  <ol class="lista">
+    <li><a href="/2026-12-map-fechamento-ano"><span class="k">Dezembro 2026</span><span class="t">Fechamento do ano: operação e produção</span><span class="c">Três atos, entregas, prazos, time, o que construímos, atenção e 2027</span></a></li>
+    <li><a href="/2026-11-map-operacao"><span class="k">Novembro 2026</span><span class="t">Operação</span></a></li>
+    <li><a href="/2026-10-map-operacao"><span class="k">Outubro 2026</span><span class="t">Operação</span></a></li>
+  </ol>
+  <p class="rodape">For those who see further · <a href="/sair">sair</a></p>
+</main>
+</body>
+</html>
